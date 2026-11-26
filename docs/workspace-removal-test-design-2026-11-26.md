@@ -1,10 +1,11 @@
-# The workspace removal test (experiment 11): design, version 0.1
+# The workspace removal test (experiment 11): design, version 0.2
 
-*Written 2026-11-26 by a working session, on John's "Start designing the shared workspace test", the
-same day he ruled that the shared workspace (hypothesis H1, open question Q10) is tested first
-(`docs/rulings/2026-11-26-open-questions-ruling.md`). This is a first draft. It has had no review.
-Section 10 lists the choices that are John's. After his choices, it goes to a fresh reviewer's closure check
-in the usual way. Nothing has been run, downloaded or spent. John made the three choices the same day (section 11).*
+*Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
+test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
+tested first (`docs/rulings/2026-11-26-open-questions-ruling.md`). John made its three choices the same day
+(section 11). Version 0.2, written on his "Yes, write 0.2", writes those choices into the body. It also
+answers four gaps the author found in version 0.1. Those changes are listed in the change log at the end.
+It goes next to a fresh reviewer's first check. Nothing has been run, downloaded or spent.*
 
 ## 0. In one paragraph
 
@@ -108,8 +109,8 @@ it that way?
 
 ## 3. The models
 
-**Proposed:** two instruction-tuned models of about 4 billion parameters, from two families, both with
-lenses already published:
+**Chosen by John (2026-11-26):** two instruction-tuned models of about 4 billion parameters, from two
+families, both with lenses already published:
 - **Qwen3.5-4B**, Apache 2.0, the model the reference code's own example uses;
 - **Gemma 3 4B, the instruction-tuned version**, under the Gemma licence, which needs a one-time
   acceptance on Hugging Face.
@@ -122,12 +123,13 @@ instruction-tuned) answered only one kind of rule problem reliably. A 4-billion 
 the flexible tasks, which is exactly where the test needs baseline accuracy. Both models fit on one
 rented card with room to spare.
 
-**Alternatives, for section 10:**
-- the old bench model, Gemma 2 2B instruction-tuned, which has a published lens and known behaviour, but is
-  weak on flexible tasks;
-- OLMo 3 7B, whose training data is fully public, which would matter if anyone asks whether a task leaked
-  into training;
-- a larger pair later, for example Qwen3.5-27B, if the small pair shows the pattern.
+**Not chosen, kept for later:**
+- OLMo 3 7B, whose training data is fully public, if anyone asks whether a task leaked into training;
+- a larger pair, for example Qwen3.5-27B, if the small pair shows the pattern.
+
+**The lenses are someone else's fit.** Neuronpedia fitted them, not the study's authors and not this
+project. Step 0 checks that they read as the study's lenses do, before anything else rests on them
+(section 9).
 
 **Base and instruction-tuned pairs** are published for most of these models. The study reports that
 post-training gives the workspace "the Assistant's point of view" (its section 6). That bears on H2 and H3,
@@ -151,15 +153,28 @@ The study's light strength gave 87% agreement, and its medium strength 75%. This
 removal cannot be "far more destructive than anything it can be compared with", which is how the loop test
 failed.
 
-**The size of the removal**, meaning how much activity it takes away, is recorded per item. The loop test's
-dose check (RT-345) carries over unchanged: the routine and flexible cells must receive removals of equal
-size, within 2%. Section 5's construction is what makes that likely.
+**The size of the removal**, meaning how much activity it takes away, is recorded per item. It is
+reported separately for the passage's positions and for the task line's positions. The loop test's dose
+check (RT-345) carries over: on the passage's positions, the routine and flexible cells must receive
+removals of equal size, within 2%. Section 5's construction makes them identical there, not merely close:
+the passage comes first, so the model's activity on it cannot depend on the question that follows.
+On the task line's positions the removals differ, because the lines differ. That size is reported for
+each cell, and the cells are matched on it as the loop test matched on swap size.
 
 ## 5. The tasks: one passage, two kinds of question
 
 The loop test's shared-context construction carries over. It is the part of that test that worked: the two
 kinds of question got doses equal to within 0.4%. Each item is one passage with one hidden property, asked
 about in two ways that differ only in a fixed final question.
+
+**Order within an item.** Every item has the same three parts:
+1. one fixed opening line, "Read the passage.";
+2. the passage;
+3. one task line.
+
+The passage always comes before the task. A language model reads left to right, so its activity on the
+passage is the same whichever task follows. The study's own prompts put the question first. Turning them
+round is a change from the study, and step 0 checks that the clean models still do both kinds of task.
 
 **The routine kind**, where the model uses the property without needing to bring it to mind:
 - continue the passage;
@@ -178,16 +193,37 @@ about in two ways that differ only in a fixed final question.
 5. one built here so that the model must work it out rather than recall it, for example a simple invented
    rule shown by examples.
 
+Not every routine task fits every family. Line wrap fits family 2 only. Anomaly and continuation fit
+families 1, 3 and 4. Family 5 uses continuation, because the routine task is to apply the shown rule to
+the next case, which the examples already practise. The specification fixes the routine task for each
+family before any item is written.
+
 The study's prompt sets cover families 1 and 2, with eight and eleven passages. Every family needs on the
 order of a hundred items, written to the battery specification's rules: matched lengths, no answer words in
 the passage, and the pilot and test halves split by item.
 
 **Scoring** is by margin: the log-probability of the right answer minus the best wrong one, as in the loop
 test (specification, section 20). The loop test found this cuts the per-item noise to about a third of
-right-or-wrong scoring. Routine items have no single right answer, so their score is the model's
-log-probability of its own clean continuation, compared before and after the removal. That needs the same
-units as the flexible cell. It is the main open problem for the authoring specification, and the closure
-check should press on it.
+right-or-wrong scoring.
+
+**Every routine task is given one right answer, so that it can be scored by margin too.** This was the
+main open problem in version 0.1, and this is the proposed answer:
+- **Anomaly:** "Is any sentence out of place? Answer Yes or No." The margin is Yes against No, on items
+  with a splice and on items without one, in equal numbers.
+- **Line wrap:** the model is teacher-forced up to the point where the next line must break, and the margin
+  is the line break against the best other next word.
+- **Continuation:** "Continue the passage with its next word." The right answer is any word in the
+  passage's own property class, for example any Spanish word for a Spanish passage. The margin is the
+  log-probability of that class against the best word outside it. The class is set by a word list fixed
+  in the specification, not by the model.
+
+**One unit for both cells.** A loss is the clean margin minus the removed margin, in nats. It is divided by
+one unit U, which is the same for both cells. U is the flexible cell's mean clean margin above its floor,
+measured on the pilot half and then fixed. The floor is the 5th percentile of margins on scrambled items,
+as in the loop test. The two cells' clean margins differ, so pairs are matched on clean margin in the
+same way the loop test matched them. After matching, the cells' mean clean margins must agree within
+10%. A common unit with matched baselines is what lets a gap between the cells mean something. Each
+cell having its own unit would not.
 
 **Baseline gate.** An item enters only if the clean model is confident on it: a margin of at least 2.2
 nats, as in the loop test. A family enters only if at least half its items pass.
@@ -196,17 +232,23 @@ nats, as in the loop test. A family enters only if at least half its items pass.
 
 **The comparisons.** Each is applied at the same band and size as the real removal.
 - **Comparison 1, random directions matched on damage.** Remove random directions, as many as it takes to
-  match the real removal's damage to neutral prose. Step 0 (section 9) checks first that random directions
-  *can* reach that damage at all. The loop test's comparison failed exactly there, so this is checked before
-  anything else is built.
+  match the real removal's damage to neutral prose. Damage is measured as the divergence from the clean
+  model's next-word distribution, averaged over the prose, as in the loop test. The random directions are
+  drawn afresh at each position, to the same norm as the lens directions, and at most 50 times *k* are
+  allowed. Step 0 (section 9) checks first that random directions *can* reach the real removal's damage
+  within that limit. The loop test's comparison failed exactly there, so this is checked before anything
+  else is built. If they cannot reach it, the design returns to John. It does not quietly switch to the
+  other comparison alone, which he did not choose.
 - **Comparison 2, the right kind of direction from the wrong item.** Remove the *k* lens directions that
   were most active on a different item of the same family. They are workspace directions, the same number
   and the same kind, but not the ones this item is using. This is the structured comparison the loop test's
   pause note asked for. It asks whether the loss comes from removing *this item's* contents, or from
   removing lens directions at all.
 
-**The positive control.** This is the study's own: two-step factual questions, on which the removal must
-cut accuracy by at least half. If it does not, the removal did not take out what the study says the J-space
+**The positive control.** This is the study's own: two-step factual questions, from the reference
+repository's `lens-eval-multihop` set and its `probe-swap` set, written as passage-then-question. The
+removal must cut their mean margin by at least half of its clean value, with the interval's lower end
+above a quarter. If it does not, the removal did not take out what the study says the J-space
 carries. In that case no outcome below is read, and the result is "the removal does not bite" (outcome F).
 
 **The normal-range check.** The real removal's damage to neutral prose must fall within the range that
@@ -224,6 +266,10 @@ shares, δ = 0.5 and gap = 1.0, and are to be set properly in the authoring spec
 | **D. None** | Both cells under δ | "Flexible handling survives the removal" |
 | **E. Unclear** | Any other case | "No verdict" |
 | **F. Does not bite** | The positive control fails | "The removal did not take out what it was meant to" |
+
+**Both comparisons, together.** John chose both. An outcome is read against each comparison separately,
+and it stands only if the two readings agree. If they disagree, the outcome is E ("no verdict"), and the
+disagreement is itself reported.
 
 **What counts against H1.** Fixed now, carrying over the split test's rule 1:
 - outcome D, holding on both model families with both comparisons agreeing and the positive control
@@ -269,16 +315,20 @@ can finish before then. A pilot could too, on John's go. The test half is likely
    project's usual review.
 3. **The authoring specification:** the five property families, about a hundred items each, the routine
    scoring problem from section 5, and the split into halves.
-4. **Step 0, a rented run.** Load both models and their lenses. Check that the lenses read as published,
+4. **Before step 0,** John accepts the Gemma licence on Hugging Face (a roadmap task), and the go is asked
+   with an estimate and a ceiling.
+5. **Step 0, a rented run.** Load both models and their lenses. Check that the lenses read as published,
    using the repository's lens-quality sets. Reproduce the study's positive control. Check that random
    directions can reach the real removal's damage. If they cannot, the design returns to John before
    anything else is spent.
-5. **The pilot half, a rented run:** choose the band and *k* by section 4's rule, and run the
+   It also checks that both clean models still do both kinds of task with the passage placed first.
+6. **The pilot half, a rented run:** choose the band and *k* by section 4's rule, and run the
    sample-size simulation by resampling the pilot's real losses, as in the loop test.
-6. **The test half, a rented run,** read once, under the fixed rules.
-7. **Later, the second half of H1:** a removal of a self-model that leaves the workspace in place, with the
-   prediction that flexible handling survives it. It needs a way to remove a self-model cleanly. That is the
-   same problem the speaker-cue test (H2, ruled second) has to solve. The two are best designed together.
+7. **The test half, a rented run,** read once, under the fixed rules.
+8. **Later, the second half of H1:** a removal of a self-model that leaves the workspace in place, with the
+   prediction that flexible handling survives it. John ruled on 2026-11-26 that it is designed later,
+   together with the speaker-cue test (H2), because both need a clean way to remove a self-model. Until
+   that half is run, an outcome A here is reported as **half of H1** and never as H1 as a whole.
 
 **What carries over from the loop test, unchanged where possible:**
 - the shared-context construction and the dose check;
@@ -292,6 +342,9 @@ What does not carry over is the loop hooks. This test uses the reference impleme
 instead.
 
 ## 10. Choices for John
+
+*All three were ruled on 2026-11-26. The rulings are in section 11 and are written into sections 3, 6 and 9.
+They are kept here as they were put.*
 
 1. **The models.**
    - *Recommended:* Qwen3.5-4B and Gemma 3 4B instruction-tuned. They are two families, both have published
@@ -340,3 +393,25 @@ design recommended, and John chose.
    And workspace directions taken from the wrong item. An outcome counts only if the two agree.
 
 These are written into the next version, 0.2. Version 0.2 then goes to a fresh reviewer's closure check.
+
+## Change log from version 0.1 (the author's own changes, before any review)
+
+1. **John's three choices are written into the body:**
+   - the models, in section 3;
+   - the two comparisons, read together, in section 6;
+   - the self-model half left for later, in section 9, with the rule that an A is reported as half of H1.
+2. **Routine scoring (section 5).** This was the open problem that version 0.1 named. Each routine task now
+   has one right answer and a margin: Yes against No for the anomaly task, the line break against the next
+   word for the wrap task, and the passage's property class against everything outside it for continuation.
+   One unit U serves both cells, and pairs are matched on clean margin.
+3. **Passage before task (sections 4 and 5).** In version 0.1 the doses were only claimed to be "likely"
+   equal. Putting the passage first makes the model's activity on the passage identical between the two
+   cells. The task line's dose is reported and matched separately. Step 0 checks the clean models still do
+   the tasks in that order, because it is a change from the study's prompts.
+4. **The reach check and the positive control (section 6).**
+   - Damage is defined as it was in the loop test.
+   - The random directions get a stated norm and a ceiling of 50 times *k*.
+   - Failing the reach check returns the design to John instead of falling back to one comparison.
+   - The positive control gets its item sets and a threshold on margin.
+5. **The lenses are a third party's fit (section 3).** This is now stated, and step 0's lens check is tied
+   to it.
