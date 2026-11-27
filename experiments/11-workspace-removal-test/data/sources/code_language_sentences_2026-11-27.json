@@ -1,0 +1,22 @@
+{
+ "Rust (programming language)": [
+  "Software developer Graydon Hoare created Rust in 2006 while working at Mozilla, which officially sponsored the project in 2009.",
+  "In 2006, Rust began as a personal project by Mozilla employee Graydon Hoare."
+ ],
+ "Kotlin (programming language)": [],
+ "Scala (programming language)": [
+  "== History ==\nThe design of Scala started in 2001 at the École Polytechnique Fédérale de Lausanne (EPFL) (in Lausanne, Switzerland) by Martin Odersky."
+ ],
+ "Go (programming language)": [
+  "Originally designed in 2007 by Robert Griesemer, Rob Pike, and Ken Thompson, Go was publicly announced in November 2009, and is developed by Google and community contributors.",
+  "There are two major implementations:\n\nThe original, self-hosting compiler toolchain, initially developed inside Google;\nA frontend written in C++, called gofrontend, originally a GCC frontend, providing gccgo, a GCC-based Go compiler; later extended to also support LLVM, providing an LLVM-based Go compiler called gollvm.",
+  "== History ==\nGo was designed at Google in 2007 to improve programming productivity in an era of multicore, networked machines and large codebases.",
+  "The designers wanted to address criticisms of other languages in use at Google, but keep their useful characteristics:\n\nStatic typing and run-time efficiency (like C)\nReadability and usability (like Python)\nHigh-performance networking and multiprocessing\nIts designers were primarily motivated by their shared dislike of C++."
+ ],
+ "TypeScript": [
+  "It is developed by Microsoft as free and open-source software released under the Apache License 2.0.",
+  "== History ==\nTypeScript was released to the public in October 2012, with version 0.8, after two years of internal development at Microsoft.",
+  "Soon after the initial public release, Miguel de Icaza praised the language, but criticized the lack of mature integrated development environment (IDE) support apart from Microsoft Visual Studio, which was unavailable then on Linux and macOS.",
+  "As of April 2021 there is support in other IDEs and text editors, including Emacs, Vim, WebStorm, Atom and Microsoft's own Visual Studio Code."
+ ]
+}

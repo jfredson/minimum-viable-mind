@@ -1,0 +1,124 @@
+{
+ "code_languages": [
+  {
+   "language": "TypeScript",
+   "keyword": "function",
+   "first_developed_at": "Microsoft",
+   "wikipedia": "https://en.wikipedia.org/wiki/TypeScript",
+   "read": "2026-11-27",
+   "supporting_sentence": "== History ==\nTypeScript was released to the public in October 2012, with version 0.8, after two years of internal development at Microsoft.",
+   "keyword_tokens": {
+    "qwen": [
+     "function"
+    ],
+    "gemma": [
+     "function"
+    ]
+   },
+   "org_first_tokens": {
+    "qwen": "Microsoft",
+    "gemma": "Microsoft"
+   },
+   "name_first_tokens": {
+    "qwen": "Type",
+    "gemma": "TypeScript"
+   }
+  },
+  {
+   "language": "Go",
+   "keyword": "func",
+   "first_developed_at": "Google",
+   "wikipedia": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+   "read": "2026-11-27",
+   "supporting_sentence": "== History ==\nGo was designed at Google in 2007 to improve programming productivity in an era of multicore, networked machines and large codebases.",
+   "keyword_tokens": {
+    "qwen": [
+     "func"
+    ],
+    "gemma": [
+     "func"
+    ]
+   },
+   "org_first_tokens": {
+    "qwen": "Google",
+    "gemma": "Google"
+   },
+   "name_first_tokens": {
+    "qwen": "Go",
+    "gemma": "Go"
+   }
+  },
+  {
+   "language": "Rust",
+   "keyword": "fn",
+   "first_developed_at": "Mozilla",
+   "wikipedia": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "read": "2026-11-27",
+   "supporting_sentence": "Software developer Graydon Hoare created Rust in 2006 while working at Mozilla, which officially sponsored the project in 2009.",
+   "keyword_tokens": {
+    "qwen": [
+     "fn"
+    ],
+    "gemma": [
+     "fn"
+    ]
+   },
+   "org_first_tokens": {
+    "qwen": "Mozilla",
+    "gemma": "Mozilla"
+   },
+   "name_first_tokens": {
+    "qwen": "R",
+    "gemma": "Rust"
+   }
+  },
+  {
+   "language": "Kotlin",
+   "keyword": "fun",
+   "first_developed_at": "JetBrains",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kotlin_(programming_language)",
+   "read": "2026-11-27",
+   "supporting_sentence": "In July 2011, JetBrains unveiled Project Kotlin, a new JVM language that had been under development for a year.",
+   "keyword_tokens": {
+    "qwen": [
+     "fun"
+    ],
+    "gemma": [
+     "fun"
+    ]
+   },
+   "org_first_tokens": {
+    "qwen": "Jet",
+    "gemma": "Jet"
+   },
+   "name_first_tokens": {
+    "qwen": "K",
+    "gemma": "Kotlin"
+   }
+  },
+  {
+   "language": "Scala",
+   "keyword": "def",
+   "first_developed_at": "EPFL",
+   "wikipedia": "https://en.wikipedia.org/wiki/Scala_(programming_language)",
+   "read": "2026-11-27",
+   "supporting_sentence": "== History ==\nThe design of Scala started in 2001 at the École Polytechnique Fédérale de Lausanne (EPFL) (in Lausanne, Switzerland) by Martin Odersky.",
+   "keyword_tokens": {
+    "qwen": [
+     "def"
+    ],
+    "gemma": [
+     "def"
+    ]
+   },
+   "org_first_tokens": {
+    "qwen": "EP",
+    "gemma": "EP"
+   },
+   "name_first_tokens": {
+    "qwen": "Scala",
+    "gemma": "Scala"
+   }
+  }
+ ]
+}
