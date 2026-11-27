@@ -266,8 +266,8 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
 - **The flexible cell** is split, because the study found that classification survives removal (RT-526):
   - **The primary reading is further-step tasks.** The model must work out the property and then apply a
     further fact to it: an author in that language; the first letter of a count written as a word; an
-    invention from that period; an instrument used in that field. These are what H1 calls flexible handling.
-  - **The secondary reading is naming tasks:** name the language, the count, the century, the field. They are
+    organisation where a programming language was created; the city whose bank issues a currency. These are what H1 calls flexible handling.
+  - **The secondary reading is naming tasks:** name the language, the count, the programming language, the currency. They are
     reported, and they decide nothing.
   - **The primary flexible reading is the same kind of question as the positive control:** work out a hidden
     fact, then apply a further fact to it. So if the control passes, the flexible excess will be near 1 U
