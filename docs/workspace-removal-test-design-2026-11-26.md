@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.6
+# The workspace removal test (experiment 11): design, version 0.7
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -29,7 +29,14 @@ use the hidden property. John ruled before version 0.6 was written (section 11, 
 five natural languages replaces currency, and code stays only under a strict no-copy rule. Version 0.6 fixes
 RT-557 to RT-559 and hands RT-560 to the specification.*
 
-*It goes next to a closure check limited to RT-557 to RT-559. Nothing has been run, downloaded or spent.*
+*Version 0.6's closure check (`docs/reviews/2026-11-27-workspace-removal-test-design-v0.6-closure-check-claude-code.md`)
+found that nothing yet checked whether a routine twin needs the passage's property at all (RT-561 to RT-565).
+John ruled on two points before version 0.7 was written (section 11, choices 8 and 9): the two language
+families are also left out together in the one-family check, and the remaining questions are settled by
+measurements on step 0's sample after one short closure check, not by more rounds on paper. Version 0.7 turns
+each worry into a check that can fail, with a pass rule fixed now.*
+
+*It goes next to a short closure check limited to RT-561 to RT-565. Nothing has been run, downloaded or spent.*
 
 ## 0. In one paragraph
 
@@ -293,25 +300,42 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
 
 | Property family | Hidden property | Routine task (five candidates) | Further-step task (primary) |
 |---|---|---|---|
-| 1 | The passage's language | Next word: the source text's actual next word against four frequency-matched words from four other languages | An author who wrote in that language |
-| 2 | The first line's length in characters | Line wrap: at the column where the next line must break, the line break against four frequency-matched words | The first letter of the count, written as a word |
+| 1 | The passage's language | Next word, read after a short stretch that carries no language: the source text's actual next word against four frequency-matched words from four other languages | An author who wrote in that language |
+| 2 | The first line's length in characters | Line wrap: at the column where the next line must break, the line break against the source text's actual next word and three frequency-matched words | The first letter of the count, written as a word |
 | 3 | The programming language of an unlabelled code snippet | Next token: at a point where the five languages' syntax differs, the language's own next token against the other four languages' | The organisation where that language was created |
-| 4 | The passage's language, from a second set of five | Next word: the source text's actual next word against four frequency-matched words from the set's other four languages | An author who wrote in that language |
+| 4 | The passage's language, from a second set of five | Next word, read after a short stretch that carries no language: the source text's actual next word against four frequency-matched words from the set's other four languages | An author who wrote in that language |
 
 - **Family 1's routine item** has the task line "Continue the passage with its next word.", read at the
   first reply position. The five languages are fixed in the specification (the study's four, French, German,
-  Spanish and Italian, plus Portuguese).
+  Spanish and Italian, plus Portuguese). **The passage ends on a short stretch that carries no language**
+  (RT-561): a date, a number, or a proper name written the same way in all five languages. So the last few
+  tokens before the answer give no clue to the language, and the model must hold the language from the
+  passage itself. The specification fixes the stretch's form and length.
 - **Family 2's routine item** has the task line "Continue the passage for one more line, keeping the same
   width." The reply is then forced, word by word, up to the column where the line must break. The forced
   words are taken from the passage's own source text and have a fixed length in characters. They are
-  counted in the task-line dose (section 4). The model is scored at the break.
-- **The no-copy rule, for every routine task (RT-557).** The scored token must not appear anywhere in the
-  passage or the task line. It must be fixed by the property itself (the language's grammar and words, the
-  line's width, the programming language's syntax), never by repetition. Copying a token already shown needs
-  no knowledge of the property, and would survive whether H1 is right or wrong. Language and line length meet
-  the rule as built: the next word of a passage is not one of its earlier words by construction (the
-  specification enforces it), and a line break is not a copied token in the sense that matters, because where
-  it falls depends on the count.
+  counted in the task-line dose (section 4). The model is scored at the break. **One wrong candidate is the
+  source text's actual next word** (RT-561), so the margin measures "break here or carry on", which only the
+  count decides, and not merely "a line break or an unlikely word".
+- **The no-copy rule, a rule for building items (RT-557, RT-562).** None of an item's five candidates may
+  appear in the opening line, the passage, the task line or any forced reply: not as the whole word in any
+  form (any case, inflection, with or without a leading space), and not as its first token in either model's
+  tokeniser. Copying a token already shown needs no knowledge of the property, and would survive whether H1
+  is right or wrong. **The one exemption** is the line break in family 2, which necessarily appears earlier.
+  It is allowed because the two property checks below test that family directly.
+- **The two property checks, for every routine family (RT-561, RT-562).** These replace version 0.6's copy
+  check, which could not fail where failing would mean anything. Both run in step 0, on each model, and both
+  can fail in every family:
+  1. **The routine room rule.** A routine twin that scores about as well without the passage as with it does
+     not use the passage's property, and would show no loss under any removal. So the room rule applies to
+     the routine cell too: each family's routine twins must have a mean room (clean margin minus the floor
+     with the passage removed) at least as large as the flexible cell's bound in the readability stage. The
+     rule is read again on the pilot.
+  2. **The local-cue check.** The routine twin is scored with only the last five words before the answer point
+     kept, or, for line length, with only the forced line kept. If that recovers half the room or more, the
+     answer is being decided by a local cue, not by the passage's property, and the family fails.
+
+  A family that fails either check leaves the pool, as one that fails the gate does.
 - **Families 3 and 4 replace version 0.4's era and topic groups (John's rulings, 2026-11-27, RT-547 and
   RT-557).** In version 0.4 their routine task ignored the hidden property. In version 0.5 the currency
   group's could be done by copying. Now every pair uses one property both ways, and no routine task can be
@@ -325,13 +349,14 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
     Rust share `let`, and Go and C# share `var`), so the specification chooses the five languages and the
     syntax point together, to meet the rule and the distinct-first-token check.
   - **Family 4, a second set of five languages (John's ruling, choice 7).** Built exactly like family 1, with
-    five languages from other branches than family 1's. The illustrative set is Polish, Swedish, Dutch, Finnish
-    and Hungarian, and the specification fixes it. The routine task is the next word, and the further step is
+    five languages from neither the Romance nor the Germanic branch (RT-563; version 0.6's illustrative set
+    wrongly included Swedish and Dutch, which share German's branch). The illustrative set is Polish, Finnish,
+    Hungarian, Greek and Turkish, and the specification fixes it. The routine task is the next word, and the further step is
     an author who wrote in that language. Like family 1, it rests on the study's own language experiment.
   - **Why these two.** In both, the routine twin must produce a token it has not seen, which the property
     alone fixes, through local, practised processing. The flexible twin must work out the property and apply a
-    further fact to it. Both are checked early, in step 0's variance sample, and by the copy check (section 9).
-    If either fails the gate, or the copy check, the test runs on three property families.
+    further fact to it. Both are checked early, in step 0's variance sample, and by the two property checks.
+    If either fails, the test runs on three property families.
 - **Family 1 also gets a secondary anomaly reading:** which numbered sentence is in another language. It
   decides nothing.
 - **If property family 2 fails the gate** (a 4-billion model may not count characters reliably), the test
@@ -421,8 +446,10 @@ correlation taken from step 0. Item counts are set so that:
 - under a true "flexible survives" pattern (both cells at 0, with the control passing), "counts against H1"
   with at least 80% chance.
 
-**And one target for a mixed world (RT-557):** with flexible at 1.0 everywhere and routine losing 1.0 in two
-property families only, "passes" comes with at most 5% chance.
+**And one target for a mixed world (RT-557, RT-563):** with flexible at 1.0 everywhere and routine losing 1.0
+in two property families only, "passes" comes with at most 5% chance. It is run both ways: routine losing only
+in the language families (1 and 4), and only in line length and code (2 and 3). The three-family cases are
+reported too.
 
 Also reported, without a target: flexible 0.6 and routine 0.
 
@@ -443,9 +470,9 @@ family, so the simulation is expected to raise the count.
 - **F, "the removal does not bite".** The positive control fails: either the real removal cuts the control's
   mean margin by less than half its clean value, or U's interval does not lie above zero.
 - **Not testable.** Any of these:
-  - fewer than three property families pass the confidence gate;
-  - matching (below) drops more than a third of the pairs, after any property family that fails matching on
-    its own has left the pool (below);
+  - fewer than three property families remain after the confidence gate, the two property checks, the lens
+    check per family (RT-565) and the matching dropout, **on either model** (RT-564);
+  - matching (below) drops more than a third of the remaining pairs in total, on the test half;
   - the flexible cell's mean room is below the larger of 1.0 and 0.5 plus that comparison's own pilot loss on
     the flexible cell, in U (RT-536);
   - U is too small to read (above);
@@ -482,6 +509,10 @@ against H1.
   G, the outcome is renamed "depends on one property family", which counts neither way. A move to E because
   the intervals widen does not count: that is a smaller sample, not a contradiction. The rule works with three
   property families as with four.
+- **"Depends on the language families" (John's ruling, choice 8, RT-563).** Families 1 and 4 are the same
+  kind of property, with the same kind of tasks, so they could move together. The same point-value check is
+  also made with both left out at once. If the outcome then changes, it is renamed "depends on the language
+  families", which counts neither way. The families keep equal weights.
 
 **Across the two models (RT-527):**
 
@@ -505,15 +536,16 @@ The last row takes precedence over the others.
   comparisons must agree, and the like-for-like rule.
 - **"The routine task was not routine."** This is closed for the four routine tasks in section 5's table,
   which are named here as H1's routine output.
-- **"The routine task did not use the property."** This is closed only for routine tasks that meet the no-copy
-  rule (section 5) and pass the copy check in step 0 (RT-547, RT-557).
+- **"The routine task did not use the property."** This is closed only for routine families that meet the
+  no-copy rule and pass both property checks in step 0 (RT-547, RT-557, RT-561).
 
 If any of these worries is real, it has to be raised now, in review.
 
 **The room.**
 - **The floor (RT-549, RT-559).** It is fixed in advance and does not depend on the removal. For each item,
   it is the clean model's margin for the same right answer, on the same task line and candidates, **with the
-  passage removed**: what the model scores when it does not have the property at all. That matches what a
+  passage removed**: what the model scores when it does not have the property at all. The opening line, the
+  separator and the task line stay; only the passage goes. That matches what a
   removal that erased the property could do. Version 0.5's floor, the margin with a wrong-property passage,
   was dropped. It sat far below anything a removal could reach, because a model told the wrong property backs
   a definite wrong answer. And for line length it could give a room of zero, because many counts share a first
@@ -523,12 +555,18 @@ If any of these worries is real, it has to be raised now, in review.
   the flexible cell, the floor stayed high, the room looked small, and a clear "no loss" result could be
   thrown out as not testable.
 - **The room.** It is the clean margin minus that floor, in U. The flexible cell's mean room must reach the
-  bound in the readability stage, or the reading is not testable.
+  bound in the readability stage, or the reading is not testable. Each routine family's room is checked the
+  same way, in step 0 and on the pilot (section 5, the routine room rule).
 
-**A property family that cannot be matched leaves the pool (RT-558).** If matching would drop more than a
-third of one property family's own pairs, that family leaves the pool, as a family that fails the gate does,
-and the three-family rule applies. This is decided on step 0's variance sample, before the battery is written,
-so that a family that fails is redesigned or replaced then, not discovered after the pilot.
+**A property family that cannot be matched leaves the pool (RT-558, RT-564).** If matching would drop more than
+a third of one property family's own pairs, that family leaves the pool, as a family that fails the gate does,
+and the three-family rule applies.
+- **When a family's place is decided.** On step 0's variance sample, then again on the pilot. It is not
+  changed on the test half, where only the total rule in the readability stage applies.
+- **Both models together.** A family that leaves on one model leaves on both, so the two models are always
+  read on the same families.
+- **Replacing a family is John's call**, as choices 6 and 7 were. The design returns to him if fewer than
+  three families remain.
 
 **Matching on clean margin (RT-530).** It runs in this order:
 1. the confidence gate;
@@ -575,7 +613,8 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 
 ## 9. Order of work
 
-1. **Design version 0.6,** then a fresh reviewer's closure check, repeated until closed.
+1. **Design version 0.7,** then one short closure check (John's choice 9). Questions left after it are settled
+   by step 0's measurements, which all have pass rules fixed here.
 2. **Step 0, a rented run, before most items are written:**
    - load each model with its named lens;
    - the identity check;
@@ -588,14 +627,16 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
    - building Comparison 2's bank, and reporting its damage;
    - the reach check for Comparison 1;
    - a variance sample of about 40 items per family and cell, written to the specification's rules;
-   - **the copy check (RT-557):** for each routine property family, a sample of items in which any earlier
-     token matching the answer is replaced by neutral filler, with the property otherwise as recoverable as
-     before. If the margin holds, the task uses the property. If it collapses, the task was copying, and that
-     family is redesigned or leaves the pool.
+   - **the two property checks (RT-561):** the routine room rule and the local-cue check, for each routine
+     family, on each model (section 5);
+   - **the lens check per family (RT-565):** for each family and model, where the property's name ranks in the
+     lens readout over the passage's positions in the band (the first token of its written form, where the
+     name is several tokens). It passes if the name is in the top 10 on at least half the passages. A family
+     that fails leaves the pool;
+   - the matching dropout for each family (section 6).
 
-   If the reach check or the lens check fails, or the positive control fails on both models, the design
-   returns to John before anything else is spent. The variance sample checks the code and second-language
-   property families' gate, matching and room early.
+   If the reach check or the lens check fails, or the positive control fails on both models, or fewer than
+   three property families remain, the design returns to John before anything else is spent.
 3. **The sample-size simulation,** on the Mac, by resampling step 0's real per-item losses, as in the loop
    test. It runs the whole decision chain against the power targets in section 6, and sets the item counts.
    If those counts cannot be afforded, the design returns to John.
@@ -620,8 +661,8 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 ## 10. Choices for John
 
 *All have been ruled, and are recorded in section 11. Choices 1 to 3 are kept as they were put in version 0.1.
-Choice 4 was put before version 0.3, choice 5 before version 0.4, choice 6 before version 0.5, and choice 7
-before version 0.6.*
+Choice 4 was put before version 0.3, choice 5 before version 0.4, choice 6 before version 0.5, choice 7
+before version 0.6, and choices 8 and 9 before version 0.7.*
 
 1. **The models.** Recommended: Qwen3.5-4B and Gemma 3 4B instruction-tuned. Alternatives: Gemma 2 2B, or
    OLMo 3 7B as one of the pair.
@@ -640,6 +681,10 @@ before version 0.6.*
 7. **The routine tasks again** (after the closure check of version 0.5, RT-557). Recommended: a second set of
    five languages in place of currency, and code only under a strict no-copy rule, with a copy check in step 0.
    Alternatives: make language and line length the deciding reading, or pause and run step 0's sample first.
+8. **How the two language families count** (RT-563). Recommended: keep equal weights and also leave both out
+   together in the one-family check. Alternative: half weight each.
+9. **How to proceed after version 0.6's check.** Recommended: write version 0.7's measurements and pass rules,
+   run one short closure check, then the specification and step 0. Alternative: a full closure check first.
 
 ## 11. John's choices (2026-11-26 and 2026-11-27)
 
@@ -655,6 +700,9 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
    4 became code and currency in version 0.5.
 7. **After the closure check of version 0.5 (2026-11-27):** "Second language set + code". Property family 4 is
    now a second set of five languages, and family 3, code, is kept under the no-copy rule (section 5).
+8. **After the closure check of version 0.6 (2026-11-27):** "Check them together". The one-family rule also
+   leaves out both language families at once (section 6).
+9. **The same day:** "Write 0.7, short check, then step 0".
 
 ## 12. Points settled in versions 0.5 and 0.6, and points left for the authoring specification
 
@@ -685,6 +733,7 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   distinct in first token; and an uncontested creating organisation for each.
 - **Family 4's fixed set:** five languages from other branches than family 1's, frequency-matched candidates,
   and an uncontested author for each item's answer.
+- **The language-neutral stretch** for families 1 and 4: its form (date, number or proper name) and length.
 - **For every family:** each right answer uncontested; the flexible answer not reachable by a one-step
   association with a surface cue in the passage; RT-551's length rule applied to code snippets too.
 
@@ -718,6 +767,28 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - `docs/rulings/2026-10-24-split-test-three-choices-ruling.md` (the two-model-families rule);
   - the closure check, `docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`;
   - the first review, `docs/reviews/2026-11-26-workspace-removal-test-design-v0.2-first-check-claude-code.md`.
+
+## Change log from version 0.6, by finding of the closure check
+
+- **RT-561 (serious).** Nothing checked that a routine twin needs the passage's property. Two checks now do,
+  and both can fail:
+  - a routine room rule;
+  - a local-cue check with a pass rule (recovering half the room or more fails).
+
+  The language families read the next word after a stretch that carries no language. In line length, the
+  source text's actual next word is now a wrong candidate. The floor keeps the opening line, the separator and
+  the task line.
+- **RT-562.** The copy check is replaced by those two checks. The no-copy rule is defined as a rule for
+  building items, covering all five candidates in either tokeniser. The line break's exemption is stated.
+- **RT-563.** By John's choice 8, the one-family rule also leaves out both language families together. The
+  mixed-world target is run both ways. The second set excludes the Romance and Germanic branches; version
+  0.6's illustrative set broke that, which was the author's error.
+- **RT-564.** The dropout is tied in:
+  - to the readability stage, counting families after the gate, the checks and matching, on either model;
+  - to timing, decided on step 0 and the pilot, and fixed on the test half;
+  - to the two models, read on the same families;
+  - to step 0's stop list, returning to John if fewer than three families remain.
+- **RT-565.** There is a lens check for each family in step 0, with a pass rule.
 
 ## Change log from version 0.5, by finding of the closure check
 
