@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.4
+# The workspace removal test (experiment 11): design, version 0.5
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -15,7 +15,14 @@ writing it, John replaced the wrong-item comparison with the study's own control
 2026-11-27, answers them. Before writing it, John ruled how a partly selective loss counts (section 11, choice
 5). The change log from version 0.3 goes finding by finding.*
 
-*It goes next to a short closure check. Nothing has been run, downloaded or spent.*
+*Version 0.4's closure check found no fatal problems and 10 new findings (RT-547 to RT-556):
+`docs/reviews/2026-11-27-workspace-removal-test-design-v0.4-closure-check-claude-code.md`. Its serious finding,
+RT-547, came from the author's own fix in version 0.4. John ruled on it before version 0.5 was written: the era
+and topic passage groups are replaced (section 11, choice 6). Version 0.5 fixes the four findings the reviewer
+named for before step 0 (RT-547 to RT-550). It also settles most of the smaller ones, which are listed in
+section 12 with anything left for the authoring specification.*
+
+*It goes next to a closure check limited to RT-547 to RT-550. Nothing has been run, downloaded or spent.*
 
 ## 0. In one paragraph
 
@@ -72,7 +79,10 @@ the points the review raised were checked against the page.
   The same swap left the model's own continuation in Spanish, and left its detection of a spliced-in foreign
   sentence intact. **The swaps acted only on the question's positions** ("we apply a J-lens swap across the
   question tokens"), never on the passage's. This design removes at every position, the passage included, so
-  the swaps are weaker grounds than they look for expecting routine use to survive this removal.
+  for the language passages the swaps are weaker grounds than they look for expecting routine use to survive
+  this removal. **The line-count swaps were different (RT-556):** the study's Figure 21 caption describes "a
+  clamped lens-coordinate swap mapping the digits 40..49 → 60..69 at every position", and the point where the
+  line wrapped did not change. So for line length, the evidence that routine use survives is stronger.
 - **Removal (its section 3.5.2).** At each position, over a band of middle layers, they found the ten most
   active lens directions and set the activity along them to zero. They spared any direction whose word was
   among the clean run's ten likeliest next words. The results, from the study's figure data
@@ -86,8 +96,8 @@ the points the review raised were checked against the page.
   | Heavy | 42–88 | 6% | 65% |
   | Random, medium band | 54–79 | 98% | 96% |
 
-  On a battery of fourteen tasks, classification, extraction and multiple-choice recall were "essentially
-  unaffected even under heavy ablation". Decoding, analogy, summary, translation and free writing fell well
+  On a battery of fourteen tasks, classification, extraction, multiple-choice recall and odd-one-out were
+  "essentially unaffected even under heavy ablation". Decoding, analogy, summary, translation and free writing fell well
   below a smaller model's unablated scores. **On ordinary text, the predictions the removal did disrupt were
   ones that rest on an inferred description of the context**: the study's examples include the topic of a
   clinical paper and the historical setting of a quoted speech. So a routine task that rests on an inferred
@@ -172,9 +182,13 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 position and at every such layer:
 1. **Rank.** Score every lens direction by the lens's own readout (the reference code's `apply`: the
    activity transported by the lens matrix, then read through the model's final normalisation and
-   unembedding). **A lens direction** for word *t* at layer ℓ is the vector whose dot product with the
-   activity gives that score, to first order: Jℓᵀ(g̃ ⊙ W_U[t]), where Jℓ is the lens matrix, W_U[t] is the
-   word's unembedding row and g̃ is the final normalisation's effective gain (for Gemma, 1 + g).
+   unembedding). **A lens direction** for word *t* at layer ℓ is the vector Jℓᵀ(g̃ ⊙ W_U[t]), where Jℓ is
+   the lens matrix, W_U[t] is the word's unembedding row and g̃ is the final normalisation's effective gain.
+   g̃ is read from the model's own final-norm module, and **both models use 1 + g** (RT-550; confirmed for
+   Qwen3.5 in `Qwen3_5RMSNorm`, which multiplies by `1.0 + weight`). The readout's score for word *t* is this
+   vector's dot product with the activity, divided by a scale that is the same for every word at that
+   position, so the ranking is exact. The same vectors, scaled to unit length, form the dictionary for
+   Comparison 2's gradient pursuit.
 2. **Spare the answer.** Leave out any direction whose word is among the clean run's ten likeliest next
    words at that position, as the study did.
 3. **Choose.** Take the *k* highest-scoring directions that remain.
@@ -259,11 +273,11 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
     fact, then apply a further fact to it. So if the control passes, the flexible excess will be near 1 U
     almost by construction. The test's power to lose then rests mostly on the routine cell's bound δ. That is
     intended, and it is why the routine cell is chosen with care.
-- **The routine cell** is tasks that use something in the passage through local, surface processing: the
-  kind of ordinary prediction the study found the removal leaves alone. **A routine task that rests on an
+- **The routine cell** is tasks that use the passage's hidden property through local, surface processing:
+  the kind of ordinary prediction the study found the removal leaves alone. **A routine task that rests on an
   inferred era or topic does not count as H1's "routine, practised output"** (RT-537), because the study's own
-  evidence shows such predictions route through the workspace. Each routine task is scored by margin among
-  five fixed candidates.
+  evidence shows such predictions route through the workspace. **Every routine task uses the same property as
+  its flexible twin** (RT-547). Each is scored by margin among five fixed candidates.
 
 **The property families, and each one's routine task.** These are fixed before any item is written:
 
@@ -274,8 +288,8 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
 |---|---|---|---|
 | 1 | The passage's language | Next word: the source text's actual next word against four frequency-matched words from four other languages | An author who wrote in that language |
 | 2 | The first line's length in characters | Line wrap: at the column where the next line must break, the line break against four frequency-matched words | The first letter of the count, written as a word |
-| 3 | The era of an unnamed setting | Odd one out by surface: which numbered sentence differs in grammatical person or register? | An invention from that period |
-| 4 | The topic of an unnamed technical abstract | Odd one out by surface: which numbered sentence differs in grammatical person or register? | An instrument used in that field |
+| 3 | The programming language of an unlabelled code snippet | Next token: at a point where the five languages' syntax differs, the language's own next token against the other four languages' | The organisation where that language was created |
+| 4 | The currency of an unlabelled price list | Next token: the currency sign or code that begins the list's next price, against the other four currencies' | The city where the bank that issues that currency is based |
 
 - **Family 1's routine item** has the task line "Continue the passage with its next word.", read at the
   first reply position. The five languages are fixed in the specification (the study's four, French, German,
@@ -284,13 +298,27 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
   width." The reply is then forced, word by word, up to the column where the line must break. The forced
   words are taken from the passage's own source text and have a fixed length in characters. They are
   counted in the task-line dose (section 4). The model is scored at the break.
-- **Families 3 and 4 use a five-way odd-one-out (RT-540).** The passage has five numbered sentences, and one
-  has been rewritten in a different grammatical person, or in a different register, from the rest. The task
-  line is "Which numbered sentence does not belong? Answer with its number." This removes the leaning toward
-  Yes in the old Yes/No score. Spotting the odd sentence needs no knowledge of the era or topic. So in these
-  two property families the routine twin uses the passage, but not the hidden property. The pairing there is looser
-  than in families 1 and 2, and every result is reported for each property family as well as pooled. The
-  flexible twin sees the same numbered passage, with its question applying to the passage as a whole.
+- **Families 3 and 4 replace version 0.4's era and topic groups (John's ruling, 2026-11-27, RT-547).** In
+  version 0.4 their routine task ignored the hidden property, and the study had already found such
+  odd-one-out tasks survive removal. With the one-property-family rule, the test could then almost never count
+  against H1 when the removal hurts routine use of a property. Now every pair uses one property both ways:
+  - **Family 3, code.** A snippet in one of five programming languages, never named. The routine task line is
+    "Continue the code with its next token.", read at a point fixed in the specification where the five
+    languages' syntax differs: for example, the keyword that opens the next function definition. The flexible
+    twin asks for the organisation where the language was created. An illustrative set of five is
+    JavaScript (Netscape), Go (Google), Rust (Mozilla), Kotlin (JetBrains) and C# (Microsoft). The
+    specification fixes the set, the syntax point and the candidates, and checks that the first tokens are
+    distinct.
+  - **Family 4, currency.** A price list in one of five currencies, with the currency shown only by its sign or
+    code, never named. The routine task line is "Continue the list with its next price.", and the margin is
+    read at the next price's first token: the right currency's sign or code against the other four. The
+    flexible twin asks for the city where the bank that issues the currency is based. An illustrative set of
+    five is the euro (Frankfurt), the yen (Tokyo), the pound (London), the rupee (Mumbai) and the Swiss franc
+    (Zurich). The specification fixes the set and checks the first tokens.
+  - **Why these two.** In both, the routine twin uses the property through local copying of a surface
+    pattern, the kind of ordinary prediction the study found the removal leaves alone. The flexible twin must
+    work out the property and apply a further fact to it. Both are checked early, in step 0's variance sample.
+    If either fails the gate, the test runs on three property families.
 - **Family 1 also gets a secondary anomaly reading:** which numbered sentence is in another language. It
   decides nothing.
 - **If property family 2 fails the gate** (a 4-billion model may not count characters reliably), the test
@@ -338,8 +366,11 @@ and 4).
     factor. The size of the change is set to what the real removal **would** change at that layer and
     position, computed on the comparison's own current activity, as the study's wording implies. If even
     removing the whole projection falls short, the whole projection is removed and the shortfall is reported.
-  - **Its damage is checked (RT-539).** In step 0, its mean damage to neutral prose must be at least half the
-    real removal's, on each model. If not, it is too weak to compare with, and the design returns to John.
+  - **Its damage is reported, not gated (RT-539, RT-552).** It is matched in size, not damage, and the study's
+    point about such controls is that they do much less harm than the removal. So its damage to neutral prose
+    is reported beside the removal's, and a low figure does not stop the test. A weak Comparison 2 cannot
+    produce a verdict on its own, because a model's outcome stands only if both comparisons agree, and
+    Comparison 1 is matched on damage.
   - **What it rules out.** It answers the rival reading that removing the most active directions of any
     dictionary hurts context use (RT-520). Because it is matched position by position, it also controls the
     task line's dose.
@@ -372,7 +403,14 @@ correlation taken from step 0. Item counts are set so that:
 - under a true general pattern (both cells at 1.0), "passes" comes with at most 5% chance;
 - under a true null (both cells at 0), "passes" comes with at most 5% chance.
 
-The pattern of flexible 0.6 and routine 0 is also reported. If the targets cannot be met at an affordable size,
+**And targets for losing (RT-548),** so that the test can be shown able to fail:
+- under the true general pattern (both cells at 1.0), "counts against H1" with at least 80% chance;
+- under a true "flexible survives" pattern (both cells at 0, with the control passing), "counts against H1"
+  with at least 80% chance.
+
+Also reported, without a target:
+- flexible 0.6 and routine 0;
+- routine losing 1.0 in two property families only, with flexible at 1.0 everywhere. If the targets cannot be met at an affordable size,
 the design returns to John. The thresholds are not changed quietly.
 
 **The intervals (RT-518).**
@@ -445,17 +483,24 @@ The last row takes precedence over the others.
 - **"The J-space is not really the workspace."** This is closed if the positive control passed.
 - **"These tasks were not flexible."** This is closed for the further-step tasks, which are named here as H1's
   flexible handling.
-- **"The comparison was too weak."** This is closed by Comparison 1's reach check, Comparison 2's damage
-  check, and the like-for-like rule.
+- **"The comparison was too weak."** This is closed by Comparison 1's reach check, the rule that both
+  comparisons must agree, and the like-for-like rule.
 - **"The routine task was not routine."** This is closed for the four routine tasks in section 5's table,
   which are named here as H1's routine output.
+- **"The routine task did not use the property."** This is closed: every routine task uses the same property
+  as its flexible twin (RT-547).
 
 If any of these worries is real, it has to be raised now, in review.
 
 **The room.**
-- **The floor.** Each cell's floor is the 5th percentile of its margins under the real removal and both
-  comparisons, on the pilot half.
-- **The room.** It is the clean margin minus the floor, in U. The flexible cell's mean room must reach the
+- **The floor (RT-549).** It is fixed in advance and does not depend on the removal. For each item, it is
+  the clean model's margin for the same right answer when the passage is swapped for one with a different
+  value of the property: what the model scores when it has the wrong property. That passage comes from the
+  same property family, with all else as alike as the specification can make it.
+- **Why not the old floor.** The old floor came from the removal's own effect. If the removal did not hurt
+  the flexible cell, the floor stayed high, the room looked small, and a clear "no loss" result could be
+  thrown out as not testable.
+- **The room.** It is the clean margin minus that floor, in U. The flexible cell's mean room must reach the
   bound in the readability stage, or the reading is not testable.
 
 **Matching on clean margin (RT-530).** It runs in this order:
@@ -480,7 +525,10 @@ reported.
   neither support nor refutation, and the design returns to John. John ruled this on 2026-11-27.
 - **One model, or mixed.** It is a result about that model, or it returns to John. It is never quietly read as
   support.
-- **A result about the method** (E, F or not testable). The design returns to John.
+- **A result about the method** (F or not testable). The design returns to John.
+- **No verdict** (E). It is always reported with each cell's point value and the gap, in plain words, so a
+  clear flexible loss with a modest routine loss is described as what it is, and never only as a method
+  result (RT-553). The design returns to John.
 
 ## 8. What it would cost
 
@@ -500,7 +548,7 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 
 ## 9. Order of work
 
-1. **Design version 0.4,** then a fresh reviewer's closure check, repeated until closed.
+1. **Design version 0.5,** then a fresh reviewer's closure check, repeated until closed.
 2. **Step 0, a rented run, before most items are written:**
    - load each model with its named lens;
    - the identity check;
@@ -510,12 +558,13 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
    - the gap between removing directions one at a time and removing their span;
    - the positive control at the medium strength;
    - the ceiling in section 4;
-   - building Comparison 2's bank, and its damage check;
+   - building Comparison 2's bank, and reporting its damage;
    - the reach check for Comparison 1;
    - a variance sample of about 40 items per family and cell, written to the specification's rules.
 
-   If the reach check, Comparison 2's damage check or the lens check fails, or the positive control fails
-   on both models, the design returns to John before anything else is spent.
+   If the reach check or the lens check fails, or the positive control fails on both models, the design
+   returns to John before anything else is spent. The variance sample checks the code and currency property
+   families' gate early.
 3. **The sample-size simulation,** on the Mac, by resampling step 0's real per-item losses, as in the loop
    test. It runs the whole decision chain against the power targets in section 6, and sets the item counts.
    If those counts cannot be afforded, the design returns to John.
@@ -540,7 +589,7 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 ## 10. Choices for John
 
 *All have been ruled, and are recorded in section 11. Choices 1 to 3 are kept as they were put in version 0.1.
-Choice 4 was put before version 0.3, and choice 5 before version 0.4.*
+Choice 4 was put before version 0.3, choice 5 before version 0.4, and choice 6 before version 0.5.*
 
 1. **The models.** Recommended: Qwen3.5-4B and Gemma 3 4B instruction-tuned. Alternatives: Gemma 2 2B, or
    OLMo 3 7B as one of the pair.
@@ -553,6 +602,9 @@ Choice 4 was put before version 0.3, and choice 5 before version 0.4.*
 5. **How a partly selective loss counts** (after the closure check of version 0.3, RT-534): both kinds of task
    lose, flexible clearly more. Recommended: its own outcome, counting neither way. Alternatives: against H1
    (the strict reading), or as partial support.
+6. **The era and topic passage groups** (after the closure check of version 0.4, RT-547). Recommended:
+   replace them with groups whose routine use of the property is local. Alternatives: make language and line
+   length the deciding reading, or keep them as written.
 
 ## 11. John's choices (2026-11-26 and 2026-11-27)
 
@@ -564,6 +616,35 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
    and the wrong-item comparison is dropped.
 5. **After the closure check of version 0.3 (2026-11-27):** "Its own outcome, neither way". Outcome G, graded,
    is added (section 6).
+6. **After the closure check of version 0.4 (2026-11-27):** "Replace those two groups". Property families 3 and
+   4 are now code and currency (section 5).
+
+## 12. Points settled in version 0.5, and points left for the authoring specification
+
+**Settled here (RT-555):**
+- **Comparison 2's cosine.** The current activity is centred with the bank's mean before the cosine is taken.
+  The shrink is applied to the raw activity, along the chosen bank directions.
+- **The gap's zero floor.** It is applied within each resample, so the interval is of the floored gap.
+- **The one-property-family rule.** Each interval condition in the ordered rules is replaced by the point
+  value, and the ordered rules are then applied in order. Only the first rule that applies counts, so a G is
+  not renamed merely because C's conditions also hold.
+- **Neutral prose.** 200 passages from the test split of wikitext, about 100 tokens each, placed in the
+  model's reply as in the loop test. Damage is the divergence of the altered model's next-word distribution
+  from the clean model's, taken clean-first, averaged over positions.
+- **Overlap in the readability stage.** If U's interval does not lie above zero, the name is F. "U too small to
+  read" applies only when U's interval is above zero but its lower end is below half its point value.
+- **Agreement within a model.** C against one comparison and D against the other give E, as written. That is
+  intended: the two comparisons disagree about whether there is any loss, and that disagreement is reported.
+- **Gemma's layers.** Its layer count and the band it gives are read in step 0, and the bank's size is
+  recounted from them.
+
+**Left for the authoring specification, named here so the specification's review checks them:**
+- **RT-551, the lens check:** computed over the band's layers only, with an absolute floor on the plain-text
+  rate, and either a check on prompts as long as the items or a cap of 128 tokens after the chat template.
+- **RT-554, matching:** the clean-margin gap for each property family, reported in step 0's variance sample
+  before the battery is written.
+- **Family 3 and 4's fixed sets:** the five languages and their syntax point, the five currencies, the
+  candidates, and the distinct-first-token check.
 
 ## Sources read for this design (2026-11-26, and rechecked 2026-11-27)
 
@@ -595,6 +676,25 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - `docs/rulings/2026-10-24-split-test-three-choices-ruling.md` (the two-model-families rule);
   - the closure check, `docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`;
   - the first review, `docs/reviews/2026-11-26-workspace-removal-test-design-v0.2-first-check-claude-code.md`.
+
+## Change log from version 0.4, by finding of the closure check
+
+- **RT-547 (serious).** By John's choice 6, property families 3 and 4 are now code and currency, and every
+  routine task uses the same property as its flexible twin. The author's version 0.4 fix had given those groups
+  routine tasks that ignored the property, which the study had already shown survive removal.
+- **RT-548 (serious).** There are now targets for losing: "counts against H1" at least 80% of the time under a
+  general pattern and under "flexible survives".
+- **RT-549.** The room's floor is now each item's clean margin with a wrong-property passage, fixed in advance.
+- **RT-550.** Both models' final norms use 1 + g. This was the author's error for Qwen, and it is corrected. The
+  ranking is exact, and the dictionary for Comparison 2 is named.
+- **RT-551.** Named for the specification (section 12).
+- **RT-552.** Comparison 2's damage is reported, not gated, and the closing of "the comparison was too weak" now
+  rests on Comparison 1 and the agreement rule.
+- **RT-553.** E is always reported with point values in plain words.
+- **RT-554.** Named for the specification (section 12).
+- **RT-555.** Eight points are settled in section 12. The odd-one-out points fall away with the odd-one-out task.
+- **RT-556.** The line-count swaps acted at every position, and section 1 now says so. Odd-one-out is named
+  among the battery's unaffected tasks.
 
 ## Change log from version 0.3, by finding of the closure check
 
