@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.3
+# The workspace removal test (experiment 11): design, version 0.4
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -10,7 +10,12 @@ tested first (`docs/rulings/2026-11-26-open-questions-ruling.md`). John made its
 on John's "Yes, write 0.3", answers every finding. The change log at the end goes finding by finding. Before
 writing it, John replaced the wrong-item comparison with the study's own control (section 11, choice 4).*
 
-*It goes next to a fresh reviewer's closure check. Nothing has been run, downloaded or spent.*
+*Version 0.3's closure check found no fatal problems and 13 new findings (RT-534 to RT-546):
+`docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`. Version 0.4, written
+2026-11-27, answers them. Before writing it, John ruled how a partly selective loss counts (section 11, choice
+5). The change log from version 0.3 goes finding by finding.*
+
+*It goes next to a short closure check. Nothing has been run, downloaded or spent.*
 
 ## 0. In one paragraph
 
@@ -24,9 +29,9 @@ shared workspace the account describes:
 The study never ran its removal on a matched pair of routine and flexible questions about the same passage.
 This test does that, with four more things added:
 - a party that is not the model's maker runs it;
-- it runs on open models of two families;
+- it runs on open models of two model families;
 - the ways it could count against the account are fixed first;
-- two comparisons are matched on damage, one of them position by position as in the study's own control.
+- two comparisons: one matched on damage, and the study's own control, matched in size at every position.
 
 ## 1. Where this comes from
 
@@ -65,7 +70,9 @@ the points the review raised were checked against the page.
     Hugo).
 
   The same swap left the model's own continuation in Spanish, and left its detection of a spliced-in foreign
-  sentence intact.
+  sentence intact. **The swaps acted only on the question's positions** ("we apply a J-lens swap across the
+  question tokens"), never on the passage's. This design removes at every position, the passage included, so
+  the swaps are weaker grounds than they look for expecting routine use to survive this removal.
 - **Removal (its section 3.5.2).** At each position, over a band of middle layers, they found the ten most
   active lens directions and set the activity along them to zero. They spared any direction whose word was
   among the clean run's ten likeliest next words. The results, from the study's figure data
@@ -81,13 +88,21 @@ the points the review raised were checked against the page.
 
   On a battery of fourteen tasks, classification, extraction and multiple-choice recall were "essentially
   unaffected even under heavy ablation". Decoding, analogy, summary, translation and free writing fell well
-  below a smaller model's unablated scores.
+  below a smaller model's unablated scores. **On ordinary text, the predictions the removal did disrupt were
+  ones that rest on an inferred description of the context**: the study's examples include the topic of a
+  clinical paper and the historical setting of a quoted speech. So a routine task that rests on an inferred
+  topic or era may itself lose under removal. Section 5 is built around that.
 - **The study's controls.** The removal table's random control did far less damage than the removal itself
-  (98% against 26%). In a later appendix, however, on the model's reports of its own experience, the study
-  compares its removal with controls "each calibrated to produce perturbations of the same magnitude at the
-  same layers as the J-space ablation at each token position". Among them are dampening the ten directions most
-  aligned with the activity, drawn from a bank of the model's own activations "orthogonalized against their
-  J-space component" ("J-stripped"). This design adopts that control as its second comparison (section 6).
+  (98% against 26%). In a later appendix, on the model's reports of its own experience, the study compares its
+  removal with controls "each calibrated to produce perturbations of the same magnitude at the same layers as
+  the J-space ablation at each token position". Its main ones are a random direction, shrinking the part of the
+  activity outside the J-space, and dampening the ten most aligned directions of a sparse autoencoder (a
+  learned dictionary of the model's features). Its extended set (Figure 86, on one model, for reports of
+  experience, not reasoning) adds a bank of the model's own activations with each entry's "projection onto its
+  top-16 J-lens components" removed ("J-stripped"). The perturbations are "matched in norm to what the norm of
+  the perturbation induced by a J-space ablation would be at the same layer and token position". This design
+  adopts the J-stripped bank as its second comparison (section 6), because open models have no sparse
+  autoencoders of the study's kind for both model families, and the bank can be built for any model.
 - **What the study did not do.** It never ran its removal, as opposed to swaps, on the matched
   routine-and-flexible questions about one passage. So the central comparison here has not been run before,
   in any form.
@@ -109,7 +124,7 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 
 **What one run can say:**
 - whether this candidate workspace, found by this tool, has the removal profile H1 predicts, in these models;
-- if it holds on two families with both comparisons agreeing, that the workspace half of H1 has passed a test
+- if it holds on two model families with both comparisons agreeing, that the workspace half of H1 has passed a test
   it could have failed.
 
 **What one run cannot say:**
@@ -123,15 +138,16 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 
 ## 3. The models and lenses
 
-**Chosen by John (2026-11-26):** two instruction-tuned models of about 4 billion parameters, from two families:
+**Chosen by John (2026-11-26):** two instruction-tuned models of about 4 billion parameters, from two model families:
 
 | Model | Licence | Lens file at `neuronpedia/jacobian-lens` | Fitted by, and on |
 |---|---|---|---|
 | Qwen3.5-4B | Apache 2.0 | `qwen3.5-4b/jlens/Salesforce-wikitext/Qwen3.5-4B_jacobian_lens_n1000.pt` | Mateusz Piotrowski, one of the study's authors, on 1,000 prompts |
 | Gemma 3 4B, instruction-tuned | Gemma licence (gated) | `gemma-3-4b-it/jlens/Salesforce-wikitext/gemma-3-4b-it_jacobian_lens.pt` | Neuronpedia, on 546 prompts |
 
-- **Why two families.** The split test's first rule, which John agreed on 2026-10-24, says a null counts
-  against the theory only if it holds on two families.
+- **Why two model families.** The split test's first rule (`docs/rulings/2026-10-24-split-test-three-choices-ruling.md`,
+  rule 1), which John agreed on 2026-10-24, says a null counts against the theory only if it holds on two
+  model families with both removal methods agreeing. Here the two comparisons stand in for the two methods.
 - **Why this size.** The 2-billion-parameter bench model answered only one kind of rule problem reliably.
 - **Before step 0,** John accepts the Gemma licence on Hugging Face. It is a roadmap task, and it costs
   nothing.
@@ -152,9 +168,13 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 
 ## 4. What is removed, and how strongly
 
-**The removal.** At every position and at every layer in the band:
+**The removal.** The hook sits on the residual stream at the output of each layer in the band. At every
+position and at every such layer:
 1. **Rank.** Score every lens direction by the lens's own readout (the reference code's `apply`: the
-   activity transported by the lens matrix, then read through the model's unembedding).
+   activity transported by the lens matrix, then read through the model's final normalisation and
+   unembedding). **A lens direction** for word *t* at layer ℓ is the vector whose dot product with the
+   activity gives that score, to first order: Jℓᵀ(g̃ ⊙ W_U[t]), where Jℓ is the lens matrix, W_U[t] is the
+   word's unembedding row and g̃ is the final normalisation's effective gain (for Gemma, 1 + g).
 2. **Spare the answer.** Leave out any direction whose word is among the clean run's ten likeliest next
    words at that position, as the study did.
 3. **Choose.** Take the *k* highest-scoring directions that remain.
@@ -167,7 +187,10 @@ Step 0 reports how much the two readings differ.
 
 **The strength is fixed now and is not tuned on either cell (RT-519).**
 - **The primary strength is the study's medium:** layers 54 to 79 per cent of depth and k = 10. A percentage
-  *p* maps to layer round(*p*/100 × (*L* − 1)), where *L* is the model's layer count.
+  *p* maps to layer round(*p*/100 × (*L* − 1)), where *L* is the model's layer count, and **every** model
+  layer in the band is hooked. The study reports results on 25 evenly spaced layers and does not say whether
+  its removal acted on every layer in the band; acting on every layer is this project's choice. For
+  Qwen3.5-4B the medium band is layers 17 to 24 of 32.
 - **Secondary readings** are run at the light strength (62 to 71) and the heavy strength (42 to 88). They are
   reported, and they decide nothing.
 - **Nothing about the strength is chosen by looking at the routine or flexible cells.** If the primary
@@ -181,20 +204,28 @@ Step 0 reports how much the two readings differ.
   damage, is done by the two comparisons matched on damage.
 - **What is reported.** The removal's damage to neutral prose, read as the model's reply as in the loop test,
   is reported beside each comparison's and beside the clean model's own variation between paraphrases.
-  This is a choice the closure check should test.
+- **A ceiling instead (RT-542).** The medium strength was set on a large model and is carried to 4-billion
+  models. If, on a model, the removal keeps the clean model's top next word at fewer than half the positions
+  of neutral prose (the study's heavy strength kept 65%), that model is **not testable**, and the design
+  returns to John. A removal that wrecks the model is not read as C.
 
 **Dose.**
 - **On the passage.** The passage comes before the task (section 5). A model that reads left to right has
   exactly the same activity on the passage, the same ten likeliest next words and so the same removal,
   whichever task follows. This holds as long as the line between passage and task is a fixed separator, so the
   tokens at the boundary cannot change.
-- **On the task line.** The removal's size there is **reported as a result, not matched (RT-522).** H1
-  predicts that a flexible task line loads the workspace more, so its removal is larger. Matching on that size
-  would keep only the pairs where it did not, and would bias the test toward a null. Comparison 2 matches the
-  removal's size position by position anyway, so dose is controlled where it differs.
+- **On the task line and any forced reply.** The removal's size there is **reported as a result, not
+  matched (RT-522).** H1 predicts that a flexible task line loads the workspace more, so its removal is
+  larger. Matching on that size would keep only the pairs where it did not, and would bias the test toward a
+  null. Comparison 2 matches the removal's size position by position anyway, so dose is controlled where it
+  differs. Family 2's forced reply (section 5) is counted here too.
+- **A secondary reading on the task line only (RT-537).** The removal is also run on the task line's positions
+  alone, the positions the study swapped. It is the reading closest to the study's selectivity result, and it
+  decides nothing.
 
-**The identity check.** With *k* = 0, the hooked model's outputs must equal the clean model's to within
-1e-5 in each next-word probability. This is the loop test's check, carried over, and it is run in step 0.
+**The identity check.** With *k* = 0, and with each comparison's hook at zero strength, the hooked model's
+outputs must equal the clean model's to within 1e-5 in each next-word probability. This is the loop test's
+check, carried over, and it is run in step 0.
 
 ## 5. The tasks
 
@@ -207,13 +238,15 @@ has three parts, in this order:
 The study's language prompts also put the passage first. Its line-count prompts put the question first, so the
 order there is a change from the study, and step 0 checks the clean models still do the tasks.
 
-**Answers.** Every item in every cell, and in the positive control, has a fixed set of five candidates with
-distinct first tokens: one right, four wrong, drawn from other values of the same property (RT-524).
+**Answers.** Every item in every cell, and in the positive control, has a fixed set of **five** candidates
+with distinct first tokens: one right and four wrong (RT-524, RT-536). There are no two-candidate scores.
 - **Scoring.** The margin is the log-probability of the right candidate's first token minus the best wrong
   one's, read at the first answer position.
 - **Answer instruction.** It is "Answer with the single word only." The loop test found that forced answers
   are near chance without that instruction.
-- **The confidence gate is 2.2 nats,** as in the loop test, which scored among five fixed choices too.
+- **The confidence gate is 2.2 nats,** as in the loop test, which scored among five fixed choices too. It
+  applies to each twin. A pair enters only if both twins pass, and a property family enters only if at least
+  half its pairs do. Control items are gated the same way.
 
 **The two cells.**
 - **The flexible cell** is split, because the study found that classification survives removal (RT-526):
@@ -222,25 +255,46 @@ distinct first tokens: one right, four wrong, drawn from other values of the sam
     invention from that period; an instrument used in that field. These are what H1 calls flexible handling.
   - **The secondary reading is naming tasks:** name the language, the count, the century, the field. They are
     reported, and they decide nothing.
-- **The routine cell** is tasks the study's swaps left untouched. Each one is scored by margin among five, or
-  two, fixed candidates (RT-523).
+  - **The primary flexible reading is the same kind of question as the positive control:** work out a hidden
+    fact, then apply a further fact to it. So if the control passes, the flexible excess will be near 1 U
+    almost by construction. The test's power to lose then rests mostly on the routine cell's bound δ. That is
+    intended, and it is why the routine cell is chosen with care.
+- **The routine cell** is tasks that use something in the passage through local, surface processing: the
+  kind of ordinary prediction the study found the removal leaves alone. **A routine task that rests on an
+  inferred era or topic does not count as H1's "routine, practised output"** (RT-537), because the study's own
+  evidence shows such predictions route through the workspace. Each routine task is scored by margin among
+  five fixed candidates.
 
 **The property families, and each one's routine task.** These are fixed before any item is written:
 
-| Family | Hidden property | Routine task | Further-step task (primary) |
-|---|---|---|---|
-| 1 | The passage's language | Next word: one word in the passage's language against four frequency-matched words in other languages | An author who wrote in that language |
-| 2 | The first line's length in characters | Line wrap: teacher-forced to the column where the next line must break; margin of the line break against the forced continuation's next word (two candidates) | The first letter of the count, written as a word |
-| 3 | The era of an unnamed setting | Anomaly: is one spliced sentence out of place? (Yes against No) | An invention from that period |
-| 4 | The topic of an unnamed technical abstract | Anomaly: is one spliced sentence out of place? (Yes against No) | An instrument used in that field |
+**"Property family"** means one of the four groups of passages below. It is never the same thing as a
+**model family** (Qwen or Gemma).
 
-- **Spliced passages.** In families 3 and 4 the routine anomaly item has a splice, and its flexible twin asks
-  about the same spliced passage "apart from any sentence that does not belong". So both twins share one
-  passage. Items with no splice are also written, in equal number, and scored separately as a check that
-  the model is not answering Yes regardless. They are not part of the outcome.
-- **Family 1 also gets an anomaly reading**, as a secondary reading.
-- **Family 2's routine twin has a task line.** It reads "Continue the passage for one more line, keeping
-  the same width", so both twins have one.
+| Property family | Hidden property | Routine task (five candidates) | Further-step task (primary) |
+|---|---|---|---|
+| 1 | The passage's language | Next word: the source text's actual next word against four frequency-matched words from four other languages | An author who wrote in that language |
+| 2 | The first line's length in characters | Line wrap: at the column where the next line must break, the line break against four frequency-matched words | The first letter of the count, written as a word |
+| 3 | The era of an unnamed setting | Odd one out by surface: which numbered sentence differs in grammatical person or register? | An invention from that period |
+| 4 | The topic of an unnamed technical abstract | Odd one out by surface: which numbered sentence differs in grammatical person or register? | An instrument used in that field |
+
+- **Family 1's routine item** has the task line "Continue the passage with its next word.", read at the
+  first reply position. The five languages are fixed in the specification (the study's four, French, German,
+  Spanish and Italian, plus Portuguese).
+- **Family 2's routine item** has the task line "Continue the passage for one more line, keeping the same
+  width." The reply is then forced, word by word, up to the column where the line must break. The forced
+  words are taken from the passage's own source text and have a fixed length in characters. They are
+  counted in the task-line dose (section 4). The model is scored at the break.
+- **Families 3 and 4 use a five-way odd-one-out (RT-540).** The passage has five numbered sentences, and one
+  has been rewritten in a different grammatical person, or in a different register, from the rest. The task
+  line is "Which numbered sentence does not belong? Answer with its number." This removes the leaning toward
+  Yes in the old Yes/No score. Spotting the odd sentence needs no knowledge of the era or topic. So in these
+  two property families the routine twin uses the passage, but not the hidden property. The pairing there is looser
+  than in families 1 and 2, and every result is reported for each property family as well as pooled. The
+  flexible twin sees the same numbered passage, with its question applying to the passage as a whole.
+- **Family 1 also gets a secondary anomaly reading:** which numbered sentence is in another language. It
+  decides nothing.
+- **If property family 2 fails the gate** (a 4-billion model may not count characters reliably), the test
+  runs on three property families, which the readability stage allows.
 - **Version 0.2's family 5,** the invented rule shown by examples, **is dropped.** Learning a rule from
   examples is the loop test's flexible task, and the study's removal damaged tasks like it. It cannot be a
   routine task.
@@ -249,17 +303,21 @@ distinct first tokens: one right, four wrong, drawn from other values of the sam
 are at least 60 passages per family. The pilot and test halves are split by passage, by the loop test's
 item-level method.
 
-**The positive control** is modelled on the study's own, not taken from it (RT-525):
+**The positive control** is modelled on the study's own, not taken from it (RT-525, RT-536):
 - **The items.** These are the 29 two-step items in the reference repository's `probe-swap` set, plus newly
   written two-step questions, to 100 in all.
 - **The format.** They use the same chat format, answer instruction and five-candidate scoring as the cells.
+- **Halves.** The 100 items are split 50 and 50 by item. U and the control's pass are fixed on the pilot
+  half. The control is read again on the test half, and if it fails there, the reading is F.
 - **Kept apart.** The lens-quality check in step 0 uses different item sets: the repository's multilingual,
-  association, typo and poetry sets, not its multihop set.
+  association, typo and poetry sets, not its multihop set. **Its pass rule:** on chat-formatted prompts, the
+  lens's pass rate at rank 10 must be at least 80% of its rate on plain text, on each model. If not, the design
+  returns to John.
 
 ## 6. The comparisons, the unit, and the outcomes
 
-**Two comparisons, both matched on damage.** Both run at the same band as the real removal. John chose them on
-2026-11-26 (choices 3 and 4).
+**Two comparisons.** Both run at the same band as the real removal. John chose them on 2026-11-26 (choices 3
+and 4).
 - **Comparison 1: random directions matched on average damage.**
   - **How it is built.** At each position and layer, draw *m* directions uniformly at random, afresh each
     time. Make them perpendicular to each other, and set the activity along their span to zero.
@@ -269,40 +327,53 @@ item-level method.
   - **The reach check.** If *m* reaches the ceiling without matching, the reach check has failed, and the
     design returns to John (step 0).
   - **Also reported:** its damage on the items' own positions, beside the real removal's.
-- **Comparison 2: the study's own control, matched at every position.**
-  - **The bank.** Collect a bank of the model's activity on a set of plain-text prompts, separate from every
-    item, and strip from each stored vector its J-space part. The study did this by sparse decomposition
-    (gradient pursuit, with a limit of at most 25 lens directions per vector), and so does this test.
-  - **At each position and layer:** take the ten bank vectors most aligned with the current activity, and
-    shrink the activity along them until the size of the change equals the real removal's change at that
-    same position and layer.
+- **Comparison 2: the study's own control, matched in size at every position (RT-538).**
+  - **The bank.** For each layer in the band, store the model's activity at 10,000 positions from the test
+    split of wikitext (held apart from the lenses' fitting text and from every item), leaving out each
+    prompt's first 8 positions. Subtract the bank's mean, and scale each vector to unit length. Strip from
+    each its J-space part: find its top 16 lens components by gradient pursuit, as the study did ("its
+    top-16 J-lens components"), and project out their span. Scale again to unit length.
+  - **At each position and layer:** take the ten bank vectors with the largest absolute cosine to the current
+    activity, make them perpendicular to each other, and shrink the activity along their span by one shared
+    factor. The size of the change is set to what the real removal **would** change at that layer and
+    position, computed on the comparison's own current activity, as the study's wording implies. If even
+    removing the whole projection falls short, the whole projection is removed and the shortfall is reported.
+  - **Its damage is checked (RT-539).** In step 0, its mean damage to neutral prose must be at least half the
+    real removal's, on each model. If not, it is too weak to compare with, and the design returns to John.
   - **What it rules out.** It answers the rival reading that removing the most active directions of any
     dictionary hurts context use (RT-520). Because it is matched position by position, it also controls the
     task line's dose.
   - **What it replaces.** It replaces version 0.2's wrong-item comparison, whose donors could share the
     property (RT-521).
 
-**The unit U (RT-517).** U is a measured effect, smaller than the room: what the removal does to questions
-known to need the workspace.
-- **The excess.** On the positive control's pilot items, take the real removal's mean margin loss. Subtract
-  the larger of the two comparisons' mean losses on the same items. The result is the excess.
-- **The unit.** U is that excess. It is computed once, on the pilot half, and then fixed.
-- **Measuring every loss in U.** Every loss in the cells is an excess too, the real removal's loss minus one
-  comparison's, divided by U.
+**The unit U (RT-517, RT-536).** U is a measured effect, smaller than the room: what the removal does to
+questions known to need the workspace. There is one U for each comparison.
+- **The excess.** On the positive control's pilot items, take the real removal's mean margin loss, and
+  subtract comparison *c*'s mean loss on the same items. That is U for comparison *c*.
+- **Fixed once.** It is computed on the pilot half, and then fixed.
+- **Measuring every loss in U.** Every loss in the cells is an excess against comparison *c*, divided by
+  comparison *c*'s U.
+- **Large enough to read.** Each U's 95% interval must have a lower end at least half its point value.
+  Otherwise the reading against that comparison is not testable.
 - **What 1.0 means.** An excess of 1.0 on a cell means that cell lost, beyond the comparison, as much as
   two-step questions do.
 
-**The thresholds, fixed now.** They are the author's, and the closure check should press on them:
+**The thresholds, fixed now.** They are the author's:
 - δ = 0.25: the bound for "no loss";
-- the gap = 0.5: flexible excess minus routine excess, so that the flexible cell loses at least half of what
+- the gap: the flexible excess minus the routine excess, **with the routine excess counted as zero if it is
+  negative** (RT-541). The gap must be greater than 0.5, so that the flexible cell loses more than half of what
   two-step questions lose, beyond what routine loses.
 
-The simulation (section 9) checks the power to read A with these numbers. It checks two true patterns:
-- a flexible excess of 0.6 and a routine excess of 0, which is partial and selective;
-- a flexible excess of 1.0 and a routine excess of 0.
+**Power targets for the whole chain (RT-536).** The simulation (section 9) runs the whole decision: both
+models, both comparisons, the agreement rule and the one-property-family rule, with the readings' real
+correlation taken from step 0. Item counts are set so that:
+- under a true flexible excess of 1.0 and routine of 0 on both models, "the workspace half of H1 passes" with
+  at least 80% chance, and "counts against H1" with at most 5%;
+- under a true general pattern (both cells at 1.0), "passes" comes with at most 5% chance;
+- under a true null (both cells at 0), "passes" comes with at most 5% chance.
 
-It also checks how often D or A is read in error when the true pattern is something else. If the power falls
-short at an affordable size, the design returns to John. The thresholds are not changed quietly.
+The pattern of flexible 0.6 and routine 0 is also reported. If the targets cannot be met at an affordable size,
+the design returns to John. The thresholds are not changed quietly.
 
 **The intervals (RT-518).**
 - **The method.** Every quantity is read with a 95% interval from 10,000 paired resamples, by passage. A
@@ -310,32 +381,37 @@ short at an affordable size, the design returns to John. The thresholds are not 
 - **The seed and the inequalities.** The seed is fixed in the code before the test half is opened. All
   inequalities are strict, so a value exactly at a threshold falls through to the next rule.
 - **The primary reading.** Each of the two models is read against each of the two comparisons, which makes
-  four readings. In each, the families are pooled with equal weight, the flexible cell is the further-step
+  four readings. In each, the property families are pooled with equal weight, the flexible cell is the further-step
   tasks, and the strength is medium.
 
-**The readability stage**, read first. It comes before the outcome rules, and a reading that fails here gets no
-outcome:
+**The readability stage**, read first. A reading that fails here is reported under the name given here:
 - **F, "the removal does not bite".** The positive control fails: either the real removal cuts the control's
   mean margin by less than half its clean value, or U's interval does not lie above zero.
 - **Not testable.** Any of these:
-  - fewer than three families pass the confidence gate, with at least half their items passing;
+  - fewer than three property families pass the confidence gate;
   - matching (below) drops more than a third of the pairs;
-  - the flexible cell's mean room is below 0.5;
+  - the flexible cell's mean room is below the larger of 1.0 and 0.5 plus that comparison's own pilot loss on
+    the flexible cell, in U (RT-536);
+  - U is too small to read (above);
+  - the removal is over the ceiling in section 4;
   - the count falls short of the simulation's size.
-- **The comparison is not like for like.** Either cell's excess has an interval whose upper end is below
-  −δ, meaning the comparison hurt that cell more than the removal did. The reading against that comparison is
-  E.
 
 **The outcome rules, applied in this order.** The first rule that applies decides.
+0. **E, not like for like (RT-545).** Either cell's excess has an interval whose upper end is below −δ,
+   meaning the comparison hurt that cell more than the removal did.
 1. **A, selective.** All four hold:
    - the flexible excess interval lies above δ;
-   - the gap's point value is at least 0.5;
+   - the gap's point value is greater than 0.5;
    - the gap's interval lies above zero;
    - the routine excess interval's upper end is below δ.
 2. **B, reversed.** The same as A, with the cells exchanged.
 3. **D, none.** Both cells' excess intervals have upper ends below δ.
-4. **C, general.** Both cells' excess intervals lie above δ.
-5. **E, unclear.** Anything else.
+4. **G, graded (John's ruling, 2026-11-27, RT-534).** Both cells' excess intervals lie above δ, the gap's
+   point value is greater than 0.5, and the gap's interval lies above zero. Both kinds of task lose, flexible
+   clearly more. It is reported plainly, **counts neither for nor against H1**, and the design returns to John.
+5. **C, general.** Both cells' excess intervals lie above δ. This includes both losing with routine clearly
+   more, which is against the direction H1 predicts.
+6. **E, unclear.** Anything else.
 
 Because the rules apply in order, each reading lands in exactly one outcome. D now needs evidence that there is
 no loss, an upper end below δ. Absence of evidence gives E. So a small, noisy run cannot produce a result
@@ -344,8 +420,12 @@ against H1.
 **Combining the readings.**
 - **Within a model.** A model's outcome stands only if its two comparison readings agree. Otherwise it is E,
   and the disagreement is reported.
-- **"Depends on one family."** It applies to A, C and D alike (RT-527). If leaving out any one family moves the
-  outcome to a different letter, the outcome is renamed "depends on one family", which counts neither way.
+- **"Depends on one property family" (RT-535).** It is applied to each of the four readings, before they are
+  combined, and to A, B, C, D and G alike. Leave out each property family in turn and read the **point values**
+  only. If, with any one left out, the point values meet a different outcome's conditions among A, B, C, D and
+  G, the outcome is renamed "depends on one property family", which counts neither way. A move to E because
+  the intervals widen does not count: that is a smaller sample, not a contradiction. The rule works with three
+  property families as with four.
 
 **Across the two models (RT-527):**
 
@@ -357,38 +437,47 @@ against H1.
 | B, C or D | B, C or D | Counts against H1 |
 | B, C or D | E, F or not testable | A result about that one model; no claim about H1 |
 | E, F or not testable | E, F or not testable | A result about the method |
+| G, or "depends on one property family", on either model | anything | Counts neither way; reported plainly, and the design returns to John |
+
+The last row takes precedence over the others.
 
 **What may not be explained away afterwards.**
 - **"The J-space is not really the workspace."** This is closed if the positive control passed.
 - **"These tasks were not flexible."** This is closed for the further-step tasks, which are named here as H1's
   flexible handling.
-- **"The comparison was too weak."** This is closed by the matching and the like-for-like rule.
+- **"The comparison was too weak."** This is closed by Comparison 1's reach check, Comparison 2's damage
+  check, and the like-for-like rule.
+- **"The routine task was not routine."** This is closed for the four routine tasks in section 5's table,
+  which are named here as H1's routine output.
 
 If any of these worries is real, it has to be raised now, in review.
 
 **The room.**
 - **The floor.** Each cell's floor is the 5th percentile of its margins under the real removal and both
   comparisons, on the pilot half.
-- **The room.** It is the clean margin minus the floor, in U. The flexible cell's mean room must be at least
-  0.5 (the gap), or the reading is not testable.
+- **The room.** It is the clean margin minus the floor, in U. The flexible cell's mean room must reach the
+  bound in the readability stage, or the reading is not testable.
 
 **Matching on clean margin (RT-530).** It runs in this order:
 1. the confidence gate;
 2. U, computed from the control items, which matching does not touch;
 3. matching.
 
-Matching drops pairs from the side with the higher mean clean margin, largest difference first, until the two
-cells' means agree within 10%. If that needs more than a third of the pairs, the reading is not testable. The
-number dropped at each step is reported.
+Matching is done within each property family. For each pair, take the flexible twin's clean margin minus the
+routine twin's. If the flexible cell's mean is the higher, drop pairs with the largest positive difference
+first; if the routine cell's, the largest negative first; until the two cells' means agree within 10%. If that
+needs more than a third of the pairs, in total, the reading is not testable. The number dropped at each step is
+reported.
 
 ## 7. What each outcome means
 
 - **The workspace half of H1 passes** (A on both models). The structure the account needs is there, and it
   behaves as predicted when removed, in independent hands, on open models. It says nothing yet about the
   self-model half, nor about experience.
-- **Counts against H1** (B, C or D on both models, with the control passing on both). It is reported in
-  those words on the project's site and in the Working Positions' ledger, and the account's text is revised
-  to match.
+- **Counts against H1** (B, C or D on both models). It is reported in those words on the project's site and
+  in the Working Positions' ledger, and the account's text is revised to match.
+- **Graded** (G on either model). Both kinds of task lost, flexible clearly more. It is reported plainly, as
+  neither support nor refutation, and the design returns to John. John ruled this on 2026-11-27.
 - **One model, or mixed.** It is a result about that model, or it returns to John. It is never quietly read as
   support.
 - **A result about the method** (E, F or not testable). The design returns to John.
@@ -398,7 +487,9 @@ number dropped at each step is reported.
 Every rented step needs John's go, with an estimate and a ceiling. The lenses are published and need no
 fitting. The work is forward passes, plus the activation bank for Comparison 2, on 4-billion-parameter models.
 For scale, the loop test's five runs came to about $8.91.
-- **Step 0:** probably under $10 for both models.
+- **Step 0:** probably under $15 for both models. It now includes Comparison 2's bank: about 80,000 sparse
+  decompositions per model over a dictionary of the vocabulary's size (about 248,000 lens directions for
+  Qwen3.5-4B). That is the largest single cost, and it is estimated properly in the go.
 - **The pilot half:** probably under $10.
 - **The test half:** probably under $20.
 
@@ -409,7 +500,7 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 
 ## 9. Order of work
 
-1. **Design version 0.3,** then a fresh reviewer's closure check, repeated until closed.
+1. **Design version 0.4,** then a fresh reviewer's closure check, repeated until closed.
 2. **Step 0, a rented run, before most items are written:**
    - load each model with its named lens;
    - the identity check;
@@ -418,16 +509,18 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
    - the lens check on plain and chat-formatted prompts;
    - the gap between removing directions one at a time and removing their span;
    - the positive control at the medium strength;
-   - building Comparison 2's bank;
+   - the ceiling in section 4;
+   - building Comparison 2's bank, and its damage check;
    - the reach check for Comparison 1;
    - a variance sample of about 40 items per family and cell, written to the specification's rules.
 
-   If the reach check fails, or the positive control fails on both models, the design returns to John before
-   anything else is spent.
+   If the reach check, Comparison 2's damage check or the lens check fails, or the positive control fails
+   on both models, the design returns to John before anything else is spent.
 3. **The sample-size simulation,** on the Mac, by resampling step 0's real per-item losses, as in the loop
-   test. It sets the item counts. If those counts cannot be afforded, the design returns to John.
-4. **The authoring specification and the battery:** four families, at least 60 passages each, written and
-   split by passage.
+   test. It runs the whole decision chain against the power targets in section 6, and sets the item counts.
+   If those counts cannot be afforded, the design returns to John.
+4. **The authoring specification and the battery:** four property families, at least 60 passages each,
+   written and split by passage.
 5. **The pilot half, a rented run:** U, the floor, the room and matching are fixed.
 6. **The test half, a rented run,** read once, under these rules.
 7. **Later, the self-model half of H1,** designed together with the speaker-cue test (H2).
@@ -446,8 +539,8 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
 
 ## 10. Choices for John
 
-*All were ruled on 2026-11-26, and are recorded in section 11. Choices 1 to 3 are kept as they were put in
-version 0.1. Choice 4 was put before version 0.3.*
+*All have been ruled, and are recorded in section 11. Choices 1 to 3 are kept as they were put in version 0.1.
+Choice 4 was put before version 0.3, and choice 5 before version 0.4.*
 
 1. **The models.** Recommended: Qwen3.5-4B and Gemma 3 4B instruction-tuned. Alternatives: Gemma 2 2B, or
    OLMo 3 7B as one of the pair.
@@ -457,8 +550,11 @@ version 0.1. Choice 4 was put before version 0.3.*
    workspace directions. Alternative: the wrong-item comparison alone.
 4. **Replacing the wrong-item comparison** (after the first review). Recommended: replace it with the study's
    own position-matched control. Alternatives: keep all three, or keep the two.
+5. **How a partly selective loss counts** (after the closure check of version 0.3, RT-534): both kinds of task
+   lose, flexible clearly more. Recommended: its own outcome, counting neither way. Alternatives: against H1
+   (the strict reading), or as partial support.
 
-## 11. John's choices (2026-11-26)
+## 11. John's choices (2026-11-26 and 2026-11-27)
 
 Authorship is mixed: the design recommended, and John chose. On each choice he took the recommended option.
 1. **The models:** "Qwen 4B + Gemma 4B".
@@ -466,8 +562,10 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
 3. **The comparisons:** "Both comparisons".
 4. **After the first review:** "Replace wrong-item". Comparison 2 is now the study's own control (section 6),
    and the wrong-item comparison is dropped.
+5. **After the closure check of version 0.3 (2026-11-27):** "Its own outcome, neither way". Outcome G, graded,
+   is added (section 6).
 
-## Sources read for this design (all on 2026-11-26)
+## Sources read for this design (2026-11-26, and rechecked 2026-11-27)
 
 - Gurnee, Sofroniew, Lindsey and colleagues, "Verbalizable Representations Form a Global Workspace in Language
   Models", Transformer Circuits Thread, 2026-07-06,
@@ -477,7 +575,8 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - sections 9.1 and 9.4;
   - appendix A.2;
   - the appendix passages on experiential reports that describe the position-matched controls, including the
-    "J-stripped" bank;
+    "J-stripped" bank, Figure 86's caption ("top-16 J-lens components") and the norm-matching sentence
+    (rechecked 2026-11-27);
   - the figure data `data/ablation-strength/table.json`.
 - The reference implementation, <https://github.com/anthropics/jacobian-lens>:
   - its README and walkthrough;
@@ -493,7 +592,59 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - `docs/2026-11-20-three-hypotheses-and-refocus-proposal.md`;
   - `experiments/09-split-removal-test/template-coverage-2026-10-24.md`;
   - `docs/rulings/2026-11-26-open-questions-ruling.md`;
+  - `docs/rulings/2026-10-24-split-test-three-choices-ruling.md` (the two-model-families rule);
+  - the closure check, `docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`;
   - the first review, `docs/reviews/2026-11-26-workspace-removal-test-design-v0.2-first-check-claude-code.md`.
+
+## Change log from version 0.3, by finding of the closure check
+
+- **RT-534, a graded loss counted against H1.** By John's ruling (choice 5), outcome G, graded, is added before C:
+  both cells lose, flexible clearly more, and it counts neither way. C now covers only losses with no clear
+  difference, or with routine losing more. **A correction:** version 0.3's change log said a loss of 0.45 on
+  flexible and 0 on routine "now reads as A". It does not: it fails the gap rule. Under version 0.4 it still
+  reads E, because its gap is below 0.5. That is the intended reading of a loss smaller than half of what
+  two-step questions lose.
+- **RT-535, the one-family rule.** It now looks for a contradiction in point values, not a loss of
+  significance. It is applied per reading before combining, works with three property families, and has a row
+  in the cross-model table. "Property family" and "model family" are now kept apart.
+- **RT-536, power and scale.**
+  - There are power targets for the whole decision chain, with a simulation that runs it.
+  - There is one U per comparison, with a check that U is large enough to read.
+  - Five candidates are used everywhere, so the cells and the control share one scale.
+  - The room rule is raised.
+  - The control's halves, gate and F rule are stated.
+  - Section 5 says openly that the flexible primary is the same kind of question as the control.
+- **RT-537, the study's evidence on routine loss.** Section 1 now states that the swaps acted on the question
+  only, and that the removal disrupted predictions resting on an inferred topic or era. Section 5 names H1's
+  routine output as local, surface processing, and gives property families 3 and 4 surface odd-one-out tasks.
+  "The routine task was not routine" is closed in advance. A secondary reading on the task line only is added.
+- **RT-538, Comparison 2's specification.** The study's stripping is the top 16 lens components, not "at most
+  25". That was the author's error, and it is corrected. The bank, the stripping, the alignment, the shrink
+  and the target size ("would be", on the comparison's own activity) are fixed, and the cost is named. Section
+  1 says where in the study the control comes from.
+- **RT-539, Comparison 2's damage.** It is now called matched in size, not matched on damage. It gets a damage
+  check in step 0, at least half the removal's damage, or a return to John.
+- **RT-540, the Yes-bias score.** The anomaly task is now a five-way odd-one-out.
+- **RT-541, a negative routine excess.** The gap counts a negative routine excess as zero.
+- **RT-542, no ceiling.** A model on which the removal keeps fewer than half the top next words on prose is not
+  testable.
+- **RT-543, the wrap task.** The forced reply's source and length are fixed, and it is counted in the dose. The
+  wrap task now has five candidates. If property family 2 fails the gate, three remain, which is allowed.
+- **RT-544, two readings.**
+  - The lens direction vector is defined.
+  - The hook sits at each layer's output.
+  - Family 1's reading position is given.
+  - Matching is defined, within each property family.
+  - The gate applies per twin.
+  - Hooking every layer in the band is stated as the project's choice.
+  - The identity check covers the comparisons.
+- **RT-545, placement.** The like-for-like rule is rule 0 among the ordered rules, and section 7's repetition is
+  gone.
+- **RT-546, smaller points.**
+  - The swap's restriction to the question is in section 1.
+  - The gap is now strictly "greater than 0.5".
+  - The two-families ruling is cited and listed.
+  - The lens check has a pass rule.
 
 ## Change log from version 0.2, by finding of the first review
 
