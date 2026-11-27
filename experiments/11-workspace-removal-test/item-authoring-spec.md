@@ -1,4 +1,4 @@
-# The workspace removal test: authoring specification for its items, version 2
+# The workspace removal test: authoring specification for its items, version 2.1
 
 *Version 1 was written on 2026-11-27, on John's "Yes, write the spec", before any content list, generator or
 item existed. The design it carries out is `docs/workspace-removal-test-design-2026-11-26.md`, version 0.7.1
@@ -8,6 +8,13 @@ item existed. The design it carries out is `docs/workspace-removal-test-design-2
 (`docs/reviews/2026-11-27-workspace-removal-test-item-authoring-spec-first-check-claude-code.md`). Three were
 serious and none was fatal, and none needed a new design version. Version 2 answers all twelve. Section 15
 goes finding by finding.*
+
+*Version 2's short closure check closed ten of those twelve findings fully and two in part, and found eight
+new ones, RT-580 to RT-587, two of them serious and none fatal
+(`docs/reviews/2026-11-27-workspace-removal-test-item-authoring-spec-v2-closure-check-claude-code.md`).
+Version 2.1, written on John's "Yes, write 2.1", answers them in the way that keeps the design unchanged:
+line length moves to its own English source, articles are never reused within a family, a family that runs
+short returns to John, and every cut-off is fixed now. Section 16 goes finding by finding.*
 
 *John made one ruling before version 2 was written: "All-break, fits reported" (2026-11-27, on RT-569, the
 finding that break and fits items could cancel). So in line length, every routine item's right answer is the
@@ -32,13 +39,15 @@ the tool itself (section 3).*
    - Qwen3.5-4B's tokeniser;
    - Gemma 3 4B's tokeniser, which can only be downloaded after John accepts the Gemma licence (already
      on the roadmap);
-   - the FLORES+ corpus (section 4);
+   - the FLORES+ corpus, for the language families (section 4);
+   - a fixed list of public-domain English books from Project Gutenberg, for line length and for padding the
+     lens check (sections 5 and 11; RT-582);
    - the `wordfreq` word-frequency list (section 4);
    - one parser for each of the five programming languages (section 7).
 3. **The supply count comes first (RT-571).** Before anything else is generated, the generator counts how
    many passages each family can yield in each slice. It reports the count filter by filter and language by
-   language. If a family falls short, the order of relaxation in section 4 applies. The count is reported
-   before step 0 is priced.
+   language. If a family falls short, section 4's relaxation applies, and if it is still short, the design
+   returns to John. The count is reported before step 0 is priced.
 4. **The content lists, the generator and its checks are committed** in
    `experiments/11-workspace-removal-test/data/` and `src/`, before any item is generated. These are free
    steps on the Mac.
@@ -59,8 +68,8 @@ the tool itself (section 3).*
   - the **reserve** slice, 15%, used only for step 0's variance sample;
   - **half A**, the pilot, 42.5%;
   - **half B**, the test, 42.5%.
-- **What is cut.** The corpus is cut by article, so that no article is in two slices. The code templates'
-  subject areas are cut the same way (section 7). The cut uses one shuffle with seed 0, which is fixed here and
+- **What is cut.** The parallel corpus is cut by article, and the books for line length are cut by book, so
+  that no article or book is in two slices. The code templates' subject areas are cut the same way (section 7). The cut uses one shuffle with seed 0, which is fixed here and
   used for every source.
 - **What is shared across slices.** The fixed candidate sets, the task lines, the year lines' form and the
   comment lines. These are answers and frames, not passages, and sharing them keeps the cells comparable from
@@ -86,6 +95,8 @@ Facts about tools are checked against the tool itself, and how each was checked 
 - **`wordfreq`.** Whether it covers all ten languages, checked from its own documentation or by querying a
   word in each.
 - **FLORES+.** Its licence, its access terms, its languages and its number of articles.
+- **The Gutenberg books.** That each is in the public domain in the United States, as Project Gutenberg marks
+  it, and is written in English.
 
 **The lists:**
 - **`languages.json`.** The two language sets.
@@ -190,28 +201,38 @@ in meaning and in frequency.
 
 **The passage filters,** applied in this order. A passage that fails one is rejected, and the counts are
 reported:
-1. **Length.** The passage, year line included, is 60 to 120 tokens under both tokenisers.
+1. **Length (RT-582).** The body, not counting the year line, is 40 to 110 tokens under both tokenisers. The
+   year line is left out of the count because it costs the same in every language, and counting it would push
+   out the languages that take more tokens per sentence, Greek, Finnish and Hungarian among them.
 2. **Banned words.** It contains no banned word of any language in its set (section 3), in any case.
 3. **Authors.** It contains no author's name from `authors.json`, for either language set.
 4. **The no-copy rule** (section 8), for all fifteen candidates. All three twins share the passage, so all
    three candidate sets are checked.
 5. **The distinct-first-token rule** (section 8), within each twin's five candidates.
 
-**Supply (RT-571).**
-- **Each article gives one passage.** One article gives at most one passage in the whole test, across all
-  families. So the design's resampling by passage is also resampling by article, and every passage is
-  independent of the others.
+**Supply (RT-571, RT-582).**
+- **The corpus serves only families 1 and 4.** Line length has its own source (section 5), so that it does not
+  compete for the corpus's articles.
+- **Each article gives at most one passage in each family,** and never two in the same family. Within a family,
+  every passage therefore comes from a different article, and the design's resampling by passage is
+  unchanged. An article may give one passage in family 1 and one in family 4. Those two are in different
+  languages, with entirely different candidates and right answers, and the two families are resampled
+  separately within the pooled reading. So sharing the article does not tie their results together through
+  anything the test scores.
+- **How articles are shared out, fixed now.** Within each slice and family, the articles are put in an order by
+  the seed. Each article in turn goes to the language, among those for which it passes every filter, that has
+  the fewest passages so far, with ties broken by the seed. A language stops taking articles once it reaches
+  its share. Nothing about which family or language goes first is left to the builder.
 - **Equal shares by language.** Within a family, each language gets an equal share of the passages, set by the
   language with the fewest usable passages in that slice.
-- **If a family falls short of the count it needs,** the rules are relaxed in this order, fixed now so that
-  the choice is not made after seeing which passages survive:
+- **If a family falls short of the count it needs,** the rules are relaxed in this order, fixed now:
   1. raise the Zipf cap from 5.5 to 6.0;
-  2. widen frequency matching from 1.5 to 2.0;
-  3. let one article give one passage in each family that uses it, at most one per family. From then on, the
-     intervals resample by article, which gives wider and more honest intervals.
+  2. widen frequency matching from 1.5 to 2.0.
 
-  The no-copy rule, the distinct-first-token rule and the length rule are never relaxed. If the family is still
-  short after step 3, the design returns to John before step 0 is priced.
+  Articles are never reused within a family, and the no-copy, distinct-first-token and length rules are never
+  relaxed. If the family is still short, the design returns to John before step 0 is priced. (Version 2's third
+  step, reusing articles and resampling by article, is dropped, because it would have changed the design's
+  resampling rule.)
 
 **The secondary anomaly reading (family 1 only; design, section 5).**
 - **The items.** Forty of them, from the reserve and pilot slices only. Each is five numbered sentences from one
@@ -235,8 +256,16 @@ line break, as the design says.
 - **What happens to the fits items.** They are kept as a fourth twin on the same passages, reported in step 0,
   the pilot and the test. They decide nothing.
 
-**The source.** English sentences from the same corpus, each from its own article (section 4's supply rule).
-English is never used in the language families.
+**The source (RT-582).** A fixed list of at least 30 public-domain English books from Project Gutenberg, chosen
+in the content-list commit before any passage is built. They are essays, history and travel writing, in plain
+prose, and none is a book of tables or numbers. The front matter, the licence text and the chapter headings are
+removed. A passage is one stretch of a paragraph long enough for the passage and the forced reply, so the
+widest classes can be built as easily as the narrowest. Each book gives at most ten passages, and the passages
+from one book never overlap. The books are cut into slices by book, and two books are kept apart from every slice
+for padding the lens check (section 11).
+
+These books are held apart from the lenses' fitting text and from Comparison 2's bank, which both come from
+Wikipedia text. English is never used in the language families.
 
 **One passage.**
 - **The width W.** First a letter class is drawn, evenly across the five classes. Then W is drawn evenly within
@@ -256,7 +285,7 @@ English is never used in the language families.
   punctuation included. No line is longer than W, and the first line must be exactly W characters long. If it
   is not, the start of the text moves forward one piece at a time until it is. The passage is exactly five
   lines, so W is both the first line's length (the property the design names) and the width of every line.
-- **Length (RT-578).** This family is exempt from the 60-to-120-token rule. Five lines at W = 20 are far
+- **Length (RT-578).** This family is exempt from the token ranges the other families use. Five lines at W = 20 are far
   shorter than five lines at W = 99, and a fixed token range would remove whole letter classes. Each passage's
   token count is reported, by class.
 - **The routine twin.**
@@ -265,14 +294,25 @@ English is never used in the language families.
     a column c.
   - **Where c falls.** At c, the source text's next piece, of length n, does not fit: c + 1 + n is greater
     than W by 2 to 6 characters. The right answer is the line break.
-  - **The wrong candidates.** The next piece is one. The other three are English words of length n, each
-    within 1.0 Zipf of it.
+  - **The forced reply's last piece ends in a letter (RT-584).** A tokeniser may join punctuation and a
+    following line break into one token. If the last forced piece ended in a comma, the model would have to
+    give the line break alone after it, a split it has rarely seen, and the right answer would be pushed
+    down for a reason that has nothing to do with the count. The reply-boundary check in section 6 tests this
+    for every candidate.
+  - **The wrong candidates.** The next piece is one. The other three are English words with the same number
+    of letters as the next piece, each within 1.0 Zipf of its word, followed by the same trailing punctuation
+    as the next piece, if it has any (RT-587). So all four are n characters long.
   - **The task line.** "Continue the passage for one more line, keeping the same width." It has no answer
     instruction, because the reply is forced. This is a choice made here (RT-578).
 - **The fits twin (reported only).** The same passage and task line, with the forced reply stopped earlier, at
-  a column where the next piece fits, with c + 1 + n at most W, 2 to 6 characters short of it. The right
-  answer is the next piece, and the wrong ones are the line break and the same three stand-in words. It is
-  reported beside the routine twin and decides nothing.
+  a column where the next piece fits, with c + 1 + n at most W, 2 to 6 characters short of it. Its last forced
+  piece also ends in a letter. The right answer is the next piece, and the wrong ones are the line break and
+  three stand-in words matched to the fits twin's own next piece, by the rule above. It is reported beside the
+  routine twin and decides nothing.
+- **The fits twin never decides which passages are used (RT-583).** Its candidates are checked only against its
+  own prompt. If they fail a filter, the fits twin is dropped on that passage, the count is reported, and the
+  passage stays. Its right answer is one of the pieces the routine twin's forced reply goes on to show, which is
+  why it is never checked against the routine twin's prompt.
 
 **The candidates for each twin.** The exact form of every string is fixed in section 8's table.
 
@@ -308,6 +348,10 @@ English is never used in the language families.
 - **The separator check (design, section 4, "Dose").** For every passage, the token ids up to and including
   the blank line after the passage must be the same in all its twins, under both tokenisers. So the task line
   cannot change how the end of the passage is split into tokens. A passage that fails is rejected.
+- **The reply-boundary check (RT-584).** For every scored candidate, the tokens of the prompt up to the reading
+  point must be an exact first part of the tokens of the same prompt with the candidate added, under both
+  tokenisers. Otherwise the candidate would be scored on a split the model never makes. A twin that fails is not
+  written, and in a deciding twin the passage is rejected.
 
 ## 7. Code (family 3)
 
@@ -349,11 +393,14 @@ English is never used in the language families.
   same as `fun`'s, the set would fail. Any replacement is then recorded here and named for review.
 
 **One snippet, built from templates.** Each language has templates for:
-1. at most two import lines, from a fixed list per language;
-2. two to four constants;
-3. one or two data types defined by their fields only. In Rust and Go this is a struct, in Kotlin a data
+1. in Go only, the package line, `package` followed by the item's subject word (for example `package
+   inventory`), because a Go file does not parse without it (RT-587);
+2. at most two import lines, from a fixed list per language;
+3. two to four constants. In TypeScript, every constant carries a type annotation, so that the snippet is
+   plainly TypeScript and not JavaScript in more than one place (RT-585);
+4. one or two data types defined by their fields only. In Rust and Go this is a struct, in Kotlin a data
    class, in Scala a case class, and in TypeScript a type alias;
-4. **the closing comment:** one `//` line from a fixed pool of twenty plain English sentences. Each has at
+5. **the closing comment:** one `//` line from a fixed pool of twenty plain English sentences. Each has at
    least six words and says nothing about any language, and the same pool serves all five languages. An
    example is "// The helpers below read the table and add up the totals."
 
@@ -413,24 +460,31 @@ each model's reply opening (section 8, the chat format). If the opening ends in 
 tokens, the table is re-read with that opening, and any change is recorded as an amendment before items are
 generated.
 
-**The no-copy rule (design, section 5), made concrete (RT-568).** It covers the opening line, the passage, the
-task line and any forced reply, under each tokeniser. A candidate fails it in a passage if either test below
-is true:
-1. **Its first token, in either form (with or without a leading space), starts a word anywhere in the
-   prompt.** "Starts a word" means the token comes after a
-   space, at the start of a line or at the start of the reply. A token that turns up only in the middle of a
-   word does not count, because copying means reusing something already shown, and a word fragment is not
-   shown as itself.
-2. **Its whole string, for a candidate of three or more letters, starts a word anywhere in the prompt,**
+**The no-copy rule (design, section 5), made concrete (RT-568, RT-580).** It covers the opening line, the
+passage, the task line and any forced reply of the twin being checked, under each tokeniser.
+
+- **A word start is defined on the text's characters, not on tokens.** A position is a word start if it is the
+  start of the prompt, or if the character before it is anything other than a letter or a digit. So a word
+  counts as shown after a space, a line break, a quotation mark, a bracket, an apostrophe (as in "l'équipe"),
+  "¿" or a hyphen. A position inside a word is not a word start.
+- **A token starts a word** if, after any leading space or the "▁" mark that Gemma's tokeniser uses for a
+  space is set aside, its first character sits at a word start in the text.
+
+A candidate fails if either test below is true. The candidate is taken with any trailing punctuation removed.
+1. **Its first token starts a word anywhere in the prompt,** in either form, with or without a leading space or
+   "▁".
+2. **For a candidate of three or more letters, its whole string starts a word anywhere in the prompt,**
    compared lower-cased. This catches inflected forms that begin with the candidate.
 
-For a candidate of one or two characters, test 1 applies, and so does the candidate standing alone as a word.
-The words around it, such as "the" for "t", do not count. So the fixed task lines cannot fail a family by
-themselves.
+For a candidate of one or two characters, test 1 applies, and so does the candidate standing alone as a word:
+starting at a word start, and followed by the end of the prompt or by a character that is not a letter or a
+digit. Words that merely begin with the letter, such as "the" for "t", do not count. So the fixed task lines
+cannot fail a family by themselves.
 
-If a candidate fails, the passage is rejected for every twin, which keeps the twins paired. Each passage is
-checked against all candidates of all its twins (the routine, further-step, naming and, in family 2, fits
-twins). The line break is exempt (design, section 5), and the anomaly items are exempt (section 4).
+Each twin's candidates are checked against that twin's own prompt (RT-583). If a deciding twin's candidate
+fails, the passage is rejected for every twin, which keeps the twins paired. The deciding twins are the routine,
+further-step and naming twins. A failure in family 2's fits twin drops only that twin (section 5). The line
+break is exempt (design, section 5), and the anomaly items are exempt (section 4).
 
 **A limit, stated plainly (RT-568).** Test 2 does not catch inflected forms that change the start of the word,
 which are common in Finnish, Hungarian, Polish, Greek and Turkish. That limit is accepted. The routine
@@ -502,7 +556,8 @@ them.
 
   These are also broken down by property value, meaning by language, by programming language and by letter
   class. Each property family has only five values, so one weak value can move a whole family, and the
-  breakdown shows that before the battery is written. Family 2's fits twins are reported beside its routine
+  breakdown shows that before the battery is written. For each further-step value, the report also names
+  the wrong answer that most often comes second (RT-585). Family 2's fits twins are reported beside its routine
   twins. The count of routine right answers that share their first four letters with a passage word is
   reported too (section 8).
 - **What is not used to decide anything.** No result of the removal, other than those the design's rules name.
@@ -518,8 +573,8 @@ them.
   1. **plain**: the prompts as released;
   2. **chat**: each prompt as the whole user message, with the target read at the same positions as in the
      plain reading, moved along by the length of the template's opening;
-  3. **chat at item length**: the same, with the user message lengthened by a prefix of English sentences from
-     the reserve slice, until the templated prompt is as long as the items' longest. The target is still read
+  3. **chat at item length**: the same, with the user message lengthened by a prefix of English prose from the
+     two padding books (section 5), until the templated prompt is as long as the items' longest. The target is still read
      at the prompt's own positions (RT-576).
 - **The pass rules.** They are applied to the four sets pooled with equal weight, and each set's own rates are
   reported:
@@ -527,8 +582,11 @@ them.
     rate. The 80% comes from the design.
   - **The floor rule.** The plain rate must be at least 50%. The design asked for an absolute floor, and this
     specification sets its value. It is **unanchored**: no rate from the study or from the lens's own card was
-    available to set it from. It stands until step 0 reports the real plain rates, and if they suggest another
-    value, that is put to the review before anything is decided on it.
+    available to set it from.
+- **Every cut-off here binds as written (RT-586).** The 50% floor, the 80% ratio, the 0.25 share and the 0.10
+  margin below apply at step 0 and on the pilot exactly as written. Step 0 reports the real rates and shares,
+  but no value is changed because of them by the author or by a review. A change after step 0 can only be John's
+  ruling, recorded with its reason before the pilot is run, and applied to step 0's families as well.
 - **If a rule fails,** the design returns to John.
 - **The positions after the passage (RT-576).** The task line and any forced reply are where items run longest.
   The chat-at-item-length reading covers lens quality at that length. The per-family check below covers the
@@ -538,13 +596,15 @@ them.
 - **Where it is read.** Over the passage's body positions, at every layer in the band. The body is every
   position of the passage except:
   - in families 1 and 4, the year line;
-  - in family 3, the closing comment;
-  - in every family, the passage's first eight positions, which the bank also leaves out.
+  - in family 3, the closing comment.
 
-  Family 2's body is all five lines.
+  Family 2's body is all five lines. (Version 2 also left out the passage's first eight positions, for a
+  reason that did not apply, so that exclusion is dropped; RT-587.)
 - **How the readings are combined.** For each passage, take the share of position-and-layer readings at which
   the property's name is in the readout's top 10. The passage passes if that share is at least 0.25. A family
-  passes if at least half its passages pass, as the design says.
+  passes if at least half its passages pass, as the design says. The passages counted are those whose name
+  counts (below); a passage whose name does not count is reported, and is in neither part of the fraction
+  (RT-587).
   - **Why a share and not a median.** A median over every position would demand the name be in the top ten at
     most positions, including positions before the property is even clear. The best rank over all positions
     would be too easy to pass.
@@ -559,17 +619,22 @@ them.
 
   For line length, digits are not used if, as expected, both tokenisers split numbers into single digits
   (section 3). A lone digit is too common on its own to stand for a count.
-- **Names that cannot be counted (RT-577).** A name is used through its first token. That first token cannot
-  count if it is a common English word on its own, meaning its own text, without the leading space, has an
-  English Zipf frequency of 4.0 or more in `wordfreq`.
-  - **What happens to such a name.** Its passages are still read and reported, but they do not count toward
-    the family's pass.
-  - **The likely cases.** " Go" is likely to be such a name, and " Rust" and " Polish" may be. The list is
-    made when the tokenisers are read.
-  - **Too few countable names.** A family needs at least three languages (or programming languages, or letter
-    classes) with countable names. With fewer, its check is reported as **unchecked**. An unchecked family is
-    treated as failing, so it leaves the pool. The design's rule is that the lens must be shown to see the
-    property, and an unchecked family has not shown it.
+- **Which names count: does the name pick out its own value? (RT-577, RT-581).** Version 2 dropped a name if
+  it was a common English word. That would probably have dropped French, German, Spanish and Italian, whose
+  ordinary meaning is the property itself, and so dropped family 1 for a reason unrelated to the lens. Version
+  2.1 asks a different question: whether the name is seen more on its own passages than on the family's other
+  passages.
+  - **The test.** For each value of the property (each language, programming language or letter class), take
+    the name's mean top-ten share on that value's passages, and its mean share on the family's other four
+    values' passages. The name counts if the first is greater than the second by at least 0.10. Both shares are
+    reported.
+  - **What it catches.** It catches a name such as " Go", which is common for an unrelated reason and so
+    shows up on every code passage alike. It also catches a lens that shows a cluster of language names on
+    every non-English passage without telling the languages apart. Neither needs an outside word list.
+  - **Too few countable names.** A family needs at least three values whose names count. With fewer, its
+    check is reported as **unchecked**. An unchecked family is treated as failing, so it leaves the pool,
+    because the design's rule is that the lens must be shown to see the property.
+  - **The 0.10 margin** is the author's choice, unanchored like the others, and it binds as written (above).
 
 ## 12. The files
 
@@ -607,17 +672,18 @@ them.
    - It is read over the passage's body positions.
    - The readings are combined as the share of readings in the top ten, with a pass at 0.25 or more.
    - Line length uses the tens word.
-   - Names whose first token is a common word do not count, and a family needs three countable names
-     (section 11).
+   - A name counts only if it is seen more on its own value's passages than on the others', by 0.10, and a
+     family needs three countable names (section 11, version 2.1).
 7. **No-copy item building.**
    - Reading points come before rarer words.
-   - The rule is made concrete as two tests on word starts, with a separate rule for one- and two-character
-     candidates.
+   - The rule is made concrete as two tests on word starts, defined on the text's characters, with a
+     separate rule for one- and two-character candidates, each twin checked against its own prompt.
    - The limit on inflections that change a word's start is stated (section 8).
 8. **For every family.**
    - Each right answer is uncontested, with a source.
    - The shortcut routes are closed family by family (section 8).
-   - The length rule applies to code, and family 2 is exempt from it, with its token counts reported.
+   - Code's length is 60 to 120 tokens. The language families' body, without the year line, is 40 to 110.
+     Family 2 is exempt, with its token counts reported.
 
 **Choices made here, beyond the design:**
 1. **A reserve slice for step 0** (section 2).
@@ -626,19 +692,27 @@ them.
 4. **A closing comment for the code snippets,** with five languages chosen to share `//`, and TypeScript and
    Scala 3 named (section 7).
 5. **Answer instructions for letters and numbers,** and none on family 2's routine task line (section 5).
-6. **The 50% floor's value, and the 0.25 share,** both unanchored (section 11).
-7. **The supply rules:** one passage per article, equal shares by language, and a fixed order of relaxation
-   (section 4).
+6. **The 50% floor's value, the 0.25 share and the 0.10 margin,** all unanchored and all binding as written
+   (section 11).
+7. **The supply rules:**
+   - one passage per article in each family;
+   - articles shared out by a fixed rule;
+   - equal shares by language;
+   - two fixed relaxation steps, then a return to John (section 4).
 8. **The exact form of each candidate** (section 8's table).
 9. **Authors with plain-letter names,** and the word "first developed" in code's further-step question
    (sections 3 and 7).
+10. **A separate English source for line length:** public-domain books from Project Gutenberg (section 5).
+11. **The reply-boundary check,** and the rule that line length's last forced piece ends in a letter (sections 5
+    and 6).
 
 **By John's ruling, not a choice made here:** line length is all-break, with the fits twin reported only
 (section 5).
 
 **Known risks:**
 - **Supply.** The language families may run short. Section 4 fixes the response, and the count comes before
-  step 0 is priced.
+  step 0 is priced. If either family is still short after the two relaxation steps, the design returns to
+  John.
 - **Line length is the likeliest family to fail the gate.** That is the design's own warning: every item asks
   for an exact count of characters.
 - **Code's further-step answers rest on five organisations.** If any source does not support its organisation
@@ -694,7 +768,8 @@ version 1 that the review checked and did not raise:
   - The rules apply to the sets pooled, with each set reported.
   - The chat layout is stated.
   - The 50% floor is labelled unanchored, and is only the value of a floor the design required (section 11).
-- **RT-577, minor: "common word" was undefined.** It now means an English Zipf frequency of 4.0 or more. A
+- **RT-577, minor: "common word" was undefined.** In version 2 it meant an English Zipf frequency of 4.0 or
+  more; version 2.1 replaced that rule (RT-581, section 16). A
   family needs three countable names, or it is unchecked and leaves the pool (section 11).
 - **RT-578, minor: smaller gaps.**
   - Family 2 is exempt from the token range, with its counts reported.
@@ -706,3 +781,40 @@ version 1 that the review checked and did not raise:
   - The choices are counted correctly.
 - **RT-579, minor: facts needing a source.** The tokenisers' digit splitting and `wordfreq`'s coverage are
   added to section 3's checks, beside the answer facts.
+
+## 16. Changes from version 2 to 2.1, by finding
+
+Written on John's "Yes, write 2.1". Every change keeps the design unchanged, so none needs his ruling.
+- **RT-580, moderate: words after punctuation were not caught by the no-copy rule.** A word start is now
+  defined on the text's characters: any position after a character that is not a letter or a digit. A token
+  starts a word if its first character, after any leading space or "▁" is set aside, is at a word start. Test 2
+  takes the candidate without trailing punctuation (section 8).
+- **RT-581, serious: the "common word" rule would probably have dropped family 1.** It is replaced. A name now
+  counts if it is seen more on its own value's passages than on the family's others, by at least 0.10. That also
+  catches a lens that shows every language name on every passage (section 11).
+- **RT-582, serious: one article per passage across the whole test could not be met, and the sharing rules
+  were missing.**
+  - Line length now comes from public-domain English books, which are added to the download list.
+  - The corpus serves only families 1 and 4, with at most one passage per article in each.
+  - The sharing-out of articles is fixed: the language with the fewest passages so far takes the next
+    usable article.
+  - The language passages' length counts the body only.
+  - The relaxation step that reused articles and resampled by article is dropped. A family still short after
+    two steps returns to John, so the design's resampling rule is unchanged (sections 1, 4 and 5).
+- **RT-583, moderate: the fits twin chose passages.** Each twin is now checked against its own prompt. A
+  fits-only failure drops the fits twin, not the passage. Its stand-in words are matched to its own next piece
+  (sections 5 and 8).
+- **RT-584, moderate: the line break was scored on a split the model rarely makes.** The last forced piece
+  ends in a letter. A reply-boundary check, for every scored candidate in every family, requires the prompt's
+  tokens to be an exact first part of the prompt-plus-candidate's tokens (sections 5 and 6).
+- **RT-585, minor: Mozilla's pull on TypeScript items and Google's on Kotlin items.** TypeScript constants carry
+  type annotations. Step 0 already reports the further-step margins by language, and now also names which wrong
+  answer comes second (sections 7 and 10).
+- **RT-586, moderate: the cut-offs could change after step 0.** All of them now bind as written. A change after
+  step 0 can only be John's ruling, made before the pilot and applied to step 0's families too (section 11).
+- **RT-587, minor: smaller gaps.**
+  - Go snippets carry a package line.
+  - The lens check's pass fraction counts only passages whose name counts.
+  - The exclusion of the first eight positions is dropped.
+  - Lens padding comes from two books set aside for it.
+  - The stand-in words have the next piece's letter count plus its trailing punctuation (sections 5, 7 and 11).
