@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.7
+# The workspace removal test (experiment 11): design, version 0.7.1
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -36,7 +36,10 @@ families are also left out together in the one-family check, and the remaining q
 measurements on step 0's sample after one short closure check, not by more rounds on paper. Version 0.7 turns
 each worry into a check that can fail, with a pass rule fixed now.*
 
-*It goes next to a short closure check limited to RT-561 to RT-565. Nothing has been run, downloaded or spent.*
+*Version 0.7's short closure check (`docs/reviews/2026-11-27-workspace-removal-test-design-v0.7-closure-check-claude-code.md`)
+found it ready for the authoring specification and step 0, once two one-sentence corrections were made (RT-566
+and RT-567). Version 0.7.1 makes them, with three small points the reviewer listed. No further round on paper
+is needed. Nothing has been run, downloaded or spent.*
 
 ## 0. In one paragraph
 
@@ -324,16 +327,23 @@ with distinct first tokens: one right and four wrong (RT-524, RT-536). There are
   is right or wrong. **The one exemption** is the line break in family 2, which necessarily appears earlier.
   It is allowed because the two property checks below test that family directly.
 - **The two property checks, for every routine family (RT-561, RT-562).** These replace version 0.6's copy
-  check, which could not fail where failing would mean anything. Both run in step 0, on each model, and both
-  can fail in every family:
+  check, which could not fail where failing would mean anything. Both run in step 0, on each model:
   1. **The routine room rule.** A routine twin that scores about as well without the passage as with it does
      not use the passage's property, and would show no loss under any removal. So the room rule applies to
-     the routine cell too: each family's routine twins must have a mean room (clean margin minus the floor
-     with the passage removed) at least as large as the flexible cell's bound in the readability stage. The
-     rule is read again on the pilot.
-  2. **The local-cue check.** The routine twin is scored with only the last five words before the answer point
-     kept, or, for line length, with only the forced line kept. If that recovers half the room or more, the
-     answer is being decided by a local cue, not by the passage's property, and the family fails.
+     the routine cell too. Each family's routine twins must have a mean room (clean margin minus the floor
+     with the passage removed) of at least the larger of 1.0 and 0.5 plus that comparison's own loss on that
+     family's routine twins, in that comparison's U, **for both comparisons** (RT-567). In step 0 this uses
+     step 0's own estimates of U and of the losses; on the pilot, the pilot's. The rule is read again on the
+     pilot.
+  2. **The local-cue check (RT-566).** The local-cue prompt keeps the opening line, the separator, the task
+     line and any forced reply unchanged, and replaces the passage with only its last five
+     whitespace-separated pieces. If the routine twin's mean margin on that prompt recovers half the family's
+     mean room or more (a ratio of mean margins, not a mean of per-item ratios), the answer is being decided by
+     a local cue, not by the passage's property, and the family fails. **In family 2 this prompt is the
+     floor's own prompt, so the check is not run there,** and the routine room rule carries that family. It can
+     fail in families 1, 3 and 4. Because the language stretch in families 1 and 4 is at least five pieces
+     long (section 12), the window there is the stretch alone, and the check tests that the stretch really
+     carries no language.
 
   A family that fails either check leaves the pool, as one that fails the gate does.
 - **Families 3 and 4 replace version 0.4's era and topic groups (John's rulings, 2026-11-27, RT-547 and
@@ -524,9 +534,10 @@ against H1.
 | B, C or D | B, C or D | Counts against H1 |
 | B, C or D | E, F or not testable | A result about that one model; no claim about H1 |
 | E, F or not testable | E, F or not testable | No verdict, or a result about the method (E is worded as in section 7) |
-| G, or "depends on one property family", on either model | anything | Counts neither way; reported plainly, and the design returns to John |
+| G, "depends on one property family" or "depends on the language families", on either model | anything | Counts neither way; reported plainly, and the design returns to John |
 
-The last row takes precedence over the others.
+The last row takes precedence over the others. Where both renamings would apply to a reading, "depends on one
+property family" is applied first; both count neither way.
 
 **What may not be explained away afterwards.**
 - **"The J-space is not really the workspace."** This is closed if the positive control passed.
@@ -545,7 +556,7 @@ If any of these worries is real, it has to be raised now, in review.
 - **The floor (RT-549, RT-559).** It is fixed in advance and does not depend on the removal. For each item,
   it is the clean model's margin for the same right answer, on the same task line and candidates, **with the
   passage removed**: what the model scores when it does not have the property at all. The opening line, the
-  separator and the task line stay; only the passage goes. That matches what a
+  separator, the task line and any forced reply stay; only the passage goes. That matches what a
   removal that erased the property could do. Version 0.5's floor, the margin with a wrong-property passage,
   was dropped. It sat far below anything a removal could reach, because a model told the wrong property backs
   a definite wrong answer. And for line length it could give a room of zero, because many counts share a first
@@ -635,8 +646,9 @@ perhaps step 0 can finish before then. The test half is likely to fall after the
      that fails leaves the pool;
    - the matching dropout for each family (section 6).
 
-   If the reach check or the lens check fails, or the positive control fails on both models, or fewer than
-   three property families remain, the design returns to John before anything else is spent.
+   If the reach check or the lens-quality check (section 5) fails, or the positive control fails on both
+   models, or fewer than three property families remain, the design returns to John before anything else is
+   spent. A family that fails the per-family lens check only leaves the pool.
 3. **The sample-size simulation,** on the Mac, by resampling step 0's real per-item losses, as in the loop
    test. It runs the whole decision chain against the power targets in section 6, and sets the item counts.
    If those counts cannot be afforded, the design returns to John.
@@ -733,7 +745,11 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   distinct in first token; and an uncontested creating organisation for each.
 - **Family 4's fixed set:** five languages from other branches than family 1's, frequency-matched candidates,
   and an uncontested author for each item's answer.
-- **The language-neutral stretch** for families 1 and 4: its form (date, number or proper name) and length.
+- **The language-neutral stretch** for families 1 and 4: its form (date, number or proper name) and length,
+  at least five whitespace-separated pieces, with no name that points to one language.
+- **The per-family lens check:** how ranks are pooled over positions and layers (not the best rank over all),
+  which written form counts for line length, and no fallback to a first token that is common on its own.
+- **Item building under the no-copy rule:** reading points before rarer words in the language families.
 - **For every family:** each right answer uncontested; the flexible answer not reachable by a one-step
   association with a surface cue in the passage; RT-551's length rule applied to code snippets too.
 
@@ -767,6 +783,23 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - `docs/rulings/2026-10-24-split-test-three-choices-ruling.md` (the two-model-families rule);
   - the closure check, `docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`;
   - the first review, `docs/reviews/2026-11-26-workspace-removal-test-design-v0.2-first-check-claude-code.md`.
+
+## Change log from version 0.7 to 0.7.1, by finding of the short closure check
+
+- **RT-566.** The local-cue prompt is defined: it replaces the passage with its last five pieces and keeps the
+  rest. It is not run in family 2, and the share is a ratio of mean margins. "Both can fail in every family" is
+  corrected. The author's wording had measured the window from the answer point, which made the check empty.
+- **RT-567.** The routine room bound uses each comparison's loss on that family's routine twins, for both
+  comparisons, with step 0's own estimates at step 0. The author had borrowed the flexible cell's bound.
+- **Carried points made now:**
+  - the cross-model table's last row includes "depends on the language families", with an order between the
+    two renamings;
+  - the stop list says "lens-quality check";
+  - family 2's floor keeps the forced reply.
+- **Carried to the specification (section 12):**
+  - the per-family lens check's three definitions;
+  - the language stretch of at least five pieces;
+  - item building under the no-copy rule.
 
 ## Change log from version 0.6, by finding of the closure check
 
