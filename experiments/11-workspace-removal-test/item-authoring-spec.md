@@ -639,6 +639,7 @@ them.
 ## 12. The files
 
 - **One file per slice and family,** `batteries/<slice>/family<n>.jsonl`, with one passage per line.
+  Families 1 and 4 are the exception: see section 17, because of FLORES+'s terms.
 - **What each passage's line holds:**
   - its id, family, slice, source article and property value;
   - the passage text;
@@ -818,3 +819,51 @@ Written on John's "Yes, write 2.1". Every change keeps the design unchanged, so 
   - The exclusion of the first eight positions is dropped.
   - Lens padding comes from two books set aside for it.
   - The stand-in words have the next piece's letter count plus its trailing punctuation (sections 5, 7 and 11).
+
+## 17. Amendment, 2026-11-27: keeping FLORES+ text out of the public repository
+
+**Why.** John accepted FLORES+'s terms on 2026-11-27 so that it could be downloaded. One condition is "I agree
+not to re-host FLORES+ in places where it could be picked up by web crawlers". This repository is public on
+GitHub, and section 12 would have committed whole passages to it. So for the two language families, the
+passage text never enters git.
+
+**What changes.**
+- **Where the full items live.** The full item files for families 1 and 4, including the anomaly items, are
+  written to `batteries-local/`, inside this experiment's folder. Git ignores that folder through this
+  folder's own `.gitignore`. They stay on the Mac and on the rented machine for each run, and are deleted from
+  the rented machine when the run ends.
+- **What is committed in their place.** A file for each slice and family under `batteries/`, holding for each
+  passage:
+  - its id;
+  - the FLORES+ split, sentence ids and language that make up the body and the next sentence;
+  - the year line;
+  - the five candidates of each twin, which are single words and names, not text;
+  - the right answers;
+  - the SHA-256 checksum of each full item.
+
+  With the pinned FLORES+ revision and the generator, anyone who has accepted the same terms can rebuild the
+  items exactly, and check them against the checksums.
+- **What else stays out of git.** Reviews, reports and findings never quote FLORES+ passages. A short example
+  in a document is written by the author, not copied from the corpus.
+- **What is unaffected.** Families 2 and 3 are unaffected: the Gutenberg books are in the public domain, and
+  the code snippets are the project's own. The positive control is the project's own text, apart from the 29
+  items from the reference repository's `probe-swap` set, which is released under Apache 2.0.
+
+**The second condition,** "If I evaluate using FLORES+, I will ensure that its contents are not in the training
+data". This project trains nothing on FLORES+. Whether Qwen or Gemma saw it when they were made cannot be
+known from outside. It would make the routine twin easier in the same way for every language, which the floor
+and matching already account for. That is recorded here so that a reader can judge it.
+
+**What the downloads showed, recorded for the review.** These were measured on 2026-11-27 with the downloaded
+files.
+- **FLORES+ at revision 286d1e92.** It has 2,009 sentences in 562 articles. Of those articles, 460 have three
+  or more sentences, which is the least a passage needs.
+- **Both tokenisers split numbers into single digits.** So the year line is 29 tokens in each, and section 11's
+  choice of the tens word for line length stands.
+- **The five keywords** (`function`, `func`, `fn`, `fun`, `def`) are each one token in both tokenisers, and all
+  five differ.
+- **Neither tokeniser joins a comma to a following line break.** So RT-584's concern does not arise for these
+  two models. Section 5's rule that the last forced piece ends in a letter is kept anyway, because it costs
+  little.
+- **Gemma 3 4B's configuration gives 34 layers,** with a width of 2,560. Step 0 confirms this and maps the band
+  from it.
