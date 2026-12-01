@@ -3,3 +3,18 @@
 # entry names it, written by the working session that turns it into a study record and has it
 # read by both readers. Nothing in this file moves a score. Checked by
 # `python3 scripts/tracker_weekly.py check`.
+
+[[waiting]]
+id = "w-2026-12-01-01"
+found_on = "2026-12-01"
+reading = "2026-12-01"
+prediction = "sm-inattentional"
+europepmc_id = "MED:43072183"
+pmid = "43072183"
+doi = "10.1016/j.concog.2026.104143"
+title = "When the WRENCH fails to turn heads: Task relevance determines the fate of unexpected semantic information."
+authors = "Chu S, Aimola Davies A."
+first_appeared = "2026-11-23"
+screen = "Qualifies: two new experiments in people who name pictures as a demanding task while an unexpected, clearly visible word appears at the point they are looking at, measuring how many report it afterwards, which is what the prediction's test wording names (a sizeable share not noticing counts for it, near-universal noticing against)."
+opened = false
+first_reading = { reason = "Not opened. The article is published open access under CC BY 4.0, but the publisher's page answered this reading with a robot check, and Europe PMC holds no full text yet. It would open from the publisher's page in an ordinary browser, or from Europe PMC once a full-text copy is deposited.", unsure = true }

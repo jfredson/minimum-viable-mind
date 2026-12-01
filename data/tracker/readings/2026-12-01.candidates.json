@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-01",
+ "searches": 37,
+ "new_by_prediction": {
+  "seth-expectation-speeds-access": [
+   {
+    "rank": 1,
+    "id": "43074709",
+    "source": "MED",
+    "pmid": "43074709",
+    "pmcid": null,
+    "doi": "10.1002/adma.75861",
+    "first_publication_date": "2026-11-24",
+    "title": "Ultrastable Chromium Pyrazolate Polyhedra With Amorphization-Enhanced Microporosity for Corrosive Guest Capture.",
+    "authors": "Zhang Y, Chen Z, Cui X, Wang Y, Yang H.",
+    "journal": "Advanced materials (Deerfield Beach, Fla.)",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "The chemical stability of porous coordination solids is commonly rationalized using hard-soft acid-base (HSAB) considerations, which have largely excluded chromium(III)-pyrazolate architectures owing to their incompatibility and the kinetic inertness of Cr(III). Here, we report the first porous chromium(III) pyrazolate metal-organic polyhedron. The material exhibits extraordinary chemical robustness, remaining chemically intact over a pH window spanning 13.7 units (pH 3 electronic configuration of Cr(III) maximizes crystal-field stabilization energy, leading to unusually strong Cr-N (pyrazolate) bonding that overrides HSAB-based expectations. Such robustness enables efficient and recyclable adsorption of highly corrosive guests, including water vapor, SO2, and NH3. Notably, the amorphous MOP achieves the highest SO2 uptake reported among metal-organic polyhedra, exceeding the previous benchmark by 74%, together with outstanding SO2/CO2 selectivity that is corroborated by dynamic breakthrough experiments."
+   }
+  ],
+  "ast-schema-control": [
+   {
+    "rank": 1,
+    "id": "43091949",
+    "source": "MED",
+    "pmid": "43091949",
+    "pmcid": "PMC13802117",
+    "doi": "10.3390/ijms272210326",
+    "first_publication_date": "2026-11-17",
+    "title": "Prot2motif: Prediction of Transcription Factor DNA-Binding Motifs from Amino Acid Sequences Using a Generative LSTM Model with Attention.",
+    "authors": "Sheludyakov NA, Ivanisenko VA, Demenkov PS.",
+    "journal": "International journal of molecular sciences",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "open_access": "Y",
+    "abstract": "The binding of transcription factors (TFs) to specific DNA sites plays a key role in regulating gene expression. Although experimental methods characterize binding motifs, their computational prediction directly from protein amino acid sequences remains an underexplored challenge. We developed prot2motif, a generative LSTM encoder-decoder model with additive attention that predicts a position probability matrix of the TF binding motif directly from the amino acid sequence and also generates an explicit \"no motif\" signal for non-TF proteins. The model was trained and evaluated on 3110 protein-motif pairs (1518 HOCOMOCO v13 TFs and 1592 length-matched non-TF proteins) partitioned using MMseqs2 clustering. Prot2motif successfully reconstructs binding motifs, substantially outperforming uniform baselines (SWscore 0.832 versus 0.625 on the TF subset); its generated output also enables reliable discrimination between TFs and non-TF proteins (F1 = 0.924), while shuffling amino acid residues within protein sequences reduced the classification F1-score to 0.647. Negative-control experiments confirmed that the model relies on the linear order of amino acid residues rather than composition alone, and that the learned motif signal strictly depends on correct protein-motif associations. Ablation analysis showed that the attention mechanism makes an important contribution to prediction quality, while non-autoregressive decoding is a viable alternative. Thus, in its current form, prot2motif provides reliable TF detection and motif generation for TFs."
+   }
+  ],
+  "sm-inattentional": [
+   {
+    "rank": 1,
+    "id": "43072183",
+    "source": "MED",
+    "pmid": "43072183",
+    "pmcid": null,
+    "doi": "10.1016/j.concog.2026.104143",
+    "first_publication_date": "2026-11-23",
+    "title": "When the WRENCH fails to turn heads: Task relevance determines the fate of unexpected semantic information.",
+    "authors": "Chu S, Aimola Davies A.",
+    "journal": "Consciousness and cognition",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Inattentional blindness (IB) is the failure to perceive a fully visible, unexpected stimulus when attention is engaged elsewhere. Two experiments examined how expectation violations and semantic relatedness affect the allocation and suppression of attention. Participants named primary-task pictures from one semantic category and ignored distractor pictures from another category. On the critical trial, a six-letter unexpected word (21-point Arial) was presented at fixation simultaneously with the pictures. In Experiment 1, expectation violations involved replacing primary-task insect pictures with unexpected tool pictures. Participants were more likely to report the word BEETLE, semantically related to the task-instructed category insects, than WRENCH or VIOLIN. Participants were also more likely to report the word WRENCH, semantically related to the unexpected tool pictures, than VIOLIN. In Experiment 2, expectation violations involved replacing either primary-task insect pictures or distractor fruit pictures with pictures from an unexpected picture-category. The unexpected word was semantically related to the unexpected picture-category. Participants were less likely to report the word when expectation violations involved the distractor picture-category than when they involved the primary-task picture-category. Together, the findings suggest that attentional control settings operate at the level of semantic categories. Experiment 2 further showed that when primary-task goals were disrupted because the primary-task pictures were unexpectedly replaced and no insect stimuli remained, attentional priorities updated to include unexpected semantic information. Yet, when primary-task goals were uninterrupted because the distractor pictures were unexpectedly replaced and insect pictures remained in the display, suppression of attention extended broadly across semantic categories unrelated to the task goal."
+   }
+  ],
+  "orch-mt-vibration": [
+   {
+    "rank": 1,
+    "id": "43096818",
+    "source": "MED",
+    "pmid": "43096818",
+    "pmcid": null,
+    "doi": "10.1021/acs.jpcb.6c04264",
+    "first_publication_date": "2026-11-01",
+    "title": "Phosphorylation Alters Long-Range Intramolecular Interactions in Tau.",
+    "authors": "Fan Y, Schick SC, Brue CR, Venkatesh Y, Petersson EJ, Rhoades E.",
+    "journal": "The journal of physical chemistry. B",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Tau is an intrinsically disordered microtubule-associated protein with a role in modulating microtubule stability and growth in the axons of neurons. In Alzheimer's disease and other tauopathies, tau forms fibrillar aggregates. Phosphorylation within tau's proline rich region (PRR) is widely used as a biomarker in disease, but also has an important role in regulating tau's functional interactions with tubulin and microtubules. Here, we use a \"hyperphosphorylated\" tau phosphomimic to investigate how intramolecular electrostatic interactions between tau's N-terminal domain (NTD) and its PRR and microtubule binding region (MTBR) are impacted by phosphorylation. We use single-molecule Förster resonance energy transfer (smFRET) to characterize the interaction between the NTD and the PRR/MTBR in unmodified and 'hyperphosphorylated' tau. We find that phosphomimics in the PRR diminish long-range intramolecular electrostatic interactions between the NTD and PRR/MTBR. Donor lifetime analysis of smFRET bursts reveals fast (ns to μs) dynamics between the NTD and PRR/MTBR that are screened with increasing salt. Coarse-grained molecular dynamics simulations demonstrate that ionic screening shifts the NTD-PRR from compact to expanded conformational ensembles. Overall, our findings suggest that PRR phosphorylation may contribute to regulation of tau function by reshaping electrostatically driven interactions with the NTD."
+   }
+  ],
+  "orch-dp-collapse": [
+   {
+    "rank": 1,
+    "id": "43075966",
+    "source": "MED",
+    "pmid": "43075966",
+    "pmcid": null,
+    "doi": "10.1111/omi.70049",
+    "first_publication_date": "2026-11-24",
+    "title": "Ecological Resilience and Microbial Dysbiosis in the Oral Microbiome: A Systems-Level Conceptual Framework.",
+    "authors": "Khan RA, Bi ZB, Bhagawati M, Jose RC, Saquib M, Sarmah R.",
+    "journal": "Molecular oral microbiology",
+    "pub_types": [
+     "Review",
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "The human oral microbiome is a highly organised, dynamic microbial ecosystem that contributes to oral homeostasis through complex interactions among microorganisms, the host immune system and the local environment. Growing evidence indicates that oral diseases are associated with ecological disruption rather than the proliferation of individual pathogens alone. Environmental perturbations, including dietary changes, poor oral hygiene, smoking, antimicrobial exposure, ageing, salivary dysfunction and systemic disorders, can alter microbial community structure, functional activity and host responses, promoting dysbiosis. Established concepts, including the ecological plaque hypothesis, keystone pathogen hypothesis and polymicrobial synergy and dysbiosis model, explain complementary aspects of oral disease development. However, an integrated framework linking cumulative environmental stress, microbial interaction networks, ecological resilience, functional changes and host-microbiome feedback remains underdeveloped. This critical narrative review synthesises evidence from microbial ecology, multi-omics, systems biology, network analysis, antimicrobial resistance and oral-systemic interactions to propose the ecological collapse model (ECM) as a hypothesis-generating conceptual framework. The ECM proposes that oral dysbiosis may develop through interacting processes of functional adaptation, ecological destabilisation and persistent community disruption. The review also examines the oral microbiome as a reservoir of antimicrobial resistance determinants and discusses potential ecological interventions, including host-response modulation, precision antimicrobials and microbiome-directed therapies. These approaches may complement established oral healthcare but require further evaluation of their efficacy, safety and durability. The ECM provides a testable framework for investigating relationships among environmental perturbation, microbial function, ecological resilience and persistent dysbiosis. Longitudinal, experimental and translational studies are needed to determine whether its proposed indicators can predict disease progression or guide microbiome-informed interventions."
+   }
+  ],
+  "dam-nonneural": [
+   {
+    "rank": 4,
+    "id": "43106741",
+    "source": "MED",
+    "pmid": "43106741",
+    "pmcid": null,
+    "doi": "10.1111/adb.70210",
+    "first_publication_date": "2026-12-01",
+    "title": "Neurobiological Pathways of Cocaine-Induced Behavioural Dysregulation: Integrating Evidence From Genetics, Neuroimaging and Neuropathology With Forensic and Legal Implications.",
+    "authors": "Morena D, Biso L, Lippi M, Scarselli M, Turillazzi E, Fineschi V.",
+    "journal": "Addiction biology",
+    "pub_types": [
+     "Review",
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Cocaine use disorder (CUD) is associated with extensive neurobiological alterations that contribute to impulsivity, psychopathology and behavioural dysregulation, reflecting a heterogeneous interplay between pre-existing vulnerabilities and consequences of exposure. This comprehensive review synthesises evidence across molecular genetics, gene expression, epigenetics, preclinical models, neuropathology, neuroimaging, neuropsychology and forensic psychiatry to elucidate how chronic cocaine exposure disrupts behavioural control. Genetic susceptibility factors, including polymorphisms affecting catecholaminergic and opioidergic systems, interact with cocaine-induced epigenetic modifications and gene-by-use effects, leading to differential and persistent impairment of inhibitory control and emotional regulation; peripheral glucocorticoid receptor gene expression similarly varies with consumption and impulsivity. Preclinical models support causal relationships between vascular compromise, neuroinflammation, glial dysfunction and maladaptive behavioural phenotypes. Neuropathological findings highlight the association between cocaine use and cerebrovascular injury, neuroinflammation, astroglial alterations, axonal damage and blood-brain barrier disruption within frontostriatal and prefrontal-limbic circuits, although some biases limit cocaine-specific attribution. Neuropsychological evidence indicates multidomain but heterogeneous impairment, particularly in impulsivity, inhibitory control, decision-making, emotional empathy, social cognition and responsiveness to non-drug rewards, though trait impulsivity and performance-based inhibition measures do not consistently converge, and reduced use correlates with improvement in some cognitive and social-cognitive outcomes whereas other measures remain stable or shift unpredictably. Aggression appears strongly moderated by antisocial traits, psychiatric comorbidities and environmental context. From a forensic perspective, while CUD may impair volitional and social-cognitive capacities, current evidence does not support deterministic interpretations of criminal behaviour, automatic exclusion of criminal responsibility or direct inference of aggression from cognitive difficulties alone. Overall, behavioural dysregulation in CUD appears to result from a cumulative, probabilistic interaction between susceptibility, molecular and structural alterations, exposure, context and potentially reversible functional adaptations that progressively weaken prefrontal-limbic inhibitory architecture. Future longitudinal, multidisciplinary research using independent, well-characterised cohorts -with repeated cognitive testing, toxicological screening for adulterants and careful comorbidity characterisation -is needed to isolate these causal pathways from polysubstance confounders."
+   },
+   {
+    "rank": 8,
+    "id": "43110213",
+    "source": "MED",
+    "pmid": "43110213",
+    "pmcid": null,
+    "doi": "10.1016/j.bbr.2026.116595",
+    "first_publication_date": "2026-11-30",
+    "title": "From moderate to sepsis-like inflammation: Long-term behavioral and structural brain changes following a single immune challenge.",
+    "authors": "Sgouri V, Hatziefthimiou A, Nanou E, Dimitriou MC, Priftis A, Makris D, Stamatiou R, Vasilaki A.",
+    "journal": "Behavioural brain research",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Systemic inflammation affects the central nervous system through immune-to-brain signaling pathways. In sepsis, a common complication is sepsis-associated encephalopathy (SAE), a severe neurological syndrome and the leading cause of encephalopathy in intensive care units worldwide. SAE is characterized by physical, emotional, and cognitive impairments that can persist long after recovery and hospital discharge. This study aimed to elucidate the long-term effects of systemic inflammation on behavior and brain tissue integrity. Adult male Wistar rats received a single intraperitoneal injection of lipopolysaccharide (LPS) at 0.25 or 2.5mg/kg, inducing moderate and sepsis-like inflammatory responses, respectively. Thermoregulatory kinetics and systemic hemodynamic status were tracked within the first 24hours to characterize the endotoxemic shock phase. Over the subsequent month, body weight fluctuations, sensorimotor reflexes, memory, anxiety-like, and stress-coping behaviors were monitored to evaluate progressive neurological and cognitive impairment. Following neurobehavioral testing, we assessed blood-brain barrier (BBB) integrity by Evans blue dye extravasation and histopathological lesions. Sickness behavior was observed in both LPS groups, with distinct manifestations and clinical severity, suggesting a non-linear dose-response relationship in acute neurobehavioral outcomes. The sepsis-like inflammatory group exhibited long-term cognitive impairment and histopathological lesions characteristic of SAE, including BBB disruption and extensive lymphocytic infiltration. The identification of persistent behavioral and histopathological alterations following a single LPS challenge underscores the chronic clinical impact of systemic inflammation on the brain. These findings demonstrate that the characterized sepsis model recapitulates key features of SAE and highlight its utility as a valid experimental platform for investigating long-term pathophysiological mechanisms."
+   },
+   {
+    "rank": 9,
+    "id": "43083636",
+    "source": "MED",
+    "pmid": "43083636",
+    "pmcid": "PMC13808340",
+    "doi": "10.3390/toxics14111026",
+    "first_publication_date": "2026-11-19",
+    "title": "Neonicotinoids and Mental Health: Mechanistic, Preclinical and Epidemiological Evidence for a Transdiagnostic Neurodevelopmental Risk.",
+    "authors": "Rosas-Sánchez GU, Soria-Fregozo C, Ortíz-Sánchez EH, Avalos-García S, Rodríguez-Landa JF, Germán-Ponciano LJ, Ramos de Robles SL, Flores-Soto ME, Fernández-Demeneghi R, Pérez-Vega MI, Soriano-Hernández AD.",
+    "journal": "Toxics",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "open_access": "Y",
+    "abstract": "Neonicotinoid insecticides (imidacloprid, clothianidin, thiacloprid, acetamiprid, thiamethoxam, nitenpyram, dinotefuran) were developed as insect-selective nicotinic acetylcholine receptor (nAChR) agonists and have long been regarded as safe for vertebrates. However, parent compounds and, more potently, desnitro metabolites such as DN-imidacloprid act on mammalian α4β2 and α7 nAChRs with nicotine-like potency, implicating cholinergic circuits central to cognition, mood, and reward. This narrative review synthesizes mechanistic, preclinical, and epidemiological evidence linking neonicotinoid exposure to neuropsychiatric risk. Mechanistically, these compounds promote glial activation, oxidative stress, blood-brain barrier (BBB) disruption, and gut microbiota alterations that converge on hippocampal and limbic dysfunction. Rodent and invertebrate studies show sex-, dose-, and exposure-window-dependent effects on anxiety-, depression-, and cognition-like behaviors, with developmental exposure mirroring prenatal nicotine effects. Human data, although limited, are convergent: poisoning case series document acute neuropsychiatric symptoms; biomonitoring studies in China, Japan, and Sri Lanka associate urinary metabolites with depression, anxiety, and a recognizable \"neo-nicotinic\" symptom cluster; in Mexico, studies of agricultural populations link pesticide mixtures to psychological distress, although neonicotinoid biomarkers have not yet been measured in that setting; and pediatric cohorts in China and Ecuador link prenatal and childhood exposure to impaired neurodevelopment, emotional symptoms, and hyperactivity. Collectively, this evidence is consistent with neonicotinoids being an underrecognized environmental risk factor for neuropsychiatric disorders, although the human data remain too fragmented to support causal inference and underscores the need for dedicated cohorts, expanded biomonitoring, and mechanistic research to inform regulatory assessment."
+   }
+  ],
+  "dam-nss": [
+   {
+    "rank": 1,
+    "id": "43071259",
+    "source": "MED",
+    "pmid": "43071259",
+    "pmcid": null,
+    "doi": "10.1007/s10827-026-00960-7",
+    "first_publication_date": "2026-11-23",
+    "title": "Ephaptic Aβ-to-C-fiber crosstalk and multi-fiber spatial summation: a closed-loop core-conductor study with simplified C-fiber membranes.",
+    "authors": "Rizk MSA.",
+    "journal": "Journal of computational neuroscience",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Ephaptic excitation of unmyelinated C-fiber nociceptors by myelinated Aβ afferents at sites of nerve injury has been proposed as a mechanism of tactile allodynia. We tested whether it can reach threshold in a closed-loop core-conductor model. A CRRSS Aβ axon and a C-fiber with Hodgkin-Huxley or phenomenological Nav1.8/Nav1.9 kinetics share a restricted extracellular compartment along a 5-mm lesion, through which the Aβ axon keeps its myelin and nodes. Intracellular and extracellular potentials are solved together, and the endpoints were checked under time-step and grid refinement, including at the largest responses. A single Aβ action potential depolarized the C-fiber by 1.56 mV. Synchronous volleys, equivalent to smaller extracellular cross-sections per fiber, raised this to at most 26.9 mV in the baseline sweep over the number of fibers (33.9 mV across the extracellular-leak sweep); the peak rose until Aβ conduction failed inside the confined lesion. The depolarization lasted ~ 70 µs, was spatially narrow and was flanked by hyperpolarization, so no fixed voltage threshold applied: a 0.1-ms pulse could drive the Nav1.8/Nav1.9 membrane to 38 mV without firing it, and the recorded ephaptic waveform had to be amplified 75-fold to fire it at 25 synchronous fibers (at least 20-fold at any number of fibers). With the standard membranes, no C-fiber action potential occurred over five decades of extracellular leak, lesions of 1-7 mm, stimuli of 1.2-20× threshold, 50-400-Hz trains or sensitizing bias currents, and a 0.5-ms onset dispersion removed 85% of the drive. Faster gating alone had no effect; action potentials appeared only when the whole Hodgkin-Huxley membrane was made faster (time constant ≤ 0.37 ms), and time-compressed Nav1.8/Nav1.9 membranes produced none in the tested cases. Ephaptic input remained subthreshold in the tested standard membranes. Time-compressed HH variants could fire under strong extracellular confinement, including a case in which Aβ conduction through the lesion persisted."
+   }
+  ],
+  "dam-no-nervous-system": [
+   {
+    "rank": 2,
+    "id": "43072733",
+    "source": "MED",
+    "pmid": "43072733",
+    "pmcid": null,
+    "doi": "10.1055/a-2989-2870",
+    "first_publication_date": "2026-11-23",
+    "title": "[The Future of Thoracic Surgery. First Position Paper from the Working Group on \"Sustainability in Thoracic Surgery\"].",
+    "authors": "Welter S, Viehof J, Dhom V, Klotz L, Blauman L, Schmalbach IL.",
+    "journal": "Zentralblatt fur Chirurgie",
+    "pub_types": [
+     "Journal Article",
+     "English Abstract"
+    ],
+    "open_access": "N",
+    "abstract": "AbstractThe healthcare sector is a major contributor to the climate crisis and, at the same time, faces increasing health risks due to climate change. This position paper from the Working Group on \"Sustainability in Thoracic Surgery\" demonstrates how thoracic surgery departments can reduce emissions, strengthen resilience, and improve the quality of care through capital and non-capital investments. Capital-intensive measures are planned by technical and operational management, as part of a structured climate protection management system, and include measures for energy efficiency, the use of renewable energy, sustainable mobility, and others. Non-investment measures focus on behavioural changes: energy-efficient ventilation/heating, shutting down air conditioning systems in the OR at night, optimising the patient's journey, strict indications for energy-intensive diagnostics, resource-efficient surgical processes, waste prevention and separation, and pilot projects for recycling contaminated single-use products. Dietary strategies (plant-based, regional, seasonal, organic) also reduce Scope 3 emissions and improve clinical outcomes. Economical use of oxygen, drastic reduction of volatile anaesthetics and anaesthetic gas recycling, as well as climate-conscious prescription of inhaled medications play an important role in pulmonology and thoracic surgery. The ERAS approach-which aims to reduce length of stay, resource consumption, complications, and the need for intensive care-is also a sustainable, cross-disciplinary strategy. This paper provides practical tools, governance recommendations, and examples to transform thoracic surgery in a sustainable, evidence-based, and cost-effective manner."
+   }
+  ]
+ }
+}

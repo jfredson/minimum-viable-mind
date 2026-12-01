@@ -1,0 +1,89 @@
+{
+ "reading": {
+  "date": "2026-12-01",
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-01",
+  "commit_before": "4348d30",
+  "by": "scheduled",
+  "searches": 37,
+  "new_results": 10,
+  "waiting_added": 1,
+  "flagged": 0
+ },
+ "items": [
+  {
+   "id": "seth-expectation-speeds-access",
+   "verdict": "noted",
+   "found": "One new result, a chemistry paper on a porous chromium compound that captures corrosive gases (Zhang and colleagues, 2026-11-24). It does not qualify: it has nothing to do with expectation or conscious perception.",
+   "new_results": [
+    "MED:43074709"
+   ]
+  },
+  {
+   "id": "ast-schema-control",
+   "verdict": "noted",
+   "found": "One new result, a computer model that predicts where proteins bind to DNA (Sheludyakov and colleagues, 2026-11-17). It does not qualify: the 'attention' in it is a part of a machine-learning model, and it does not remove a model of attention to test the control of attention.",
+   "new_results": [
+    "MED:43091949"
+   ]
+  },
+  {
+   "id": "sm-inattentional",
+   "verdict": "waiting",
+   "found": "One new result, two experiments on people missing an unexpected word shown where they are looking while they name pictures (Chu and Aimola Davies, 2026-11-23). It qualifies: it measures how many people fail to notice a clearly visible unexpected object during a demanding task. The publisher's page answered with a robot check, so it was not opened and has no first reading.",
+   "new_results": [
+    "MED:43072183"
+   ],
+   "waiting_rows": [
+    "w-2026-12-01-01"
+   ]
+  },
+  {
+   "id": "orch-mt-vibration",
+   "verdict": "noted",
+   "found": "One new result, a test-tube study of how phosphorylation changes the folding of the protein tau (Fan and colleagues, 2026-11-01). It does not qualify: it does not measure vibrations of microtubules in living neurons against their electrical activity.",
+   "new_results": [
+    "MED:43096818"
+   ]
+  },
+  {
+   "id": "orch-dp-collapse",
+   "verdict": "noted",
+   "found": "One new result, a review proposing an 'ecological collapse' framework for the mouth's bacteria (Khan and colleagues, 2026-11-24). It does not qualify: it is a review, and it has nothing to do with quantum superposition.",
+   "new_results": [
+    "MED:43075966"
+   ]
+  },
+  {
+   "id": "dam-nonneural",
+   "verdict": "noted",
+   "found": "Three new results, none qualifies. A review of how cocaine disrupts behaviour (Morena and colleagues, 2026-12-01) and a review of insecticides and mental health (Rosas-Sanchez and colleagues, 2026-11-19) are reviews. A rat study of lasting brain damage after a single severe inflammation (Sgouri and colleagues, 2026-11-30) neither blocks the chemical exchange between body-sensing nerves and the blood nor measures feelings of the body's state.",
+   "new_results": [
+    "MED:43106741",
+    "MED:43110213",
+    "MED:43083636"
+   ]
+  },
+  {
+   "id": "dam-nss",
+   "verdict": "noted",
+   "found": "One new result, a computer simulation of electrical crosstalk between touch fibres and pain fibres at a nerve injury (Rizk, 2026-11-23). It does not qualify: it is a simulation with no new data, and it is not about body-sensing fibres of the vagus nerve in living animals.",
+   "new_results": [
+    "MED:43071259"
+   ]
+  },
+  {
+   "id": "dam-no-nervous-system",
+   "verdict": "noted",
+   "found": "One new result, a position paper on making thoracic surgery more sustainable (Welter and colleagues, 2026-11-23). It does not qualify: it is a position paper with nothing on whether living things without nerves have experience, and the prediction names no test.",
+   "new_results": [
+    "MED:43072733"
+   ]
+  },
+  {
+   "id": "contrast",
+   "verdict": "quiet",
+   "found": "No new paper marked designed to test one of the four theory families."
+  }
+ ]
+}
