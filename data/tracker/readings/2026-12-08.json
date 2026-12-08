@@ -1,0 +1,77 @@
+{
+ "reading": {
+  "date": "2026-12-08",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-08",
+  "commit_before": "07f319f",
+  "by": "scheduled",
+  "searches": 37,
+  "new_results": 8,
+  "waiting_added": 0,
+  "flagged": 0
+ },
+ "items": [
+  {
+   "id": "seth-living-only",
+   "verdict": "noted",
+   "found": "One new result, an essay arguing from evolution that machine consciousness is unlikely (Lacalli, 2026-11-20). It does not qualify: it is a theory paper with no new data, and it applies no test for consciousness to living and non-living systems.",
+   "new_results": [
+    "MED:43140539"
+   ]
+  },
+  {
+   "id": "seth-ai-not-by-computation",
+   "verdict": "noted",
+   "found": "One new result, a privacy-protecting machine-learning tool for diagnosing fainting from heart and blood-pressure recordings (Ferdowsi and colleagues, 2026-09-12). It does not qualify: it applies no test for consciousness to an AI system; the 'loss of consciousness' in it is the patients' fainting.",
+   "new_results": [
+    "MED:43120573"
+   ]
+  },
+  {
+   "id": "seth-expectation-speeds-access",
+   "verdict": "noted",
+   "found": "One new result, a chemistry account of making gold nanospheres (Wang and colleagues, 2026-11-25). It does not qualify: it has nothing to do with expectation or conscious perception.",
+   "new_results": [
+    "MED:43124910"
+   ]
+  },
+  {
+   "id": "orch-synaptic-cyto",
+   "verdict": "noted",
+   "found": "Two new results, none qualifies. A conference abstract on how RNA-carrying granules move more slowly along the nerve fibres of Alzheimer's-model human neurons grown from stem cells (Boulaassafre and colleagues, 2026-12-01) reports new data but measures transport along the fibre, not changes in synaptic strength alongside changes in the cytoskeleton on both sides of the synapse, nor the effect of blocking them. A review of disrupted cell signalling in Alzheimer's disease (Widaja and Wanandi, 2026-12-01) is a review.",
+   "new_results": [
+    "MED:43136310",
+    "MED:43116447"
+   ]
+  },
+  {
+   "id": "dam-feeling-required",
+   "verdict": "noted",
+   "found": "One new result, a perspective proposing a combined framework for assessing consciousness in unresponsive patients that adds heart, breath and gut signals to brain imaging (Annen and colleagues, 2026-12-03). It does not qualify: it is a perspective and review with no new data, and it reports no case in which feelings of the body's state are abolished.",
+   "new_results": [
+    "MED:43141843"
+   ]
+  },
+  {
+   "id": "dam-subcortical",
+   "verdict": "noted",
+   "found": "One new result, a study of adding the bone drug denosumab after surgery for a non-infectious inflammation of the jaw in children (Kugushev and colleagues, first appeared 2025-12-09, indexed late). It does not qualify: it has nothing to do with feeling in animals or people without a cerebral cortex.",
+   "new_results": [
+    "MED:43143872"
+   ]
+  },
+  {
+   "id": "dam-nonneural",
+   "verdict": "noted",
+   "found": "One new result, a conference abstract on how a severe whole-body infection leaves lasting behavioural and brain changes in older mice, with the blood-brain barrier's leakiness measured (Lee and colleagues, 2026-12-01). It does not qualify: it does not block the chemical exchange between body-sensing nerves and the blood while keeping nerve-to-nerve signalling, and it does not measure feelings of the body's state.",
+   "new_results": [
+    "MED:43136683"
+   ]
+  },
+  {
+   "id": "contrast",
+   "verdict": "quiet",
+   "found": "No new paper marked designed to test one of the four theory families."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-08",
+ "searches": 37,
+ "new_by_prediction": {
+  "seth-living-only": [
+   {
+    "rank": 6,
+    "id": "43140539",
+    "source": "MED",
+    "pmid": "43140539",
+    "pmcid": null,
+    "doi": "10.3389/fpsyg.2026.1999890",
+    "first_publication_date": "2026-11-20",
+    "title": "Knowledge versus meaning-an evolutionary perspective, and the deceptive allure of the idea of machine consciousness.",
+    "authors": "Lacalli T.",
+    "journal": "Frontiers in psychology",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "The issue of machine consciousness is much in the news, including the question of whether the large language models (LLMs) now being developed could ever achieve a form of consciousness able, like ours, to generate and respond to experiential states. But LLMs are designed whereas biological consciousness is a product of evolution, a crucial difference when we consider that documented patterns of evolutionary change invariably show that complexity is achieved by incremental change over many generations due to natural selection. If this is true also of the ability to generate experiential states, then the supposition that this ability can emerge spontaneously by other means depends on questionable logic that, though not fatal to the supposition, raises questions regarding how worthy it is of serious scientific consideration. On the positive side, however, the very idea of machine consciousness raises two related issues, of the difference between knowledge on the one hand and meaning on the other, and how knowledge acquires meaning. Taking evolution into account aids in resolving these issues by highlighting the link between knowledge and the ability to predict the outcome both of sequences of events and of progress through sequences of linguistic or text-based constructs. LLMs clearly do the latter, but meaning for us depends on such sequences being accompanied by conscious valence as a way of encoding information on the risks and contingencies of the real world. Since LLMs lack that capability, knowledge for them will necessarily be devoid of meaning."
+   }
+  ],
+  "seth-ai-not-by-computation": [
+   {
+    "rank": 6,
+    "id": "43120573",
+    "source": "MED",
+    "pmid": "43120573",
+    "pmcid": "PMC13825425",
+    "doi": "10.1186/s12938-026-01626-2",
+    "first_publication_date": "2026-09-12",
+    "title": "Differentially private and explainable machine learning for vasovagal syncope detection: a feasibility study of homomorphic encryption for secure inference.",
+    "authors": "Ferdowsi M, Kwan BH, Tan MP, Goh CH.",
+    "journal": "Biomedical engineering online",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "open_access": "Y",
+    "abstract": "Background and objectiveVasovagal syncope (VVS) is a common cause of transient loss of consciousness and presents diagnostic challenges. The head-up tilt test (HUTT) is the standard method for diagnosis; however, existing approaches often show limited sensitivity, and adoption of Artificial Intelligence (AI)-based tools is constrained by concerns related to privacy and interpretability. This study investigates a proof-of-concept privacy-preserving framework for VVS detection using HUTT-derived physiological signals.MethodsA dataset of 137 participants (54 VVS-positive, 83 VVS-negative) was analysed. 54 features were extracted from electrocardiogram (ECG) and blood pressure signals recorded during the HUTT protocol. Logistic regression was trained using differentially private stochastic gradient descent (DP-SGD) with per-example gradient clipping and Gaussian noise injection. For secure inference, fully homomorphic encryption (FHE) using the Cheon-Kim-Kim-Song (CKKS) scheme (TenSEAL) was applied, with a degree-3 polynomial approximation of the sigmoid function for encrypted prediction. Model interpretability was evaluated using LIME and SHAP analyses. A stratified 5-fold cross-validation framework with within-fold pre-processing was implemented to prevent data leakage. Baseline models included logistic regression, random forest, and artificial neural networks (ANN).ResultsThe DP-SGD model with feature importance selection achieved an accuracy of 0.833 ± 0.035 and an area under the receiver operating characteristic curve (ROC-AUC) of 0.888 ± 0.019 under a formal privacy budget (ε ≈ 16.5, δ = 10⁻5). In contrast, FHE-based inference (applied only at the prediction stage) demonstrated substantially reduced performance (ROC-AUC ≈ 0.53) due to polynomial approximation constraints within the CKKS encrypted inference pipeline. Interpretability analyses consistently identified tilt-phase haemodynamic features (SBP_T, DBP_T) and autonomic indices (LFHF_RRI_T, LFHF_SBP_T) as key predictors.ConclusionThis proof-of-concept study demonstrates that differential privacy can be integrated into a VVS detection pipeline with minimal utility loss, while FHE-based inference remains constrained by approximation error. All reported performance metrics represent internal, cross-validated estimates from a single-centre dataset and should not be interpreted as evidence of generalizable clinical performance. Findings are limited by the small single-centre dataset and absence of external validation, and omission of subgroup analysis due to data minimization and sample size constraints. Future work should include multi-centre evaluation and optimized homomorphic inference architectures."
+   }
+  ],
+  "seth-expectation-speeds-access": [
+   {
+    "rank": 3,
+    "id": "43124910",
+    "source": "MED",
+    "pmid": "43124910",
+    "pmcid": null,
+    "doi": "10.1021/acs.accounts.6c00776",
+    "first_publication_date": "2026-11-25",
+    "title": "Gold Nanospheres: Synthesis, Properties, and Applications.",
+    "authors": "Wang Y, Li KK, He J, Mavrikakis M, Xia Y.",
+    "journal": "Accounts of chemical research",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "The colloidal synthesis of Au nanospheres represents a breakthrough in materials chemistry, challenging the long-standing paradigm that noble-metal nanocrystals cannot be prepared with a truly spherical shape due to faceting. Liquids and amorphous solids (e.g., polystyrene, silica, or selenium) can be readily prepared as spherical colloidal particles because this shape minimizes the total surface area and thus the surface free energy. To synthesize noble-metal nanospheres, in contrast, one must mitigate faceting by carefully balancing the kinetics of atom deposition and surface diffusion. In this Account, we summarize our efforts in advancing seed-mediated growth for the production of highly uniform, single-crystal Au nanospheres with diameters tunable from 5 to 150 nm and coefficients of variation below 5%. Our initial work relied on one-shot injection of the Au(III) precursor to obtain nanospheres of 5-16 nm in diameter, for which the short distances allow surface diffusion of adatoms to match or outpace atomic deposition. For larger nanospheres, dropwise addition of the Au(III) precursor was introduced to slow atomic deposition and provide adequate time for adatoms to diffuse across the surface. This modification allowed us to enlarge the nanospheres to 150 nm in diameter. More recently, a shape-transformation route was developed by first producing nanocubes under one-shot injection and then transforming them into nanospheres through oxidative etching and thermally activated evolution. Translation of this protocol into continuous-flow reactors enables the scalable production of Au nanospheres. The highly symmetric shape and structural uniformity of Au nanospheres make it easy to model their optical properties. Their isotropic shape and narrow size distributions generate a single localized surface plasmon resonance (LSPR) dipole peak that redshifts predictably with increasing diameter, while the peak absorbance varies linearly with particle concentration. At the atomic level, high-resolution electron microscopy and computational modeling reveal an intricate, patterned distribution of very small low- and high-index facets. This surface feature shortens the diffusion distance for adatoms while suppressing interdiffusional exchange with the deposited metal, rendering Au nanospheres superior to cubic and octahedral counterparts as seeds for the conformal deposition of a monolayer made of a different metal. Owing to these plasmonic and surface characteristics, Au nanospheres have emerged as a versatile platform for various applications. For example, reducing and depositing platinum-group metal (PGM) ions onto Au nanospheres induces concentration-dependent damping of the LSPR peak intensity, enabling the simultaneous detection and removal of PGM ions. For biomedical applications, toxic surfactants such as cetyltrimethylammonium bromide/chloride can be readily exchanged for biocompatible citrate ligands without destabilizing the suspension or altering the LSPR profile, facilitating subsequent functionalization with targeting peptides, carrier DNA, and bioinhibitors. Last but not least, Au nanospheres can serve as seeds for additional growth and nanocrystal engineering. By manipulating the growth kinetics and surface capping conditions, they can direct symmetry breaking or phase transformation to generate complex nanostructures, including Au nanocubes, rhombic dodecahedra, and nanostars, as well as isotropic and anisotropic bimetallic nanocrystals such as Au@Ag and Au@Pt nanospheres, Au@Cu Janus nanocrystals, and Au@Pd porous nanocubes."
+   }
+  ],
+  "orch-synaptic-cyto": [
+   {
+    "rank": 2,
+    "id": "43136310",
+    "source": "MED",
+    "pmid": "43136310",
+    "pmcid": null,
+    "doi": "10.1002/alz71965_005621",
+    "first_publication_date": "2026-12-01",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "authors": "Boulaassafre S, Adachi Y, Ivanov P, Bashaw E, Song Y, Fatimy RE.",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "BackgroundAxonal transport dysfunction is an early and central feature of Alzheimer's disease (AD), preceding synaptic loss and cognitive decline and closely associated with amyloid-β and tau pathology. Neuronal RNA granules (NRGs) are essential transport assemblies that convey mRNAs and translational machinery to distal axonal and synaptic compartments, enabling rapid, localized protein synthesis required for synaptic plasticity, learning and memory, and activity-dependent responses at synapses. Although amyloid-β, tau, and RNA dysregulation have been implicated in axonal transport defects in AD, alterations in NRGs dynamics remain poorly characterized in this pathology.MethodsWe combined high-resolution confocal live-cell imaging with quantitative single-particle tracking to examine NRGs dynamics in WT vs AD human induced pluripotent stem cell (iPSC)-derived cortical neurons expressing an RNA-binding protein (RBP) enriched in NRGs; fragile X mental retardation protein (FMRP). Neurons were cultured and differentiated in polarized microfluidic chambers that enforce soma-to-synapse directionality.ResultsAlthough NRGs abundance was preserved in AD neurons compared to WT, their transport behavior was profoundly disrupted. NRGs exhibited significantly reduced mean and maximal velocities, shortened axonal run lengths, and impaired long-range transport. These alterations were accompanied by reduced variability in movement dynamics, resulting in inefficient and spatially restricted axonal trajectories. Further analysis revealed increased NRGs splitting and merging events in AD neurons, indicative of abnormal NRGs remodeling and reduced structural stability during axonal transport. Directionality analysis further demonstrates that both anterograde and retrograde NRGs trafficking were altered in AD neurons, consistent with transport defects previously associated with amyloid-β, and tau-associated disruption of microtubule-based transport, highlighting a global disruption of NRGs trafficking in AD.ConclusionTogether, these findings identify impaired NRGs transport in human neuronal model as a previously underappreciated cellular abnormality in AD. We propose that impaired NRGs motility, stability, composition and long-range delivery compromise the supply of essential translational components required for local rapid protein synthesis at synapses, contributing to synaptic degeneration in AD, and highlight NRGs as a potential target to improve our understanding of AD pathology and as a promising target for an early therapeutic intervention."
+   },
+   {
+    "rank": 3,
+    "id": "43116447",
+    "source": "MED",
+    "pmid": "43116447",
+    "pmcid": null,
+    "doi": "10.1177/13872877261505078",
+    "first_publication_date": "2026-12-01",
+    "title": "Dysregulation of cellular signaling pathways in Alzheimer's disease.",
+    "authors": "Widaja E, Wanandi SI.",
+    "journal": "Journal of Alzheimer's disease : JAD",
+    "pub_types": [
+     "Review",
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder and the leading cause of dementia in older adults. Beyond amyloid-β (Aβ) plaques and hyperphosphorylated tau tangles, AD involves widespread disruption of interconnected pathways governing neuronal survival, metabolism, proteostasis, and immunity. Aβ pathology arises from aberrant processing of amyloid-β protein precursor by β-secretase and γ-secretase, generating aggregation-prone Aβ42 oligomers. These oligomers impair synaptic transmission, disrupt calcium homeostasis, induce oxidative stress, and activate microglia and astrocytes. Concurrently, overactivation of glycogen synthase kinase-3β (GSK-3β) and cyclin-dependent kinase 5 promotes tau hyperphosphorylation, microtubule destabilization, impaired axonal transport, and neurofibrillary tangle formation. Brain insulin resistance further aggravates pathology through impaired phosphoinositide 3-kinase-protein kinase B signaling, increased GSK-3β activity, altered insulin-degrading enzyme function, and reduced Aβ clearance. Mitochondrial dysfunction, characterized by reduced adenosine triphosphate production, excessive reactive oxygen species generation, impaired mitophagy, and defective calcium buffering, heightens neuronal vulnerability. Autophagic failure permits toxic protein accumulation, while reduced brain-derived neurotrophic factor and glial cell line-derived neurotrophic factor weaken synaptic plasticity and neuronal resilience. Because these mechanisms are interconnected, therapeutic effects are likely to depend on disease stage and biological context. Anti-Aβ antibodies provide modest average slowing of decline in selected patients with early, biomarker-confirmed AD, whereas several secretase-directed programs have failed. Mesenchymal stem cell-derived secretome, extracellular vesicles, and intranasal delivery remain biologically plausible but largely preclinical, with unresolved challenges in characterization, manufacturing, potency, biodistribution, dosing, and safety. This review distinguishes mechanistic plausibility from clinical validation and emphasizes biomarkers, target engagement, safety, and clinically meaningful outcomes."
+   }
+  ],
+  "dam-feeling-required": [
+   {
+    "rank": 11,
+    "id": "43141843",
+    "source": "MED",
+    "pmid": "43141843",
+    "pmcid": null,
+    "doi": "10.1162/imag.a.1477",
+    "first_publication_date": "2026-12-03",
+    "title": "Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness.",
+    "authors": "Annen J, van Erp WS, Naccache L, Marinazzo D.",
+    "journal": "Imaging neuroscience (Cambridge, Mass.)",
+    "pub_types": [
+     "Review",
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale-Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients' motor impairments and the absence of subjective report. Neuroimaging and electrophysiological methods, including EEG, fMRI, and PET, have transformed this landscape, revealing covert consciousness in up to 40% of patients previously judged unresponsive. However, these approaches primarily target cognitive aspects of awareness (sapience) and largely overlook sentience, the capacity for feeling and affective experience. Recent evidence indicates that brain-body interactions, including heart-brain, breath-brain, and gut-brain dynamics, carry clinically relevant information about consciousness and emotion, often in a dynamic and state-dependent manner. These autonomic and interoceptive measures may provide additional diagnostic and prognostic value, reflecting embodied and affective dimensions of conscious experience. Integrating such measures with established neuroimaging correlates could yield a more comprehensive, individualized profile of consciousness-one that bridges neural, behavioral, and emotional domains by providing insights into dimensions of consciousness that typically rely on subjective report. Rather than seeking a single \"gold standard,\" this perspective proposes a composite framework for consciousness assessment that unites behavioral observation, neural imaging, and bodily physiology. Such a multidimensional approach could enhance diagnostic precision, guide personalized treatment, and deepen understanding of sentience in patients with prolonged disorders of consciousness."
+   }
+  ],
+  "dam-subcortical": [
+   {
+    "rank": 1,
+    "id": "43143872",
+    "source": "MED",
+    "pmid": "43143872",
+    "pmcid": null,
+    "doi": "10.1007/s12663-025-02822-8",
+    "first_publication_date": "2025-12-09",
+    "title": "Adjunctive Denosumab Following Surgery in Pediatric Chronic Non-Bacterial Osteomyelitis of the Jaw: Does it Improve Outcomes? (An original research).",
+    "authors": "Kugushev AY, Lopatin AV, Dagher S.",
+    "journal": "Journal of maxillofacial and oral surgery",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "IntroductionChronic non-bacterial osteomyelitis (CNO) is a rare autoinflammatory bone disorder predominantly observed in pediatric and adolescent populations. It is characterized by recurrent episodes of jaw pain and swelling, typically occurring in the absence of fever, and is differentiated from bacterial osteomyelitis by the sterile nature of cultures obtained from affected lesions. Clinically, CNO may manifest with osteolytic and sclerotic lesions that resemble those associated with bacterial infections; however, it is not attributable to infectious agents. The standard treatment regimen generally includes non-steroidal anti-inflammatory drugs (NSAIDs), with some patients necessitating opioid analgesics for the management of severe pain. Additionally, tumor necrosis factor-alpha (TNF-α) inhibitors and bisphosphonates are utilized in treatment, with bisphosphonates demonstrating therapeutic effects within a few weeks and often being recommended as a first-line intervention. Surgical approaches, such as decortication, have also been documented in the management of this condition. Recently, Denosumab has gained attention as a potential therapeutic option for CNO, given its established efficacy in treating conditions such as osteoporosis and metastatic bone disease, which have been associated with reduced fracture rates, diminished bone metastasis, and minimal significant adverse effects. This article seeks to assess the impact of incorporating Denosumab into a comprehensive treatment strategy that includes surgical interventions, and compare the outcomes with the control group that was treated surgically only without any administration of Denosumab post operatively.Material and methodsBetween 2016 and 2024, a total of 45 pediatric patients diagnosed with CNO were admitted to the Department of Maxillofacial Surgery at the Russian Children's Clinical Hospital, with diagnosis subsequently confirmed. All patients underwent surgical intervention, which involved decortication of the cortical layer of the jaw to restore the natural external contour, as well as curettage of the softened and inflamed jaw lesions using a Volkman's spoon. Among these, 27 patients received a single postoperative administration of Denosumab, particularly in cases characterized by multiple relapses with brief remission intervals. Routine biochemical assessments were conducted to exclude renal dysfunction, and informed consent was obtained for the off-label use of Denosumab.ResultsThe findings indicate that while surgical treatment alone can achieve relapse-free outcomes in a substantial proportion of patients, the addition of Denosumab appears to extend remission intervals and mitigate relapse frequency and severity. Denosumab may therefore serve as a disease-modifying adjunct that supports more sustained disease control in pediatric CNO, although differences in baseline disease severity between patients should be considered when interpreting these outcomes.ConclusionThe management of CNO should be comprehensive, utilizing advanced antiresorptive therapies like monoclonal antibodies to improve patients' outcomes. The authors highlight the ongoing question regarding the best dosages, treatment duration, and administration frequency of these medications to enhance effectiveness while reducing side effects. They emphasize the necessity for further research across various medical institutions to develop a universally accepted treatment protocol for CNO."
+   }
+  ],
+  "dam-nonneural": [
+   {
+    "rank": 5,
+    "id": "43136683",
+    "source": "MED",
+    "pmid": "43136683",
+    "pmcid": null,
+    "doi": "10.1002/alz71965_010320",
+    "first_publication_date": "2026-12-01",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "authors": "Lee HNR, Lin J, Baer B, Tienda AA, Harrison FE, Bastarache JA.",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "open_access": "N",
+    "abstract": "BackgroundSepsis is a dysregulated host response to an infection and is associated with significantly increased risk of dementia in survivors, including Alzheimer's disease and related dementia (ADRD). This study tests the hypothesis that sepsis-induced cognitive deficits are driven by altered blood-brain barrier permeability during acute sepsis, leading to persistent neuroinflammation, neuronal injury and loss, and neurotransmitter dysregulation.MethodsPolymicrobial sepsis was induced in male and female young (3-months) and aged (18-months) mice by intraperitoneal injection of cecal slurry (CS). CS dosing was modified to match illness severity during acute sepsis (young: 1.6-2.0 mg/g; aged: 1.0 mg/g). Animals were subjected to behavioral assessment of cognitive and social/emotional function to assess post-sepsis cognitive deficits up to 7 days following recovery. Mice were euthanized 8 days after infection, and the brains were probed for inflammatory cytokines and neuronal damage and loss markers using ELISAs, microglial morphology using immunofluorescence, and neurotransmitters using HPLC. Blood-brain barrier permeability was assessed using fluorescent tracer molecule.ResultsAged mice showed persistent and progressive behavioral alterations in nest building and sociability upon recovering from acute sepsis, while young mice that experienced comparable levels of sickness did not. Notably, young mice, but not aged mice, showed signs of unresolved inflammation both systemically and in the brain. Aged mice exhibited increased neuronal damage, BBB permeability, and neurotransmitter imbalance, but the main effect of sepsis was not observed. Young mice did not show any changes across measures of neuronal damage, BBB permeability, and neurotransmitter levels with sepsis.ConclusionYoung mice remained resilient to changes in functional behavior despite augmented and unresolved inflammation following sepsis. Conversely, aged mice exhibited behavioral changes after sepsis as evidenced by decreased nest building and increased sociability, but without meaningful changes in neuroinflammation, neuronal damage, BBB permeability, or neurotransmitter levels. It is possible that young mice can better contain neuroinflammation and prevent further downstream processes such as neuronal damage, persistent BBB changes, or neurotransmitter imbalance. It is also conceivable that biochemical changes such as increased inflammation, primed microglia, underlying neuronal damage, leaky BBB, and neurotransmitter dysregulation with age at baseline precludes observation of any changes with sepsis."
+   }
+  ]
+ }
+}
