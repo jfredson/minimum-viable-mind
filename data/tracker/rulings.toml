@@ -830,3 +830,11 @@ verdict = "superseded"
 superseded_by = "com2-dellert-rpt-no-report-sensory"
 reason = "The Current Biology version of the study differs from the preprint this record quoted; the judgement is put again with the journal's wording, and the new record decides."
 open_part = ""
+
+[[ruling]]
+judgement = "out-hatam-iit-posterior"
+rule = "E"
+settles = "outcome"
+verdict = "mixed"
+reason = "Readers split for (Claude) and mixed (Gemini). Rule E (John, 2026-11-20, 'Yes, as you lean'): 'When the two readers of an outcome split between mixed and for or against, the outcome is recorded as mixed.' Applied on John's word of 2026-12-10, 'Yes, mixed and push'."
+open_part = ""
