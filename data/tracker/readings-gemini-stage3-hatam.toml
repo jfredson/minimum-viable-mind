@@ -1,0 +1,58 @@
+# Gemini's blind second readings of Hatamimajoumerd and colleagues 2022 (run hatam-2026-12-10, John's
+# "Go ahead and score Hatamimajoumerd", ceiling $1).
+
+[[reading]]
+judgement = "com-hatam-gwt-pfc-content"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "unclear"
+reason = "The cited sources from 2013, 2019, and 2020 all predate the 2022 study and its 2021 registration. However, the quoted passages do not clearly commit the theory to the specific decoding prediction as tested. Dehaene et al. (2014) state only that global information sharing relies primarily on dorsolateral prefrontal cortex and other hubs without mentioning content decodability, while the 2019 excerpt asserts task-independence in general terms without stating the specific prefrontal decoding claim or showing proponent authorship in the snippet. Furthermore, Mashour et al. (2020) note that prefrontal cortex is not the exclusive territory for conscious access, and the study decodes perceptual awareness in fMRI rather than specific features of consciously seen stimuli."
+unsure = true
+unsure_why = "The full 2019 COGITATE preregistration (which included GNW proponent Stanislas Dehaene) likely contains more explicit prefrontal content-decoding commitments than the single general sentence excerpted here, though a mismatch between decoding stimulus features and decoding fMRI awareness may still remain."
+response_id = "YuAaa8CZJdmC0PEP9byjwAU"
+cost_usd = 0.06328
+run = "hatam-2026-12-10"
+
+[[reading]]
+judgement = "com-hatam-iit-posterior"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "before"
+reason = "In the January 2019 Cogitate preregistration, IIT's proponents committed to the auxiliary prediction that the physical substrate of consciousness lies in a temporo-parietal-occipital posterior hot zone rather than prefrontal cortex. They further stated that this prediction pertains to the true NCC regardless of the subjects' task, which directly applies to the study's no-report fMRI design. Because the 2019 preregistration precedes both the study's September 2021 OSF registration upload and its August 2022 publication, the commitment was fixed in time."
+unsure = true
+unsure_why = "The short quoted excerpts say the substrate resides 'primarily' in the posterior hot zone rather than explicitly stating the decoding criterion that prefrontal cortex adds no awareness information at all, and the IIT proponents' names are omitted behind 'et al.' in the citation."
+response_id = "heAaa9aRKO-H0PEPwtfZ6AE"
+cost_usd = 0.086532
+run = "hatam-2026-12-10"
+
+[[reading]]
+judgement = "out-hatam-gwt-pfc-content"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "mixed"
+reason = "The prediction requires that the content of a consciously seen stimulus (such as its category) be decodable in prefrontal cortex even without report. In the no-report condition, category decoding (animals versus objects) was strong in occipital, ventral temporal, and parietal lobes (>80%, p < 0.001) but only marginal and statistically inconclusive in the frontal lobe (58%, p = 0.07), even though frontal activity significantly decoded stimulus visibility (p < 0.001) and reported category (>86%). Because the crucial no-report content decoding in frontal cortex was borderline and the authors note they likely lacked enough runs to test it definitively, the result cannot clearly decide for or against the prediction."
+unsure = false
+unsure_why = ""
+response_id = "qeAaa_ugM5vWm9cPzpPZoQQ"
+cost_usd = 0.028908
+run = "hatam-2026-12-10"
+
+[[reading]]
+judgement = "out-hatam-iit-posterior"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "mixed"
+reason = "Supporting the prediction, conscious content (animals versus objects) and cross-task awareness were strongly decoded in parietal, occipital, and ventral temporal cortex, whereas the frontal lobe showed no significant univariate awareness activity, failed cross-task generalization, and only marginally decoded content (p = 0.07). Cutting the other way, whether a stimulus was consciously processed could still be significantly decoded from the frontal lobe within the no-report condition, a result that sensory theories must explain away via 'the bored monkey problem.' Moreover, the passages do not directly test whether adding prefrontal cortex provides information beyond posterior cortex alone."
+unsure = false
+unsure_why = ""
+response_id = "tOAaa5DyGZPW0PEPxpq08Aw"
+cost_usd = 0.071896
+run = "hatam-2026-12-10"

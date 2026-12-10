@@ -3409,3 +3409,105 @@ unsure = true
 unsure_why = "A second reader could fairly treat recurrent processing theory as a general claim about all sensory cortex, since it is often described that way. On that reading the vision-only wording would be incidental, and the verdict would be BEFORE. Nothing in the material shows the proponents themselves extending the claim to hearing before the study appeared."
 blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
 
+# ===================================================== added 2026-12-10, John's go
+# John (2026-12-10, "Go ahead and score Hatamimajoumerd"): the study, found open access and saved
+# by John from cell.com, is read against gwt-pfc-content and iit-posterior. First readings by
+# fresh agents given only the packet; second readings by Gemini under a $1 ceiling.
+
+[[judgement]]
+id = "com-hatam-gwt-pfc-content"
+kind = "commitment"
+prediction = "gwt-pfc-content"
+study = "hatamimajoumerd-2022"
+passages = [
+  { source = "dehaene-2014", text = "Global information sharing and routing would rely on a set of interconnected high-level cortical regions forming a ‘global workspace’ and involving primarily the dorsolateral prefrontal cortex" },
+  { source = "cogitate-prereg-v1", text = "The predictions of both theories pertain to the true NCC, and should accordingly hold true regardless of the subjects’ task." },
+]
+dates = { statement = "2013-12-29 (dehaene-2014); 2019-01-16 (cogitate-prereg-v1)", study_first_appeared = "2022-08-17 (publication; no preprint found)", registration = "a pre-registration file on OSF project 8zg6b, uploaded 2021-09-20 and revised 2022-02-22; not frozen, and not shown to precede the data", data_collected = "not stated; before 2022-04-21 (received)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "unclear"
+reason = "The timing is not the problem: both earlier passages (2013-12-29 and 2019-01-16) come years before the study first appeared on 2022-08-17. The problem is the commitment itself. The 2014 passage by Dehaene and colleagues says the workspace involves 'primarily the dorsolateral prefrontal cortex', but it describes the brain's structure. It does not say that what a person consciously sees can be decoded from prefrontal activity when nothing is reported. The 2019 pre-registration passage says the theory's predictions should hold whatever the task, but the quoted text does not state the prefrontal decoding prediction, and the material does not show which of its authors speak for global workspace theory. The 2020 statement that prefrontal cortex is 'not proposed as the exclusive territory' for conscious access also loosens the link, so the material does not clearly commit the theory to the prediction as this study tests it."
+unsure = true
+unsure_why = "If the full 2019 pre-registration states, in words agreed by the global workspace proponents, that conscious content is decodable in prefrontal cortex whatever the task, then this would be BEFORE. The two passages quoted here only add up to that when read together, and neither says it on its own."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "com-hatam-iit-posterior"
+kind = "commitment"
+prediction = "iit-posterior"
+study = "hatamimajoumerd-2022"
+passages = [
+  { source = "cogitate-prereg-v1", text = "A current auxiliary prediction of IIT, on the other hand, states that the physical substrate of consciousness resides primarily in a “posterior hot zone” in temporo-parietal-occipital cortex" },
+  { source = "cogitate-prereg-v1", text = "The predictions of both theories pertain to the true NCC, and should accordingly hold true regardless of the subjects’ task." },
+]
+dates = { statement = "2019-01-16 (cogitate-prereg-v1)", study_first_appeared = "2022-08-17 (publication; no preprint found)", registration = "a pre-registration file on OSF project 8zg6b, uploaded 2021-09-20 and revised 2022-02-22; not frozen, and not shown to precede the data", data_collected = "not stated; before 2022-04-21 (received)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "before"
+reason = "The theory's proponents wrote down the posterior hot zone prediction in the January 2019 preregistration file (2019-01-16). That is well before the study's first public appearance on 2022-08-17, and before the study's own preregistration file was uploaded on 2021-09-20, so the timing is clearly satisfied. The 2019 file also says the predictions should hold whatever task the subjects are doing, which covers this study's design, where subjects did not report what they saw. The study tests where awareness can be decoded in the brain, and that is the prediction the 2019 file commits the theory to."
+unsure = true
+unsure_why = "The 2019 passage says only that the physical basis of consciousness lies 'primarily' in posterior cortex, and it calls this an 'auxiliary' prediction. That is weaker than the tested form, which says prefrontal cortex adds no information. A finding that prefrontal cortex adds some decodable information might not clearly count against what was committed in 2019. The passages also cite the preregistration's lead authors, not named proponents of the theory, so I am relying on the material's statement that the theory's proponents made the prediction."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out-hatam-gwt-pfc-content"
+kind = "outcome"
+prediction = "gwt-pfc-content"
+study = "hatamimajoumerd-2022"
+passages = [
+  { source = "hatamimajoumerd-2022", text = "Overall, we found that animals versus objects could be decoded well above chance in each of our four main ROIs in the report condition (accuracy>86%, t(19) > 13.43, p < 0.001 in all cases; Figure S4A)." },
+  { source = "hatamimajoumerd-2022", text = "Meanwhile, in the no-report condition, animals versus objects could be decoded significantly above chance in the parietal, occipital, and ventral temporal lobes (accuracy > 80%, t(19) > 7.82, p < 0.001 in all cases), but they could only be marginally decoded in the frontal lobe (accuracy = 58%, t(19) = 1.89, p = 0.07)." },
+  { source = "hatamimajoumerd-2022", text = "In addition, the frontal lobe is the only region in which decoding is significantly lower in the no-report condition relative to the report condition (t(19) = 6.96, p < 0.001)." },
+  { source = "hatamimajoumerd-2022", text = "Even though we cannot say so definitively, we believe it is likely that with more experimental runs in the no-report condition, we would be able to decode the contents of experience in the frontal lobe for the visible trials." },
+  { source = "hatamimajoumerd-2022", text = "Overall, we found that we could still significantly decode whether or not a stimulus was consciously processed in the frontal lobe in the no-report condition (t(19) = 3.90, p < 001)." },
+  { source = "hatamimajoumerd-2022", text = "However, although decoding accuracy was significantly above chance in the no-report condition, it was also significantly lower in the no-report condition relative to the report condition (t(19) = 5.88, p < 0.001)." },
+  { source = "hatamimajoumerd-2022", text = "Conversely, sensory theories could easily account for above-chance decoding of conscious experience in the frontal lobe by appealing to “the bored monkey problem” of no-report paradigms." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "mixed"
+reason = "When people did not have to report, the frontal lobe could not reliably tell animals from objects: accuracy was 58% against a 50% chance level, p = 0.07. In the same condition the back of the brain decoded the category easily, at more than 80%. That pattern matches the 'against' test, and the design was sensitive enough to find category in the frontal lobe when people did report. But in the same no-report condition the frontal lobe did significantly decode whether a stimulus was seen at all. The authors also expect that more scanning runs would have brought frontal category decoding above chance. So the result goes against the prediction on what was seen and for it on whether it was seen, and it cannot cleanly settle the prediction as a whole."
+unsure = true
+unsure_why = "I would lean towards 'against' if the record treats the seen category as the deciding test, since that is the prediction's main claim and the frontal result there was only marginal. I would lean towards 'for' if decoding whether something was seen counts as decoding its content. The study's region is the whole frontal lobe, not prefrontal cortex specifically, and the passages do not say how many no-report runs there were. Either of those could also shift the call."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out-hatam-iit-posterior"
+kind = "outcome"
+prediction = "iit-posterior"
+study = "hatamimajoumerd-2022"
+passages = [
+  { source = "hatamimajoumerd-2022", text = "Similarly, in the parietal, occipital, and ventral temporal lobes, decoding accuracy remained above baseline in the no-report condition (t(19) > 19.48 p < 0.001 in all cases)." },
+  { source = "hatamimajoumerd-2022", text = "However, decoding consciousness did generalize across these condition in the parietal, occipital, and ventral temporal ROIs (train on report > 73% correct, t(19) > 8.63, p < 0.001; train on no report = 78% accuracy, t(19) > 9.43, p < 0.001 in all cases)." },
+  { source = "hatamimajoumerd-2022", text = "Meanwhile, in the no-report condition, animals versus objects could be decoded significantly above chance in the parietal, occipital, and ventral temporal lobes (accuracy > 80%, t(19) > 7.82, p < 0.001 in all cases), but they could only be marginally decoded in the frontal lobe (accuracy = 58%, t(19) = 1.89, p = 0.07)." },
+  { source = "hatamimajoumerd-2022", text = "Overall, we found that we could still significantly decode whether or not a stimulus was consciously processed in the frontal lobe in the no-report condition (t(19) = 3.90, p < 001)." },
+  { source = "hatamimajoumerd-2022", text = "However, although decoding accuracy was significantly above chance in the no-report condition, it was also significantly lower in the no-report condition relative to the report condition (t(19) = 5.88, p < 0.001)." },
+  { source = "hatamimajoumerd-2022", text = "Overall, we found that decoding consciousness could not generalize across these conditions (i.e., cross-task decoding) in the frontal lobe (train on report = 55.3% correct, t(19) = 1.96, p = 0.07; train on no report = 55.3%, t(19) = 1.40, p = 0.17; Figure S4B)." },
+  { source = "hatamimajoumerd-2022", text = "Most importantly, we found that both visible and invisible stimuli did not significantly activate the frontal lobe more than baseline (t(19) > 1.11, p > 0.28 in both cases), and no significant difference was found between visible and invisible stimuli in this frontal region (t(19) = 0.39, p = 0.35; see Table S1 for full statistics); also, there was a significant interaction between visible and invisible stimuli across report and no-report conditions (F(1,76) = 21.82, p < 0.001)." },
+  { source = "hatamimajoumerd-2022", text = "Conversely, sensory theories could easily account for above-chance decoding of conscious experience in the frontal lobe by appealing to “the bored monkey problem” of no-report paradigms." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "for"
+reason = "Whether a stimulus was seen could be decoded strongly from parietal, occipital and ventral temporal cortex even when people did not have to report it. That decoding also carried over between the report and no-report tasks, and so did decoding of the picture's category (animal or object). In the frontal lobe the no-report signal was weaker than in the report task and did not carry over between tasks. Frontal activity was no higher for seen stimuli than for unseen ones, and category decoding there was only marginal, so conscious content was decoded best from the back of the brain, as the prediction says."
+unsure = true
+unsure_why = "Without a report, whether a stimulus was seen could still be decoded above chance in the frontal lobe. That counts against the theory only if it is read as the frontal lobe carrying awareness information. The study did not test whether adding frontal regions to back regions improves decoding, which is the most direct check named in both the 'for' and 'against' wording. It also measured the whole frontal lobe, not prefrontal cortex specifically. A result showing that frontal regions add information beyond the back of the brain would change this to mixed or against."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+reading_note = "The reason says category decoding also carried over between tasks; the passages state that only of decoding whether a stimulus was seen. Recorded as the reader wrote it; the verdict does not rest on that clause."
+

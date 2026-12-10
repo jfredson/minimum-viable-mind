@@ -1,0 +1,109 @@
+{
+  "packet_id": "out-hatam-iit-posterior",
+  "kind": "outcome",
+  "instructions": "You are one of two independent readers for a public record that scores theories of consciousness. Read the prediction, the wording of what would count for and against it, and the passages from the study. Decide whether this study's result is FOR the prediction, AGAINST it, or MIXED (parts for and parts against, or a result that cannot tell the two apart). Judge only from the material given; if you rely on anything else, say what. Answer in JSON: {\"verdict\": \"for\"|\"against\"|\"mixed\", \"reason\": \"two to four plain sentences\", \"unsure\": true|false, \"unsure_why\": \"what would change your answer, or empty\"}.",
+  "theory": "Integrated information theory",
+  "core_claim": {
+    "quote": "Based on the postulates of IIT, a universal substrate ultimately “condenses” into a set of disjoint (non-overlapping) complexes, each constituted of a set of macro or micro units.",
+    "source": {
+      "citation": "Albantakis L, Barbosa L, Findlay G, Grasso M, Haun AM, Marshall W, Mayner WGP, Zaeemzadeh A, Boly M, Juel BE, Sasai S, Fujii K, David I, Hendren J, Lang JP, Tononi G. Integrated information theory (IIT) 4.0: formulating the properties of phenomenal existence in physical terms. PLOS Computational Biology 19(10):e1011465, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496/",
+      "date": "2023-10-17"
+    }
+  },
+  "prediction": {
+    "statement": "The physical substrate of experience lies mainly in a posterior 'hot zone' (temporal, parietal and occipital cortex); prefrontal cortex is not needed, and conscious content is best decoded from the back of the brain.",
+    "stated_by": "the theory's proponents",
+    "first_stated": {
+      "date": "2019-01-16",
+      "passage": "A current auxiliary prediction of IIT, on the other hand, states that the physical substrate of consciousness resides primarily in a “posterior hot zone” in temporo-parietal-occipital cortex due to the connectivity architecture of those areas (‘pyramid-of-grids’-like) that is more suited for high phi than the different connectivity of prefrontal regions.",
+      "source": {
+        "citation": "Melloni L, Mudrik L, Pitts M, et al. Preregistration file v1, January 2019: Accelerating research on consciousness: an adversarial collaboration to test contradictory predictions of global neuronal workspace and integrated information theory. OSF project mbcfy, component wz8mj",
+        "url": "https://osf.io/wz8mj/",
+        "date": "2019-01-16"
+      }
+    },
+    "test_for": "Awareness-related activity, or decodable conscious content, is found in posterior cortex, and adding prefrontal cortex adds no information.",
+    "test_against": "Conscious content or awareness-related activity is absent from posterior cortex while present in prefrontal cortex, or prefrontal cortex adds information beyond posterior cortex."
+  },
+  "study": {
+    "name": "Decoding perceptual awareness across the brain with a no-report fMRI masking design",
+    "source": {
+      "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+      "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+      "date": "2022-08-17"
+    },
+    "first_appeared": "2022-08-17 (publication (no preprint found: OpenAlex lists only the journal and PubMed))",
+    "data_collected": {
+      "when": "not stated; before 2022-04-21",
+      "basis": "The paper gives no scanning dates; it was received by the journal on 2022-04-21. A pre-registration file was uploaded to its OSF project on 2021-09-20, but nothing says whether that came before the scanning."
+    }
+  },
+  "passages": [
+    {
+      "text": "Similarly, in the parietal, occipital, and ventral temporal lobes, decoding accuracy remained above baseline in the no-report condition (t(19) > 19.48 p < 0.001 in all cases).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "However, decoding consciousness did generalize across these condition in the parietal, occipital, and ventral temporal ROIs (train on report > 73% correct, t(19) > 8.63, p < 0.001; train on no report = 78% accuracy, t(19) > 9.43, p < 0.001 in all cases).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "Meanwhile, in the no-report condition, animals versus objects could be decoded significantly above chance in the parietal, occipital, and ventral temporal lobes (accuracy > 80%, t(19) > 7.82, p < 0.001 in all cases), but they could only be marginally decoded in the frontal lobe (accuracy = 58%, t(19) = 1.89, p = 0.07).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "Overall, we found that we could still significantly decode whether or not a stimulus was consciously processed in the frontal lobe in the no-report condition (t(19) = 3.90, p < 001).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "However, although decoding accuracy was significantly above chance in the no-report condition, it was also significantly lower in the no-report condition relative to the report condition (t(19) = 5.88, p < 0.001).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "Overall, we found that decoding consciousness could not generalize across these conditions (i.e., cross-task decoding) in the frontal lobe (train on report = 55.3% correct, t(19) = 1.96, p = 0.07; train on no report = 55.3%, t(19) = 1.40, p = 0.17; Figure S4B).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "Most importantly, we found that both visible and invisible stimuli did not significantly activate the frontal lobe more than baseline (t(19) > 1.11, p > 0.28 in both cases), and no significant difference was found between visible and invisible stimuli in this frontal region (t(19) = 0.39, p = 0.35; see Table S1 for full statistics); also, there was a significant interaction between visible and invisible stimuli across report and no-report conditions (F(1,76) = 21.82, p < 0.001).",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    },
+    {
+      "text": "Conversely, sensory theories could easily account for above-chance decoding of conscious experience in the frontal lobe by appealing to “the bored monkey problem” of no-report paradigms.",
+      "source": {
+        "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+        "date": "2022-08-17"
+      }
+    }
+  ],
+  "this_reading_is": "the second reading"
+}

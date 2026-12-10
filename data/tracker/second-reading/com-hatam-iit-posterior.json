@@ -1,0 +1,31 @@
+{
+  "packet_id": "com-hatam-iit-posterior",
+  "run": "hatam-2026-12-10",
+  "model_requested": "gemini-4-carbon",
+  "model_version": "gemini-4-carbon",
+  "response_id": "heAaa9aRKO-H0PEPwtfZ6AE",
+  "finish_reason": "STOP",
+  "answer_text": "{\"verdict\": \"before\", \"reason\": \"In the January 2019 Cogitate preregistration, IIT's proponents committed to the auxiliary prediction that the physical substrate of consciousness lies in a temporo-parietal-occipital posterior hot zone rather than prefrontal cortex. They further stated that this prediction pertains to the true NCC regardless of the subjects' task, which directly applies to the study's no-report fMRI design. Because the 2019 preregistration precedes both the study's September 2021 OSF registration upload and its August 2022 publication, the commitment was fixed in time.\", \"unsure\": true, \"unsure_why\": \"The short quoted excerpts say the substrate resides 'primarily' in the posterior hot zone rather than explicitly stating the decoding criterion that prefrontal cortex adds no awareness information at all, and the IIT proponents' names are omitted behind 'et al.' in the citation.\"}",
+  "usage": {
+    "promptTokenCount": 1718,
+    "candidatesTokenCount": 199,
+    "totalTokenCount": 5701,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1718
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 199
+      }
+    ],
+    "thoughtsTokenCount": 3784,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.086532,
+  "seconds": 36.2,
+  "called_on": "2026-12-10 09:26:01 PST"
+}

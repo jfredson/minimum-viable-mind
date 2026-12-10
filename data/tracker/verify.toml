@@ -61,7 +61,9 @@ to_clear = "John signs in to Nature in the browser pane; a session reads both. S
 
 [[entry]]
 id = "v-hatamimajoumerd"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Read in full on 2026-12-10 from the publisher's open-access PDF, which John saved from cell.com in his own browser. It is read against gwt-pfc-content and iit-posterior in four judgements (com-hatam-gwt-pfc-content, com-hatam-iit-posterior, out-hatam-gwt-pfc-content, out-hatam-iit-posterior), each read by both readers under John's go of 2026-12-10 ('Go ahead and score Hatamimajoumerd')."
 records = ["hatamimajoumerd-2022"]
 statement = "Hatamimajoumerd, Ratan Murty, Pitts and Cohen 2022 is among the studies chosen for the first scoring, but has not yet been read."
 rests_on = "Publisher robot check; no open copy found."

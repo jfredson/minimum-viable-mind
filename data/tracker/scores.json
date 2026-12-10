@@ -5,8 +5,8 @@
     "gemini"
   ],
   "judgement_status": {
-    "agreed": 118,
-    "ruled": 43,
+    "agreed": 121,
+    "ruled": 44,
     "one-reader": 0,
     "disagreed": 0,
     "open-for-john": 0,
@@ -19,7 +19,7 @@
       "name": "Global workspace theory",
       "judgement_status": {
         "ruled": 7,
-        "agreed": 17,
+        "agreed": 19,
         "superseded": 2
       },
       "one_reader_only": false,
@@ -60,9 +60,9 @@
     "iit": {
       "name": "Integrated information theory",
       "judgement_status": {
-        "agreed": 15,
+        "agreed": 16,
         "superseded": 1,
-        "ruled": 5
+        "ruled": 6
       },
       "one_reader_only": false,
       "testability": 60.0,
@@ -80,18 +80,20 @@
       ],
       "support": 50.0,
       "support_rests_on": {
-        "counted_outcomes": 5,
+        "counted_outcomes": 6,
         "studies": [
           "bellet-2022",
           "cogitate-2025",
-          "dellert-2025"
+          "dellert-2025",
+          "hatamimajoumerd-2022"
         ],
         "groups": [
           "Cogitate Consortium",
+          "Cohen group (Michael A. Cohen, last and corresponding author)",
           "Panagiotaropoulos group (last author)",
           "Straube group (last author; participants recruited at the University of Münster)"
         ],
-        "total_weight": 32,
+        "total_weight": 36,
         "weighted_sum": 0
       },
       "left_to_test": 62.5,
@@ -618,6 +620,11 @@
         },
         {
           "study": "dellert-2025",
+          "value": 0,
+          "weight": 2
+        },
+        {
+          "study": "hatamimajoumerd-2022",
           "value": 0,
           "weight": 2
         }
@@ -1422,6 +1429,17 @@
       "weight": 2,
       "multiplier": 2,
       "status": "agreed"
+    },
+    {
+      "judgement": "out-hatam-iit-posterior",
+      "theory": "iit",
+      "prediction": "iit-posterior",
+      "study": "hatamimajoumerd-2022",
+      "group": "Cohen group (Michael A. Cohen, last and corresponding author)",
+      "value": 0,
+      "weight": 2,
+      "multiplier": 2,
+      "status": "ruled"
     }
   ],
   "alternative_readings": {
@@ -1471,5 +1489,5 @@
       "why": "The first wording of ranking rule 2 did not say whether the prediction must separate the theory from a rival. John ruled on 2026-11-20 ('Yes, must separate') that it must; the main result follows the ruling. This is the superseded literal reading, kept for comparison."
     }
   },
-  "open_verify_entries": 25
+  "open_verify_entries": 24
 }
