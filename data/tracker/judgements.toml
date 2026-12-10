@@ -3511,3 +3511,59 @@ unsure_why = "Without a report, whether a stimulus was seen could still be decod
 blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
 reading_note = "The reason says category decoding also carried over between tasks; the passages state that only of decoding whether a stimulus was seen. Recorded as the reader wrote it; the verdict does not rest on that clause."
 
+# ===================================================== added 2026-12-10, John's word
+# John (2026-12-10, "do the eight session ones"): Lo 2018, read in full at link.springer.com in
+# the browser pane, is read against ast-covary. First readings by fresh agents given only the
+# packet; second readings wait on John's go for the spend.
+
+[[judgement]]
+id = "com-lo-ast-covary"
+kind = "commitment"
+prediction = "ast-covary"
+study = "lo-2018"
+passages = [
+  { source = "graziano-webb-2015", text = "Awareness then, if it is a model of attention, would be expected at least occasionally to become dissociated from attention. These dissociations are generally reported in tasks that involve very dim or masked stimuli at the threshold of detection." },
+  { source = "graziano-webb-2015", text = "In the attention schema theory, while attention without awareness is predicted, awareness without attention is more complex and seems less likely, but is not entirely ruled out." },
+]
+dates = { statement = "2015-04-23 (graziano-webb-2015)", study_first_appeared = "2017-12-26 (publication online; no preprint found; not registered)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "before"
+reason = "The theory's proponents wrote in April 2015 that attention without awareness is predicted, and that awareness without attention is less likely. The study first appeared in December 2017, more than two years later, and it was not registered. The study reports that attention shaped how people grouped a background pattern they did not notice, which is a case of attention without awareness. That is the half of the prediction the 2015 paper commits the theory to in plain words."
+unsure = true
+unsure_why = "The prediction as written is a claim about many studies: attention without awareness should be common, and awareness without attention rare. One study showing attention without awareness tests only part of that. It also may not involve the dim or masked near-threshold stimuli where the 2015 paper says these splits mostly appear. That sentence in the 2015 paper also reads partly as a description of earlier findings rather than a firm prediction."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out-lo-ast-covary"
+kind = "outcome"
+prediction = "ast-covary"
+study = "lo-2018"
+passages = [
+  { source = "lo-2018", text = "Although the observers were unaware of the railway-shaped pattern, their line-length judgment was biased by that pattern, which induced a Ponzo illusion, indicating grouping without awareness." },
+  { source = "lo-2018", text = "More importantly, an attentional modulatory effect without awareness was manifested as evident by the observer’s performance being more often biased when the railway-shaped pattern was formed by an attended color than when it was formed by an unattended one." },
+  { source = "lo-2018", text = "The critical stimuli, which might or might not possess the attended color, were presented in the background, while the observer was conducting another task that was irrelevant to the critical stimuli." },
+  { source = "lo-2018", text = "The fixation cross was presented for 1,000 ms, followed by the target display, which was composed of a gray background and 273 discs arranged in an array of 13 rows and 21 columns." },
+  { source = "lo-2018", text = "The target display was then masked by the mask display. (Color figure online) In the target display of an illusion trial (see Fig. 1, upper panel), 14 of the 273 discs were colored, with red (CIE x, y = .61, .34, luminance = 40.29 cd/m2) for half of the trials and green (CIE x, y = .28, .59, luminance = 39.75 cd/m2) for the other half." },
+  { source = "lo-2018", text = "In this experiment, 54 people (20 males) ages approximately 20–30 years, were recruited." },
+  { source = "lo-2018", text = "Results Thirteen participants reported seeing a V in the pre-inquiry block, so their data were excluded from further analyses." },
+  { source = "lo-2018", text = "The accuracy of reporting the background V as inverted or upright was 39%, 75%, and 100%, respectively, in the first inquiry, second inquiry, and third inquiry trials, and the corresponding confidence rating results were 1.17, 1.89, and 2.94 (out of 3)." },
+  { source = "lo-2018", text = "Awareness, on the other hand, is defined by the observer’s ability to report the presence of a certain stimulus." },
+  { source = "lo-2018", text = "Without awareness, the grouping pattern could only bias the line-length judgment task to a very limited extend." },
+  { source = "lo-2018", text = "The results of the present study not only clarify the relationship between attention and perceptual grouping but also further contribute to our understanding of attention and awareness by corroborating the dissociation between attention and awareness." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "for"
+reason = "The study reports attention without awareness. People did not notice a masked background pattern, yet the pattern still biased their line-length judgements, and it biased them more when it was made of the colour they were attending to. The prediction says attention without awareness is expected and should show up mainly with masked stimuli near the threshold of detection, which matches this setup. Nothing in the passages shows awareness without attention, or attention and awareness coming apart for clear, plainly visible stimuli."
+unsure = true
+unsure_why = "This study looks at only one side of the prediction. It does not measure how often awareness happens without attention, and it does not check whether attention and awareness agree for clear stimuli. So it supports the prediction only weakly. I would lean towards mixed if the background pattern was in fact clearly visible and went unnoticed only because attention was elsewhere, because then it would not be a near-threshold stimulus. The 13 of 54 people who saw the V before the main test were excluded, and if they counted as awareness of an unattended item, that would also push the verdict towards mixed."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+

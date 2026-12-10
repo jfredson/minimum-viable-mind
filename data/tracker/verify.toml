@@ -72,7 +72,9 @@ progress_2026_12_10 = "Found open access on 2026-12-10: the Current Biology page
 
 [[entry]]
 id = "v-sh-cited-studies"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Full citations and links for all five papers the Working Positions page cites (Sommer and Wurtz 2002 and 2004, Cavanaugh and colleagues 2016, Cole and Sedgwick 1992, Scoville and Milner 1957) are now in the three study records, each confirmed against its Europe PMC record on 2026-12-10, and they match the page's own links. The papers' contents were not read; as the entry says, they move no score, because each predates the prediction."
 records = ["sommer-wurtz-2002", "cole-sedgwick-1992", "scoville-milner-1957"]
 statement = "The studies the Working Positions page cites, with their years."
 rests_on = "The page's own citations; the papers were not opened. They move no score, because each predates the prediction."
@@ -81,7 +83,9 @@ progress_2026_12_10 = "Citations found through Europe PMC on 2026-12-10: Scovill
 
 [[entry]]
 id = "v-cogitate-ed-table-1"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Read 2026-12-10 from the two images on PubMed Central (PMC12137136): Extended Data Table 1 ('Key Predictions and Integration of Evidence Across Planned Analyses') and Extended Data Fig. 7 (the consortium's overview of each test's result). Global workspace, prediction 1 (decoding): the table needs cross-task generalisation of category AND orientation decoding in prefrontal cortex in 300-500 ms; the figure's result is 'Generalisation of decoding of category: But: no consistent orientation decoding in PFC', shaded as partial. That matches the settled reading of out-cogitate-gwt-pfc-content (mixed). Prediction 2 (activation): the table needs phasic ignition in prefrontal cortex at onset AND offset; the figure's result is 'Content-specific ignition in PFC at stimulus onset but not at offset'. The onset part is gwt-ignition (settled mixed) and the offset part gwt-offset, scored separately, so the reading matches. Prediction 3 (synchrony): the figure's result is 'Interareal synchrony between category selective areas and PFC (0.3-0.5s) depending on category. But: not in the preregistered analysis'. That matches out-cogitate-gwt-synchrony (against), whose test wording counts the measure agreed in advance. No reading changes."
 records = ["out-cogitate-gwt-pfc-content", "out-cogitate-gwt-ignition", "out-cogitate-gwt-synchrony"]
 statement = "The Cogitate pass and fail criteria, as restated in the paper's main text."
 rests_on = "Extended Data Table 1 is an image and was not read; the criteria quoted come from the main text."
@@ -89,7 +93,9 @@ to_clear = "Read Extended Data Table 1 and Extended Data Fig. 7 (the consortium'
 
 [[entry]]
 id = "v-dellert-journal"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Closed 2026-12-10. The Current Biology version (doi 10.1016/j.cub.2025.10.026) was opened in full in the browser pane. Under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'), every judgement that quoted the preprint was put again with the journal's wording (out2-dellert-gwt-ignition, out2-dellert-iit-posterior, out2-dellert-hot-pfc-involved, com2-dellert-rpt-no-report-sensory) and read again by both readers, and the preprint-based records are superseded in rulings.toml. No live judgement quotes the preprint. The journal text was also searched for a registration: it mentions only data and code deposited on OSF, so 'not registered' stands. The readers agreed on all three outcomes as mixed."
 records = ["dellert-2025", "out-dellert-gwt-ignition", "out-dellert-iit-posterior"]
 statement = "The Dellert et al. result as stated in the preprint."
 rests_on = "The bioRxiv preprint (2025-05-21); the Current Biology version (2025-11-06) was not opened and may differ."
@@ -129,7 +135,9 @@ to_clear = "Open the journal version and check the quoted results, especially th
 
 [[entry]]
 id = "v-hot-dellert-journal"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Closed 2026-12-10. The Current Biology version (doi 10.1016/j.cub.2025.10.026) was opened in full in the browser pane. Under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'), every judgement that quoted the preprint was put again with the journal's wording (out2-dellert-gwt-ignition, out2-dellert-iit-posterior, out2-dellert-hot-pfc-involved, com2-dellert-rpt-no-report-sensory) and read again by both readers, and the preprint-based records are superseded in rulings.toml. No live judgement quotes the preprint. The journal text was also searched for a registration: it mentions only data and code deposited on OSF, so 'not registered' stands. Both readers read the higher-order outcome as mixed; com-dellert-hot-pfc-involved quotes only the proponents' own papers, not the study."
 records = ["out-dellert-hot-pfc-involved", "com-dellert-hot-pfc-involved"]
 statement = "The Dellert et al. result as stated in the bioRxiv preprint; ConTraSt lists the Current Biology version (10.1016/j.cub.2025.10.026)."
 rests_on = "The preprint (2025-05-21). The journal version (2025-11-06) is on cell.com, not tried after cell.com answered other requests with a robot check. Same gap as the pilot's open entry v-dellert-journal."
@@ -186,7 +194,9 @@ to_clear = "John opens the Oxford Academic page (doi 10.1093/cercor/bhab289) in 
 
 [[entry]]
 id = "v-rpt-dellert-journal"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Closed 2026-12-10. The Current Biology version (doi 10.1016/j.cub.2025.10.026) was opened in full in the browser pane. Under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'), every judgement that quoted the preprint was put again with the journal's wording (out2-dellert-gwt-ignition, out2-dellert-iit-posterior, out2-dellert-hot-pfc-involved, com2-dellert-rpt-no-report-sensory) and read again by both readers, and the preprint-based records are superseded in rulings.toml. No live judgement quotes the preprint. The journal text was also searched for a registration: it mentions only data and code deposited on OSF, so 'not registered' stands. The 'we expected' sentence is not in the journal text; the new commitment record quotes the journal's own statement of the theory instead, and both readers read it as unclear."
 records = ["dellert-2025", "com-dellert-rpt-no-report-sensory"]
 statement = "The Dellert et al. passages quoted from the bioRxiv preprint."
 rests_on = "The preprint (2025-05-21). The Current Biology version (2025-11-06, listed by Europe PMC as CC BY) answered with a robot check at cell.com, not bypassed. Same gap as the pilot's open entry v-dellert-journal."
@@ -317,6 +327,7 @@ records = ["sm-change-blindness", "sm-inattentional", "sm-active-control", "sm-s
 statement = "These predictions are dated from oregan-noe-2001, the earliest proponents' publication opened; some were stated earlier by O'Regan and colleagues."
 rests_on = "The 2001 paper's own citations: O'Regan 1992 ('the world as an outside memory', Canadian Journal of Psychology), Rensink, O'Regan and Clark 1997, O'Regan, Rensink and Clark 1999, and Noë and O'Regan 2000. None was opened."
 to_clear = "Open the earlier papers (O'Regan's website lists some) and move first_stated earlier where one states the prediction. This matters only for studies that appeared between those dates and 2001-10, none of which is in the screen."
+progress_2026_12_10 = "A search on 2026-12-10 found copies of all four earlier papers. Noë and O'Regan 2000 (Psyche 6(15), October 2000), read in an archive.org copy of the journal's own page, says of inattentional blindness: 'This is exactly what our view predicts', and that the account 'both predicts and explains the phenomenon'. An agent reported that O'Regan 1992 (Canadian Journal of Psychology 46:461-488) derives the inattentional prediction from the theory on p. 473 ('leads to two kinds of predictions ... one would predict that a person would fail to see something'). It also reported that the 1992 paper explains change blindness after the fact on p. 476 and calls Kohler's inverting-goggle findings 'compatible' on p. 482. The 1992 copy is a scan with no text layer, held only on archive.org, and its quotations are not yet checked by this session. Rensink, O'Regan and Clark 1997 (on Rensink's own site) derives its change-blindness prediction from an attention hypothesis, not from this theory, and the 1999 'mudsplashes' draft explains its finding afterwards. None of the four states sm-active-control, sm-substitution or sm-inversion as a prediction. Waiting on John's word on whether archive.org copies may be used: if yes, sm-inattentional's first_stated moves to 1992 or to 2000-10."
 
 [[entry]]
 id = "v-sm-haans-abstract"
@@ -477,7 +488,9 @@ to_clear = "John opens https://doi.org/10.1016/j.neuroimage.2025.121606 in the b
 
 [[entry]]
 id = "v-lo-2018"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Read in full on 2026-12-10 at link.springer.com in the browser pane. Its two judgements against ast-covary (com-lo-ast-covary and out-lo-ast-covary) are written; their first readings are by fresh agents given only the packet, and their second readings wait on John's go for the spend."
 records = ["lo-2018"]
 statement = "Lo 2018 (Attention, Perception, & Psychophysics, attention acting on an unseen background pattern) holds a place among attention schema theory's five studies but is unread beyond its abstract."
 rests_on = "OpenAlex lists a free copy at link.springer.com, but the address answered with a robot-check page ('Client Challenge'), not bypassed. Europe PMC marks the publisher's page 'Subscription required'."
@@ -485,7 +498,9 @@ to_clear = "John opens https://doi.org/10.3758/s13414-017-1474-7 in a normal bro
 
 [[entry]]
 id = "v-wang-2021-visible-cues"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Opened 2026-12-10: Wang HY, Chen AR, Zhang M (2021), Acta Psychologica Sinica 53:113-127 (doi 10.3724/SP.J.1041.2021.00113), the journal's own open PDF (https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2021.00113), in Chinese with an English abstract. wang-2022's account is accurate on the shared numbers: Experiment 2's upper-minus-lower cue-effect difference is '12.84 − (−25.22) = 38.06 ms', and no interaction with semantic congruency was found (F(1,21) = 1.91, p = 0.18). Experiment 2 used visible Chinese colour-word cues ('红', '绿') and the gap-discrimination task. Three differences: (1) in the character-cue experiment only inhibition in the lower field was significant, with no capture, and the authors call the character cues' pull on attention relatively weak ('汉字线索的引导能力相对较弱'); (2) it used six positions where wang-2022 used four, so the 45.18 against 38.06 ms comparison sets two different layouts side by side; (3) it raised the displaywide-features setting as one possible explanation and did not test it. None of these bears on the outcome reading, which rests on what kind of attentional control wang-2022 measured."
 records = ["out-wang-2022-ast-control"]
 statement = "The comparison of unseen cues with visible ones in wang-2022 rests on the same group's earlier study with visible cues (Wang and colleagues 2021), as wang-2022 reports it."
 rests_on = "wang-2022's own account of the earlier study; Wang and colleagues 2021 was not opened."
@@ -536,9 +551,12 @@ to_clear = "Open the SSRN record and set first_appeared to its posting date if i
 
 [[entry]]
 id = "v-sm2-maimon-active-use"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Checked 2026-12-10. Read: the 2022 paper's full text again (Europe PMC, PMC9297294) and Buchs and colleagues 2021 (PLOS One, doi 10.1371/journal.pone.0250281, read in full). Buchs 2021 describes a different programme: fifty sighted volunteers trained on still images on a website, and the word 'camera' does not appear in it, so it says nothing about how GB used the device. The 2022 paper's training passages describe real objects placed in front of GB ('Typically, a trainer would place an item in front of a seated GB'). Its only remark on aiming the EyeMusic is GB's own ('Using only with the musical eye I would have trouble getting you in the frame'), which hints at a frame he points but is not a statement of the method. His 'To move the camera' is about the retinal implant. Video 1's caption describes GB identifying a banana in 43 s; the three videos were not watched. The commitment reading stays unclear."
 records = ["maimon-2022", "com-maimon-2022-sm-substitution"]
-statement = "In Maimon and colleagues (2022), the paper does not say the user moved the device's camera himself while listening; this is why commitment is read as unclear."
+statement = "In Maimon and colleagues (2022), neither the paper's text nor the training paper it points to (Buchs and colleagues 2021) says that GB moved the EyeMusic camera himself while listening; GB's own words hint that he aimed it ('I would have trouble getting you in the frame'), and the supplementary videos were not watched. This is why commitment is read as unclear."
+statement_before_2026_12_10 = "In Maimon and colleagues (2022), the paper does not say the user moved the device's camera himself while listening; this is why commitment is read as unclear."
 rests_on = "The full text (Europe PMC XML) was read; the three supplementary videos, which show the training, were not opened. The paper points to Buchs and colleagues (2021) for a full description of the training programmes; that paper was not opened."
 to_clear = "Watch the supplementary videos and open Buchs and colleagues (2021): if the user aimed a live camera himself during training, the commitment reading should be reconsidered (a reader might then read 'before' and judge the outcome)."
 
