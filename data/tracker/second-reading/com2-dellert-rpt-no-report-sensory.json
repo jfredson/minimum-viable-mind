@@ -1,0 +1,31 @@
+{
+  "packet_id": "com2-dellert-rpt-no-report-sensory",
+  "run": "dellert-journal-2026-12-10",
+  "model_requested": "gemini-4-carbon",
+  "model_version": "gemini-4-carbon",
+  "response_id": "sdoaa8qpDvCA0PEPqYeR8QQ",
+  "finish_reason": "STOP",
+  "answer_text": "{\n  \"verdict\": \"unclear\",\n  \"reason\": \"Lamme's 2010 and 2018 papers predate the 2025 study, but they explicitly frame their claims around vision, referring to seeing, visual areas, and conscious visual percepts. By contrast, Dellert and colleagues test auditory awareness without report using an inattentional deafness design. In the provided passages, the modality-general claim covering sensory cortices broadly is stated only by the 2025 study authors rather than by the theory's proponents. Because the cited earlier record restricts itself to seeing, it is unclear whether the proponents committed the theory to this auditory test beforehand.\",\n  \"unsure\": true,\n  \"unsure_why\": \"The dates of Lamme's visual no-report predictions are clearly before 2025, so it is a close call whether the missing explicit extension by proponents from vision to audition should be scored as 'unclear' (ambiguous scope of commitment) or 'not-before' (no pre-study auditory commitment in the record).\"\n}",
+  "usage": {
+    "promptTokenCount": 2032,
+    "candidatesTokenCount": 235,
+    "totalTokenCount": 5508,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2032
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 235
+      }
+    ],
+    "thoughtsTokenCount": 3241,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.077648,
+  "seconds": 41.9,
+  "called_on": "2026-12-10 09:01:14 PST"
+}

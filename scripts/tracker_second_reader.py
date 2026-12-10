@@ -39,7 +39,7 @@ OUT = ROOT / "data" / "tracker" / "second-reading"
 ENV = Path.home() / "Code" / "minimum-viable-mind" / ".env"
 MODEL = "gemini-4-carbon"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-PRICE_IN, PRICE_OUT = 2.0, 10.0  # USD per million tokens, through 2026-11-30
+PRICE_IN, PRICE_OUT = 4.0, 20.0  # USD per million tokens from 2026-12-01 ($2 / $10 through 2026-11-30), as Google's pricing page read 2026-11-20 gives them
 CEILING = 10.0
 MAX_OUT = 16384
 

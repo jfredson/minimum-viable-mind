@@ -792,3 +792,41 @@ settles = "commitment"
 verdict = "unclear"
 reason = "Readers split: Claude yes (the same Diósi-Penrose model, the cutoff being the uncertainty the theory itself names; unsure), Gemini unclear (the passages do not show whether the version and parameter range tested are the theory's). John's terms: a split or an unclear answer means unclear, so the study is not counted for the prediction on gravity-driven collapse."
 open_part = ""
+
+# 2026-12-10: John's ruling "Yes to both proposals, go ahead" on the Dellert study's journal text.
+
+[[ruling]]
+judgement = "out-dellert-gwt-ignition"
+rule = "John, 2026-12-10, the Dellert journal text"
+settles = "outcome"
+verdict = "superseded"
+superseded_by = "out2-dellert-gwt-ignition"
+reason = "The Current Biology version of the study differs from the preprint this record quoted; the judgement is put again with the journal's wording, and the new record decides."
+open_part = ""
+
+[[ruling]]
+judgement = "out-dellert-iit-posterior"
+rule = "John, 2026-12-10, the Dellert journal text"
+settles = "outcome"
+verdict = "superseded"
+superseded_by = "out2-dellert-iit-posterior"
+reason = "The Current Biology version of the study differs from the preprint this record quoted; the judgement is put again with the journal's wording, and the new record decides."
+open_part = ""
+
+[[ruling]]
+judgement = "out-dellert-hot-pfc-involved"
+rule = "John, 2026-12-10, the Dellert journal text"
+settles = "outcome"
+verdict = "superseded"
+superseded_by = "out2-dellert-hot-pfc-involved"
+reason = "The Current Biology version of the study differs from the preprint this record quoted; the judgement is put again with the journal's wording, and the new record decides."
+open_part = ""
+
+[[ruling]]
+judgement = "com-dellert-rpt-no-report-sensory"
+rule = "John, 2026-12-10, the Dellert journal text"
+settles = "commitment"
+verdict = "superseded"
+superseded_by = "com2-dellert-rpt-no-report-sensory"
+reason = "The Current Biology version of the study differs from the preprint this record quoted; the judgement is put again with the journal's wording, and the new record decides."
+open_part = ""

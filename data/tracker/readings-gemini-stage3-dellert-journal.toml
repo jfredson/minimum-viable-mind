@@ -1,0 +1,58 @@
+# Gemini's blind second readings of the Dellert study's four judgements, put again with the journal
+# text (run dellert-journal-2026-12-10, John's "Yes to both proposals, go ahead", ceiling $1).
+
+[[reading]]
+judgement = "out2-dellert-gwt-ignition"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "mixed"
+reason = "In this no-report auditory study, Bayesian analysis found clear evidence of fronto-parietal activation during awareness, meaning effects were not strictly confined to sensory cortex. However, these fronto-parietal activations were not detected in the frequentist analysis and were comparatively weak and spatially restricted. As the authors note, while the location of the activity fits global workspace broadcasting, its weak strength argues against a massive, widespread ignition, and the passages provide no information on the predicted 250–300 ms timing."
+unsure = false
+unsure_why = ""
+response_id = "O90aa6SvF8Gu0PEP5-PQiAE"
+cost_usd = 0.024584
+run = "dellert-journal-2026-12-10"
+
+[[reading]]
+judgement = "out2-dellert-iit-posterior"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "mixed"
+reason = "In line with the prediction, auditory awareness without report produced strong, extensive activation in secondary auditory areas (STG, STS, and MTG, which basic neuroanatomy places in temporal cortex within the posterior hot zone). However, while frequentist analysis did not detect frontal activity, Bayesian analysis found clear evidence for weaker, focal awareness-related activation in prefrontal regions, including the lateral prefrontal cortex. In addition, the passages report activation strength rather than testing whether prefrontal cortex adds information beyond posterior cortex as specified in the scoring criteria."
+unsure = false
+unsure_why = ""
+response_id = "Ut0aa4qJBr2um9cPmdr6YA"
+cost_usd = 0.027784
+run = "dellert-journal-2026-12-10"
+
+[[reading]]
+judgement = "out2-dellert-hot-pfc-involved"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "mixed"
+reason = "In the frequentist analysis, the awareness contrast showed no significant effects in prefrontal or insular cortex, even though the method was sensitive enough to detect stimulus effects there in the aware group. However, a liberal Bayesian analysis provided clear evidence for weak, spatially restricted awareness-related activation in fronto-parietal networks, including a focal effect in the lateral prefrontal cortex. Additionally, the provided passages only report activation levels and do not test whether the prefrontal cortex interacts with sensory cortex or carries stimulus-specific information."
+unsure = false
+unsure_why = ""
+response_id = "RN0aa4OHBqCt0PEPq7DWqAc"
+cost_usd = 0.033032
+run = "dellert-journal-2026-12-10"
+
+[[reading]]
+judgement = "com2-dellert-rpt-no-report-sensory"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "unclear"
+reason = "Lamme's 2010 and 2018 papers predate the 2025 study, but they explicitly frame their claims around vision, referring to seeing, visual areas, and conscious visual percepts. By contrast, Dellert and colleagues test auditory awareness without report using an inattentional deafness design. In the provided passages, the modality-general claim covering sensory cortices broadly is stated only by the 2025 study authors rather than by the theory's proponents. Because the cited earlier record restricts itself to seeing, it is unclear whether the proponents committed the theory to this auditory test beforehand."
+unsure = true
+unsure_why = "The dates of Lamme's visual no-report predictions are clearly before 2025, so it is a close call whether the missing explicit extension by proponents from vision to audition should be scored as 'unclear' (ambiguous scope of commitment) or 'not-before' (no pre-study auditory commitment in the record)."
+response_id = "sdoaa8qpDvCA0PEPqYeR8QQ"
+cost_usd = 0.077648
+run = "dellert-journal-2026-12-10"
