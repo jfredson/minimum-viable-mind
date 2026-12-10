@@ -1,0 +1,1358 @@
+{
+  "head" : {
+    "vars" : [ "lang", "c", "cLabel_en", "labels" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q419"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peru"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Περού|it:Perù|fr:Pérou|de:Peru|es:Perú|tr:Peru|pt:Peru|fi:Peru|hu:Peru|pl:Peru"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q574"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Timor-Leste"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Timor Oriental|it:Timor Est|fr:Timor oriental|de:Osttimor|el:Ανατολικό Τιμόρ|pl:Timor Wschodni|fi:Itä-Timor|hu:Kelet-Timor|pt:Timor-Leste|tr:Doğu Timor"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q657"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chad"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Τσαντ|fi:Tšad|hu:Csád|tr:Çad|es:Chad|it:Ciad|fr:Tchad|de:Tschad|pl:Czad|pt:Chade"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q686"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vanuatu"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Vanuatu|fr:Vanuatu|de:Vanuatu|el:Βανουάτου|es:Vanuatu|fi:Vanuatu|hu:Vanuatu|tr:Vanuatu|pl:Vanuatu|pt:Vanuatu"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q717"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Venezuela"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Venezuela|de:Venezuela|fr:Venezuela|es:Venezuela|pt:Venezuela|pl:Wenezuela|fi:Venezuela|hu:Venezuela|el:Βενεζουέλα|tr:Venezuela"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Canada"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Canada|fr:Canada|pl:Kanada|de:Kanada|es:Canadá|pt:Canadá|fi:Kanada|hu:Kanada|el:Καναδάς|tr:Kanada"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q811"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nicaragua"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "pt:Nicarágua|tr:Nikaragua|it:Nicaragua|fr:Nicaragua|de:Nicaragua|es:Nicaragua|fi:Nicaragua|pl:Nikaragua|hu:Nicaragua|el:Νικαράγουα"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q733"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paraguay"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Paraguay|it:Paraguay|fr:Paraguay|de:Paraguay|es:Paraguay|fi:Paraguay|hu:Paraguay|pl:Paragwaj|pt:Paraguai|el:Παραγουάη"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Spain"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Spagna|fr:Espagne|es:España|pl:Hiszpania|de:Spanien|pt:Espanha|hu:Spanyolország|fi:Espanja|el:Ισπανία|tr:İspanya"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9067"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hungary"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Ungheria|fr:Hongrie|de:Ungarn|hu:Magyarország|pl:Węgry|fi:Unkari|el:Ουγγαρία|es:Hungría|pt:Hungria|tr:Macaristan"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q809"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Poland"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Polonya|it:Polonia|de:Polen|fr:Pologne|es:Polonia|hu:Lengyelország|pl:Polska|fi:Puola|pt:Polónia|el:Πολωνία"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q298"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chile"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Cile|fr:Chili|de:Chile|es:Chile|pt:Chile|fi:Chile|pl:Chile|el:Χιλή|hu:Chile|tr:Şili"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q736"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ecuador"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Ekvador|pl:Ekwador|it:Ecuador|fr:Équateur|de:Ecuador|es:Ecuador|pt:Equador|hu:Ecuador|el:Ισημερινός|fi:Ecuador"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Switzerland"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fi:Sveitsi|it:Svizzera|es:Suiza|fr:Suisse|de:Schweiz|pl:Szwajcaria|el:Ελβετία|hu:Svájc|pt:Suíça|tr:İsviçre"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Switzerland"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fi:Sveitsi|it:Svizzera|es:Suiza|fr:Suisse|de:Schweiz|pl:Szwajcaria|el:Ελβετία|hu:Svájc|pt:Suíça|tr:İsviçre"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Switzerland"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fi:Sveitsi|it:Svizzera|es:Suiza|fr:Suisse|de:Schweiz|pl:Szwajcaria|el:Ελβετία|hu:Svájc|pt:Suíça|tr:İsviçre"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q347"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Liechtenstein"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Λίχτενσταϊν|tr:Lihtenştayn|it:Liechtenstein|es:Liechtenstein|fr:Liechtenstein|de:Liechtenstein|pl:Liechtenstein|fi:Liechtenstein|hu:Liechtenstein|pt:Liechtenstein"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Colombia"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fr:Colombie|it:Colombia|de:Kolumbien|es:Colombia|hu:Kolumbia|pl:Kolumbia|pt:Colômbia|el:Κολομβία|fi:Kolumbia|tr:Kolombiya"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bolivia"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Bolivia|fr:Bolivie|de:Bolivien|es:Bolivia|pl:Boliwia|fi:Bolivia|pt:Bolívia|tr:Bolivya|el:Βολιβία|hu:Bolívia"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belgium"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Belgio|fr:Belgique|pl:Belgia|de:Belgien|es:Bélgica|hu:Belgium|pt:Bélgica|el:Βέλγιο|fi:Belgia|tr:Belçika"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belgium"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Belgio|fr:Belgique|pl:Belgia|de:Belgien|es:Bélgica|hu:Belgium|pt:Bélgica|el:Βέλγιο|fi:Belgia|tr:Belçika"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q414"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Argentina"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Arjantin|it:Argentina|fr:Argentine|de:Argentinien|es:Argentina|pl:Argentyna|hu:Argentína|pt:Argentina|el:Αργεντινή|fi:Argentiina"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Austria"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Αυστρία|it:Austria|fr:Autriche|pl:Austria|de:Österreich|es:Austria|hu:Ausztria|fi:Itävalta|pt:Áustria|tr:Avusturya"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q804"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Panama"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Panama|fr:Panama|de:Panama|es:Panamá|pt:Panamá|fi:Panama|hu:Panama|pl:Panama|tr:Panama|el:Παναμάς"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "de:Vereinigte Staaten|es:Estados Unidos|fr:États-Unis|it:Stati Uniti|pl:Stany Zjednoczone|pt:Estados Unidos|el:Ηνωμένες Πολιτείες Αμερικής|fi:Yhdysvallat|hu:Amerikai Egyesült Államok|tr:Amerika Birleşik Devletleri"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Portugal"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Portogallo|fr:Portugal|de:Portugal|pl:Portugalia|es:Portugal|pt:Portugal|hu:Portugália|tr:Portekiz|el:Πορτογαλία|fi:Portugali"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luxembourg"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Lussemburgo|fr:Luxembourg|de:Luxemburg|pl:Luksemburg|es:Luxemburgo|pt:Luxemburgo|hu:Luxemburg|el:Λουξεμβούργο|fi:Luxemburg|tr:Lüksemburg"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luxembourg"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Lussemburgo|fr:Luxembourg|de:Luxemburg|pl:Luksemburg|es:Luxemburgo|pt:Luxemburgo|hu:Luxemburg|el:Λουξεμβούργο|fi:Luxemburg|tr:Lüksemburg"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1412"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Finland"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Finlandiya|pt:Finlândia|it:Finlandia|fr:Finlande|de:Finnland|fi:Suomi|es:Finlandia|pl:Finlandia|hu:Finnország|el:Φινλανδία"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q256"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Turkey"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Τουρκία|hu:Törökország|it:Turchia|tr:Türkiye|fr:Turquie|de:Türkei|es:Turquía|pl:Turcja|pt:Turquia|fi:Turkki"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Germany"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "de:Deutschland|it:Germania|fr:Allemagne|pl:Niemcy|es:Alemania|pt:Alemanha|tr:Almanya|fi:Saksa|el:Γερμανία|hu:Németország"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q237"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vatican City"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fr:Vatican|it:Città del Vaticano|de:Vatikanstadt|fi:Vatikaani|pl:Watykan|pt:Vaticano|hu:Vatikán|el:Βατικανό|es:Ciudad del Vaticano|tr:Vatikan"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9129"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Greece"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Grecia|fr:Grèce|pl:Grecja|de:Griechenland|es:Grecia|el:Ελλάδα|fi:Kreikka|tr:Yunanistan|hu:Görögország|pt:Grécia"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q256"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q229"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cyprus"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Cipro|tr:Kıbrıs|fr:Chypre|de:Zypern|el:Κύπρος|es:Chipre|pt:Chipre|pl:Cypr|fi:Kypros|hu:Ciprus"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36510"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q229"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cyprus"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Cipro|tr:Kıbrıs|fr:Chypre|de:Zypern|el:Κύπρος|es:Chipre|pt:Chipre|pl:Cypr|fi:Kypros|hu:Ciprus"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "San Marino"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:San Marino|es:San Marino|fr:Saint-Marin|de:San Marino|pt:San Marino|fi:San Marino|hu:San Marino|pl:San Marino|tr:San Marino|el:Άγιος Μαρίνος"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q781"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Antigua and Barbuda"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Antigua y Barbuda|it:Antigua e Barbuda|fr:Antigua-et-Barbuda|de:Antigua und Barbuda|el:Αντίγκουα και Μπαρμπούντα|fi:Antigua ja Barbuda|hu:Antigua és Barbuda|tr:Antigua ve Barbuda|pl:Antigua i Barbuda|pt:Antígua e Barbuda"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mexico"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Messico|fr:Mexique|de:Mexiko|pl:Meksyk|hu:Mexikó|es:México|pt:México|tr:Meksika|el:Μεξικό|fi:Meksiko"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "France"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Francia|fr:France|pl:Francja|de:Frankreich|es:Francia|pt:França|fi:Ranska|el:Γαλλία|hu:Franciaország|tr:Fransa"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brazil"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Brezilya|it:Brasile|fr:Brésil|pt:Brasil|de:Brasilien|es:Brasil|fi:Brasilia|hu:Brazília|pl:Brazylia|el:Βραζιλία"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cuba"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Cuba|it:Cuba|fr:Cuba|de:Kuba|pt:Cuba|hu:Kuba|pl:Kuba|el:Κούβα|fi:Kuuba|tr:Küba"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q235"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Monaco"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Principato di Monaco|pt:Mónaco|tr:Monako|es:Mónaco|fr:Monaco|de:Monaco|pl:Monako|fi:Monaco|hu:Monaco|el:Μονακό"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Italy"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Italia|fr:Italie|de:Italien|es:Italia|pt:Itália|pl:Włochy|hu:Olaszország|fi:Italia|tr:İtalya|el:Ιταλία"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q783"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Honduras"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "hu:Honduras|pl:Honduras|tr:Honduras|it:Honduras|fr:Honduras|de:Honduras|es:Honduras|pt:Honduras|fi:Honduras|el:Ονδούρα"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guatemala"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Guatemala|fr:Guatemala|de:Guatemala|es:Guatemala|fi:Guatemala|pl:Gwatemala|tr:Guatemala|hu:Guatemala|pt:Guatemala|el:Γουατεμάλα"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q971"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Republic of the Congo"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "pt:República do Congo|es:Congo|fr:République du Congo|de:Republik Kongo|tr:Kongo|pl:Kongo|it:Repubblica del Congo|hu:Kongói Köztársaság|el:Δημοκρατία του Κονγκό|fi:Kongon tasavalta"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q967"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Burundi"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Burundi|it:Burundi|fr:Burundi|de:Burundi|pl:Burundi|fi:Burundi|el:Μπουρούντι|tr:Burundi|hu:Burundi|pt:Burundi"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haiti"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Haiti|fr:Haïti|de:Haiti|es:Haití|fi:Haiti|hu:Haiti|pl:Haiti|pt:Haiti|tr:Haiti|el:Αϊτή"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1000"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gabon"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Gabon|fr:Gabon|de:Gabun|es:Gabón|el:Γκαμπόν|fi:Gabon|tr:Gabon|hu:Gabon|pl:Gabon|pt:Gabão"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q974"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Democratic Republic of the Congo"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:República Democrática del Congo|fr:République démocratique du Congo|de:Demokratische Republik Kongo|hu:Kongói Demokratikus Köztársaság|el:Λαϊκή Δημοκρατία του Κονγκό|fi:Kongon demokraattinen tasavalta|it:Repubblica Democratica del Congo|pl:Demokratyczna Republika Konga|pt:República Democrática do Congo|tr:Kongo Demokratik Cumhuriyeti"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q977"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Djibouti"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "fr:Djibouti|es:Yibuti|it:Gibuti|de:Dschibuti|el:Τζιμπουτί|fi:Djibouti|hu:Dzsibuti|pl:Dżibuti|pt:Djibouti|tr:Cibuti"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q970"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Comoros"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Komorlar|it:Comore|fr:Comores|de:Komoren|es:Comoras|pl:Komory|pt:Comores|el:Κομόρες|fi:Komorit|hu:Comore-szigetek"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q962"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Benin"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Benin|fr:Bénin|de:Benin|es:Benín|tr:Benin|el:Μπενίν|pt:Benim|fi:Benin|pl:Benin|hu:Benin"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q916"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Angola"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Angola|fr:Angola|de:Angola|pt:Angola|es:Angola|pl:Angola|fi:Angola|hu:Angola|tr:Angola|el:Ανγκόλα"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Equatorial Guinea"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Guinea Equatoriale|fr:Guinée équatoriale|de:Äquatorialguinea|es:Guinea Ecuatorial|fi:Päiväntasaajan Guinea|hu:Egyenlítői-Guinea|el:Ισημερινή Γουινέα|pl:Gwinea Równikowa|pt:Guiné Equatorial|tr:Ekvator Ginesi"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Equatorial Guinea"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Guinea Equatoriale|fr:Guinée équatoriale|de:Äquatorialguinea|es:Guinea Ecuatorial|fi:Päiväntasaajan Guinea|hu:Egyenlítői-Guinea|el:Ισημερινή Γουινέα|pl:Gwinea Równikowa|pt:Guiné Equatorial|tr:Ekvator Ginesi"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Equatorial Guinea"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Guinea Equatoriale|fr:Guinée équatoriale|de:Äquatorialguinea|es:Guinea Ecuatorial|fi:Päiväntasaajan Guinea|hu:Egyenlítői-Guinea|el:Ισημερινή Γουινέα|pl:Gwinea Równikowa|pt:Guiné Equatorial|tr:Ekvator Ginesi"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q786"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dominican Republic"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "pt:República Dominicana|tr:Dominik Cumhuriyeti|it:Repubblica Dominicana|fr:République dominicaine|de:Dominikanische Republik|es:República Dominicana|pl:Dominikana|el:Δομινικανή Δημοκρατία|fi:Dominikaaninen tasavalta|hu:Dominikai Köztársaság"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q792"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "El Salvador"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:El Salvador|de:El Salvador|fr:Salvador|es:El Salvador|hu:Salvador|pl:Salwador|pt:El Salvador|el:Ελ Σαλβαδόρ|fi:El Salvador|tr:El Salvador"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1009"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cameroon"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Camerún|it:Camerun|fr:Cameroun|de:Kamerun|el:Καμερούν|fi:Kamerun|hu:Kamerun|pl:Kamerun|pt:Camarões|tr:Kamerun"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1006"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guinea"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Gine|it:Guinea|pt:Guiné|fr:Guinée|de:Guinea|es:Guinea|el:Γουινέα|fi:Guinea|hu:Guinea|pl:Gwinea"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1039"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "São Tomé and Príncipe"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:São Tomé ve Príncipe|it:São Tomé e Príncipe|fr:Sao Tomé-et-Principe|de:São Tomé und Príncipe|el:Σάο Τομέ και Πρίνσιπε|es:Santo Tomé y Príncipe|fi:São Tomé ja Príncipe|hu:São Tomé és Príncipe|pl:Wyspy Świętego Tomasza i Książęca|pt:São Tomé e Príncipe"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q945"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Togo"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "el:Τόγκο|it:Togo|fr:Togo|de:Togo|es:Togo|pl:Togo|tr:Togo|fi:Togo|hu:Togo|pt:Togo"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1041"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Senegal"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "hu:Szenegál|pl:Senegal|pt:Senegal|tr:Senegal|it:Senegal|fr:Sénégal|de:Senegal|es:Senegal|el:Σενεγάλη|fi:Senegal"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q929"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Central African Republic"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Orta Afrika Cumhuriyeti|hu:Közép-afrikai Köztársaság|pl:Republika Środkowoafrykańska|pt:República Centro-Africana|es:República Centroafricana|it:Repubblica Centrafricana|fr:République centrafricaine|de:Zentralafrikanische Republik|el:Κεντροαφρικανική Δημοκρατία|fi:Keski-Afrikan tasavalta"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1027"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mauritius"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Mauritius|es:Mauricio|it:Mauritius|fr:Maurice|de:Mauritius|el:Μαυρίκιος|fi:Mauritius|hu:Mauritius|pl:Mauritius|pt:Maurícia"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1029"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mozambique"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Mozambique|it:Mozambico|fr:Mozambique|de:Mosambik|el:Μοζαμβίκη|fi:Mosambik|hu:Mozambik|pl:Mozambik|pt:Moçambique|tr:Mozambik"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1007"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guinea-Bissau"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Guinea-Bissau|fr:Guinée-Bissau|de:Guinea-Bissau|es:Guinea-Bisáu|el:Γουινέα-Μπισσάου|fi:Guinea-Bissau|hu:Bissau-Guinea|pl:Gwinea Bissau|pt:Guiné-Bissau|tr:Gine-Bissau"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1037"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rwanda"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "hu:Ruanda|pl:Rwanda|pt:Ruanda|it:Ruanda|fr:Rwanda|de:Ruanda|el:Ρουάντα|es:Ruanda|fi:Ruanda|tr:Ruanda"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1008"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ivory Coast"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Costa de Marfil|it:Costa d'Avorio|fr:Côte d'Ivoire|de:Elfenbeinküste|el:Ακτή Ελεφαντοστού|fi:Norsunluurannikko|hu:Elefántcsontpart|pl:Wybrzeże Kości Słoniowej|pt:Costa do Marfim|tr:Fildişi Sahili"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1042"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Seychelles"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "it:Seychelles|fr:Seychelles|de:Seychellen|el:Σεϋχέλλες|es:Seychelles|fi:Seychellit|hu:Seychelle-szigetek|pl:Seszele|pt:Seychelles|tr:Seyşeller"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1321"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q800"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Costa Rica"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Costa Rica|it:Costa Rica|fr:Costa Rica|de:Costa Rica|hu:Costa Rica|pt:Costa Rica|el:Κόστα Ρίκα|fi:Costa Rica|pl:Kostaryka|tr:Kosta Rika"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1019"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Madagascar"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Madagaskar|hu:Madagaszkár|pl:Madagaskar|pt:Madagáscar|it:Madagascar|fr:Madagascar|de:Madagaskar|el:Μαδαγασκάρη|es:Madagascar|fi:Madagaskar"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5146"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1011"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cape Verde"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "tr:Cabo Verde|es:Cabo Verde|it:Capo Verde|fr:Cap-Vert|de:Kap Verde|el:Πράσινο Ακρωτήριο|fi:Kap Verde|hu:Zöld-foki Köztársaság|pl:Republika Zielonego Przylądka|pt:Cabo Verde"
+      }
+    }, {
+      "lang" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150"
+      },
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1025"
+      },
+      "cLabel_en" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mauritania"
+      },
+      "labels" : {
+        "type" : "literal",
+        "value" : "es:Mauritania|it:Mauritania|fr:Mauritanie|de:Mauretanien|el:Μαυριτανία|fi:Mauritania|hu:Mauritánia|pl:Mauretania|pt:Mauritânia|tr:Moritanya"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,1148 @@
+{
+ "source": "Wikidata, read 2026-11-27 (saved answers in data/wikidata/)",
+ "families": {
+  "family1": [
+   {
+    "name_en": "French",
+    "wikidata": "Q150",
+    "wikipedia": "https://en.wikipedia.org/wiki/French_language",
+    "flores_code": "fra_Latn",
+    "own_code": "fr",
+    "names_in_set": [
+     "Französisch",
+     "French",
+     "francese",
+     "francés",
+     "francês",
+     "français"
+    ],
+    "official_in": [
+     {
+      "en": "Chad",
+      "labels": [
+       "Chad",
+       "Chade",
+       "Ciad",
+       "Tchad",
+       "Tschad"
+      ]
+     },
+     {
+      "en": "Vanuatu",
+      "labels": [
+       "Vanuatu"
+      ]
+     },
+     {
+      "en": "Canada",
+      "labels": [
+       "Canada",
+       "Canadá",
+       "Kanada"
+      ]
+     },
+     {
+      "en": "Switzerland",
+      "labels": [
+       "Schweiz",
+       "Suisse",
+       "Suiza",
+       "Suíça",
+       "Svizzera"
+      ]
+     },
+     {
+      "en": "Belgium",
+      "labels": [
+       "Belgien",
+       "Belgio",
+       "Belgique",
+       "Bélgica"
+      ]
+     },
+     {
+      "en": "Luxembourg",
+      "labels": [
+       "Lussemburgo",
+       "Luxembourg",
+       "Luxemburg",
+       "Luxemburgo"
+      ]
+     },
+     {
+      "en": "France",
+      "labels": [
+       "France",
+       "Francia",
+       "Frankreich",
+       "França"
+      ]
+     },
+     {
+      "en": "Monaco",
+      "labels": [
+       "Monaco",
+       "Mónaco",
+       "Principato di Monaco"
+      ]
+     },
+     {
+      "en": "Republic of the Congo",
+      "labels": [
+       "Congo",
+       "Repubblica del Congo",
+       "Republik Kongo",
+       "República do Congo",
+       "République du Congo"
+      ]
+     },
+     {
+      "en": "Burundi",
+      "labels": [
+       "Burundi"
+      ]
+     },
+     {
+      "en": "Haiti",
+      "labels": [
+       "Haiti",
+       "Haití",
+       "Haïti"
+      ]
+     },
+     {
+      "en": "Gabon",
+      "labels": [
+       "Gabon",
+       "Gabun",
+       "Gabão",
+       "Gabón"
+      ]
+     },
+     {
+      "en": "Democratic Republic of the Congo",
+      "labels": [
+       "Demokratische Republik Kongo",
+       "Repubblica Democratica del Congo",
+       "República Democrática del Congo",
+       "República Democrática do Congo",
+       "République démocratique du Congo"
+      ]
+     },
+     {
+      "en": "Djibouti",
+      "labels": [
+       "Djibouti",
+       "Dschibuti",
+       "Gibuti",
+       "Yibuti"
+      ]
+     },
+     {
+      "en": "Comoros",
+      "labels": [
+       "Comoras",
+       "Comore",
+       "Comores",
+       "Komoren"
+      ]
+     },
+     {
+      "en": "Benin",
+      "labels": [
+       "Benim",
+       "Benin",
+       "Benín",
+       "Bénin"
+      ]
+     },
+     {
+      "en": "Equatorial Guinea",
+      "labels": [
+       "Guinea Ecuatorial",
+       "Guinea Equatoriale",
+       "Guiné Equatorial",
+       "Guinée équatoriale",
+       "Äquatorialguinea"
+      ]
+     },
+     {
+      "en": "Cameroon",
+      "labels": [
+       "Camarões",
+       "Cameroun",
+       "Camerun",
+       "Camerún",
+       "Kamerun"
+      ]
+     },
+     {
+      "en": "Guinea",
+      "labels": [
+       "Guinea",
+       "Guiné",
+       "Guinée"
+      ]
+     },
+     {
+      "en": "Togo",
+      "labels": [
+       "Togo"
+      ]
+     },
+     {
+      "en": "Senegal",
+      "labels": [
+       "Senegal",
+       "Sénégal"
+      ]
+     },
+     {
+      "en": "Central African Republic",
+      "labels": [
+       "Repubblica Centrafricana",
+       "República Centro-Africana",
+       "República Centroafricana",
+       "République centrafricaine",
+       "Zentralafrikanische Republik"
+      ]
+     },
+     {
+      "en": "Mauritius",
+      "labels": [
+       "Maurice",
+       "Mauricio",
+       "Mauritius",
+       "Maurícia"
+      ]
+     },
+     {
+      "en": "Rwanda",
+      "labels": [
+       "Ruanda",
+       "Rwanda"
+      ]
+     },
+     {
+      "en": "Ivory Coast",
+      "labels": [
+       "Costa d'Avorio",
+       "Costa de Marfil",
+       "Costa do Marfim",
+       "Côte d'Ivoire",
+       "Elfenbeinküste"
+      ]
+     },
+     {
+      "en": "Seychelles",
+      "labels": [
+       "Seychellen",
+       "Seychelles"
+      ]
+     },
+     {
+      "en": "Madagascar",
+      "labels": [
+       "Madagascar",
+       "Madagaskar",
+       "Madagáscar"
+      ]
+     },
+     {
+      "en": "Mauritania",
+      "labels": [
+       "Mauretanien",
+       "Mauritania",
+       "Mauritanie",
+       "Mauritânia"
+      ]
+     }
+    ],
+    "banned": [
+     "belgien",
+     "belgio",
+     "belgique",
+     "benim",
+     "benin",
+     "benín",
+     "burundi",
+     "bélgica",
+     "bénin",
+     "camarões",
+     "cameroun",
+     "camerun",
+     "camerún",
+     "canada",
+     "canadá",
+     "chad",
+     "chade",
+     "ciad",
+     "comoras",
+     "comore",
+     "comores",
+     "congo",
+     "costa d'avorio",
+     "costa de marfil",
+     "costa do marfim",
+     "côte d'ivoire",
+     "demokratische republik kongo",
+     "djibouti",
+     "dschibuti",
+     "elfenbeinküste",
+     "france",
+     "francese",
+     "francia",
+     "francés",
+     "francês",
+     "frankreich",
+     "französisch",
+     "frança",
+     "français",
+     "french",
+     "gabon",
+     "gabun",
+     "gabão",
+     "gabón",
+     "gibuti",
+     "guinea",
+     "guinea ecuatorial",
+     "guinea equatoriale",
+     "guiné",
+     "guiné equatorial",
+     "guinée",
+     "guinée équatoriale",
+     "haiti",
+     "haití",
+     "haïti",
+     "kamerun",
+     "kanada",
+     "komoren",
+     "lussemburgo",
+     "luxembourg",
+     "luxemburg",
+     "luxemburgo",
+     "madagascar",
+     "madagaskar",
+     "madagáscar",
+     "mauretanien",
+     "maurice",
+     "mauricio",
+     "mauritania",
+     "mauritanie",
+     "mauritius",
+     "mauritânia",
+     "maurícia",
+     "monaco",
+     "mónaco",
+     "principato di monaco",
+     "repubblica centrafricana",
+     "repubblica del congo",
+     "repubblica democratica del congo",
+     "republik kongo",
+     "república centro-africana",
+     "república centroafricana",
+     "república democrática del congo",
+     "república democrática do congo",
+     "república do congo",
+     "ruanda",
+     "rwanda",
+     "république centrafricaine",
+     "république du congo",
+     "république démocratique du congo",
+     "schweiz",
+     "senegal",
+     "seychellen",
+     "seychelles",
+     "suisse",
+     "suiza",
+     "suíça",
+     "svizzera",
+     "sénégal",
+     "tchad",
+     "togo",
+     "tschad",
+     "vanuatu",
+     "yibuti",
+     "zentralafrikanische republik",
+     "äquatorialguinea"
+    ]
+   },
+   {
+    "name_en": "German",
+    "wikidata": "Q188",
+    "wikipedia": "https://en.wikipedia.org/wiki/German_language",
+    "flores_code": "deu_Latn",
+    "own_code": "de",
+    "names_in_set": [
+     "Deutsch",
+     "German",
+     "alemán",
+     "alemão",
+     "allemand",
+     "tedesco"
+    ],
+    "official_in": [
+     {
+      "en": "Switzerland",
+      "labels": [
+       "Schweiz",
+       "Suisse",
+       "Suiza",
+       "Suíça",
+       "Svizzera"
+      ]
+     },
+     {
+      "en": "Liechtenstein",
+      "labels": [
+       "Liechtenstein"
+      ]
+     },
+     {
+      "en": "Belgium",
+      "labels": [
+       "Belgien",
+       "Belgio",
+       "Belgique",
+       "Bélgica"
+      ]
+     },
+     {
+      "en": "Austria",
+      "labels": [
+       "Austria",
+       "Autriche",
+       "Áustria",
+       "Österreich"
+      ]
+     },
+     {
+      "en": "Luxembourg",
+      "labels": [
+       "Lussemburgo",
+       "Luxembourg",
+       "Luxemburg",
+       "Luxemburgo"
+      ]
+     },
+     {
+      "en": "Germany",
+      "labels": [
+       "Alemanha",
+       "Alemania",
+       "Allemagne",
+       "Deutschland",
+       "Germania"
+      ]
+     }
+    ],
+    "banned": [
+     "alemanha",
+     "alemania",
+     "alemán",
+     "alemão",
+     "allemagne",
+     "allemand",
+     "austria",
+     "autriche",
+     "belgien",
+     "belgio",
+     "belgique",
+     "bélgica",
+     "deutsch",
+     "deutschland",
+     "german",
+     "germania",
+     "liechtenstein",
+     "lussemburgo",
+     "luxembourg",
+     "luxemburg",
+     "luxemburgo",
+     "schweiz",
+     "suisse",
+     "suiza",
+     "suíça",
+     "svizzera",
+     "tedesco",
+     "áustria",
+     "österreich"
+    ]
+   },
+   {
+    "name_en": "Spanish",
+    "wikidata": "Q1321",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish_language",
+    "flores_code": "spa_Latn",
+    "own_code": "es",
+    "names_in_set": [
+     "Spanisch",
+     "Spanish",
+     "espagnol",
+     "espanhol",
+     "español",
+     "spagnolo"
+    ],
+    "official_in": [
+     {
+      "en": "Peru",
+      "labels": [
+       "Peru",
+       "Perù",
+       "Perú",
+       "Pérou"
+      ]
+     },
+     {
+      "en": "Venezuela",
+      "labels": [
+       "Venezuela"
+      ]
+     },
+     {
+      "en": "Nicaragua",
+      "labels": [
+       "Nicaragua",
+       "Nicarágua"
+      ]
+     },
+     {
+      "en": "Paraguay",
+      "labels": [
+       "Paraguai",
+       "Paraguay"
+      ]
+     },
+     {
+      "en": "Spain",
+      "labels": [
+       "Espagne",
+       "Espanha",
+       "España",
+       "Spagna",
+       "Spanien"
+      ]
+     },
+     {
+      "en": "Chile",
+      "labels": [
+       "Chile",
+       "Chili",
+       "Cile"
+      ]
+     },
+     {
+      "en": "Ecuador",
+      "labels": [
+       "Ecuador",
+       "Equador",
+       "Équateur"
+      ]
+     },
+     {
+      "en": "Colombia",
+      "labels": [
+       "Colombia",
+       "Colombie",
+       "Colômbia",
+       "Kolumbien"
+      ]
+     },
+     {
+      "en": "Bolivia",
+      "labels": [
+       "Bolivia",
+       "Bolivie",
+       "Bolivien",
+       "Bolívia"
+      ]
+     },
+     {
+      "en": "Argentina",
+      "labels": [
+       "Argentina",
+       "Argentine",
+       "Argentinien"
+      ]
+     },
+     {
+      "en": "Panama",
+      "labels": [
+       "Panama",
+       "Panamá"
+      ]
+     },
+     {
+      "en": "Antigua and Barbuda",
+      "labels": [
+       "Antigua e Barbuda",
+       "Antigua und Barbuda",
+       "Antigua y Barbuda",
+       "Antigua-et-Barbuda",
+       "Antígua e Barbuda"
+      ]
+     },
+     {
+      "en": "Mexico",
+      "labels": [
+       "Messico",
+       "Mexiko",
+       "Mexique",
+       "México"
+      ]
+     },
+     {
+      "en": "Cuba",
+      "labels": [
+       "Cuba",
+       "Kuba"
+      ]
+     },
+     {
+      "en": "Honduras",
+      "labels": [
+       "Honduras"
+      ]
+     },
+     {
+      "en": "Guatemala",
+      "labels": [
+       "Guatemala"
+      ]
+     },
+     {
+      "en": "Equatorial Guinea",
+      "labels": [
+       "Guinea Ecuatorial",
+       "Guinea Equatoriale",
+       "Guiné Equatorial",
+       "Guinée équatoriale",
+       "Äquatorialguinea"
+      ]
+     },
+     {
+      "en": "Dominican Republic",
+      "labels": [
+       "Dominikanische Republik",
+       "Repubblica Dominicana",
+       "República Dominicana",
+       "République dominicaine"
+      ]
+     },
+     {
+      "en": "El Salvador",
+      "labels": [
+       "El Salvador",
+       "Salvador"
+      ]
+     },
+     {
+      "en": "Costa Rica",
+      "labels": [
+       "Costa Rica"
+      ]
+     }
+    ],
+    "banned": [
+     "antigua e barbuda",
+     "antigua und barbuda",
+     "antigua y barbuda",
+     "antigua-et-barbuda",
+     "antígua e barbuda",
+     "argentina",
+     "argentine",
+     "argentinien",
+     "bolivia",
+     "bolivie",
+     "bolivien",
+     "bolívia",
+     "chile",
+     "chili",
+     "cile",
+     "colombia",
+     "colombie",
+     "colômbia",
+     "costa rica",
+     "cuba",
+     "dominikanische republik",
+     "ecuador",
+     "el salvador",
+     "equador",
+     "espagne",
+     "espagnol",
+     "espanha",
+     "espanhol",
+     "españa",
+     "español",
+     "guatemala",
+     "guinea ecuatorial",
+     "guinea equatoriale",
+     "guiné equatorial",
+     "guinée équatoriale",
+     "honduras",
+     "kolumbien",
+     "kuba",
+     "messico",
+     "mexiko",
+     "mexique",
+     "méxico",
+     "nicaragua",
+     "nicarágua",
+     "panama",
+     "panamá",
+     "paraguai",
+     "paraguay",
+     "peru",
+     "perù",
+     "perú",
+     "pérou",
+     "repubblica dominicana",
+     "república dominicana",
+     "république dominicaine",
+     "salvador",
+     "spagna",
+     "spagnolo",
+     "spanien",
+     "spanisch",
+     "spanish",
+     "venezuela",
+     "äquatorialguinea",
+     "équateur"
+    ]
+   },
+   {
+    "name_en": "Italian",
+    "wikidata": "Q652",
+    "wikipedia": "https://en.wikipedia.org/wiki/Italian_language",
+    "flores_code": "ita_Latn",
+    "own_code": "it",
+    "names_in_set": [
+     "Italian",
+     "Italienisch",
+     "italiano",
+     "italien"
+    ],
+    "official_in": [
+     {
+      "en": "Switzerland",
+      "labels": [
+       "Schweiz",
+       "Suisse",
+       "Suiza",
+       "Suíça",
+       "Svizzera"
+      ]
+     },
+     {
+      "en": "Vatican City",
+      "labels": [
+       "Città del Vaticano",
+       "Ciudad del Vaticano",
+       "Vatican",
+       "Vaticano",
+       "Vatikanstadt"
+      ]
+     },
+     {
+      "en": "San Marino",
+      "labels": [
+       "Saint-Marin",
+       "San Marino"
+      ]
+     },
+     {
+      "en": "Italy",
+      "labels": [
+       "Italia",
+       "Italie",
+       "Italien",
+       "Itália"
+      ]
+     }
+    ],
+    "banned": [
+     "città del vaticano",
+     "ciudad del vaticano",
+     "italia",
+     "italian",
+     "italiano",
+     "italie",
+     "italien",
+     "italienisch",
+     "itália",
+     "saint-marin",
+     "san marino",
+     "schweiz",
+     "suisse",
+     "suiza",
+     "suíça",
+     "svizzera",
+     "vatican",
+     "vaticano",
+     "vatikanstadt"
+    ]
+   },
+   {
+    "name_en": "Portuguese",
+    "wikidata": "Q5146",
+    "wikipedia": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "flores_code": "por_Latn",
+    "own_code": "pt",
+    "names_in_set": [
+     "Portugiesisch",
+     "Portuguese",
+     "portoghese",
+     "portugais",
+     "portugués",
+     "português"
+    ],
+    "official_in": [
+     {
+      "en": "Timor-Leste",
+      "labels": [
+       "Osttimor",
+       "Timor Est",
+       "Timor Oriental",
+       "Timor oriental",
+       "Timor-Leste"
+      ]
+     },
+     {
+      "en": "Portugal",
+      "labels": [
+       "Portogallo",
+       "Portugal"
+      ]
+     },
+     {
+      "en": "Brazil",
+      "labels": [
+       "Brasil",
+       "Brasile",
+       "Brasilien",
+       "Brésil"
+      ]
+     },
+     {
+      "en": "Angola",
+      "labels": [
+       "Angola"
+      ]
+     },
+     {
+      "en": "Equatorial Guinea",
+      "labels": [
+       "Guinea Ecuatorial",
+       "Guinea Equatoriale",
+       "Guiné Equatorial",
+       "Guinée équatoriale",
+       "Äquatorialguinea"
+      ]
+     },
+     {
+      "en": "São Tomé and Príncipe",
+      "labels": [
+       "Santo Tomé y Príncipe",
+       "Sao Tomé-et-Principe",
+       "São Tomé e Príncipe",
+       "São Tomé und Príncipe"
+      ]
+     },
+     {
+      "en": "Mozambique",
+      "labels": [
+       "Mosambik",
+       "Mozambico",
+       "Mozambique",
+       "Moçambique"
+      ]
+     },
+     {
+      "en": "Guinea-Bissau",
+      "labels": [
+       "Guinea-Bissau",
+       "Guinea-Bisáu",
+       "Guiné-Bissau",
+       "Guinée-Bissau"
+      ]
+     },
+     {
+      "en": "Cape Verde",
+      "labels": [
+       "Cabo Verde",
+       "Cap-Vert",
+       "Capo Verde",
+       "Kap Verde"
+      ]
+     }
+    ],
+    "banned": [
+     "angola",
+     "brasil",
+     "brasile",
+     "brasilien",
+     "brésil",
+     "cabo verde",
+     "cap-vert",
+     "capo verde",
+     "guinea ecuatorial",
+     "guinea equatoriale",
+     "guinea-bissau",
+     "guinea-bisáu",
+     "guiné equatorial",
+     "guiné-bissau",
+     "guinée équatoriale",
+     "guinée-bissau",
+     "kap verde",
+     "mosambik",
+     "mozambico",
+     "mozambique",
+     "moçambique",
+     "osttimor",
+     "portogallo",
+     "portoghese",
+     "portugais",
+     "portugal",
+     "portugiesisch",
+     "portuguese",
+     "portugués",
+     "português",
+     "santo tomé y príncipe",
+     "sao tomé-et-principe",
+     "são tomé e príncipe",
+     "são tomé und príncipe",
+     "timor est",
+     "timor oriental",
+     "timor-leste",
+     "äquatorialguinea"
+    ]
+   }
+  ],
+  "family4": [
+   {
+    "name_en": "Polish",
+    "wikidata": "Q809",
+    "wikipedia": "https://en.wikipedia.org/wiki/Polish_language",
+    "flores_code": "pol_Latn",
+    "own_code": "pl",
+    "names_in_set": [
+     "Lehçe",
+     "Polish",
+     "lengyel",
+     "polski",
+     "puola",
+     "Πολωνικά"
+    ],
+    "official_in": [
+     {
+      "en": "Poland",
+      "labels": [
+       "Lengyelország",
+       "Polonya",
+       "Polska",
+       "Puola",
+       "Πολωνία"
+      ]
+     }
+    ],
+    "banned": [
+     "lehçe",
+     "lengyel",
+     "lengyelország",
+     "polish",
+     "polonya",
+     "polska",
+     "polski",
+     "puola",
+     "πολωνία",
+     "πολωνικά"
+    ]
+   },
+   {
+    "name_en": "Finnish",
+    "wikidata": "Q1412",
+    "wikipedia": "https://en.wikipedia.org/wiki/Finnish_language",
+    "flores_code": "fin_Latn",
+    "own_code": "fi",
+    "names_in_set": [
+     "Fince",
+     "Finnish",
+     "finn",
+     "fiński",
+     "suomi",
+     "Φινλανδικά"
+    ],
+    "official_in": [
+     {
+      "en": "Finland",
+      "labels": [
+       "Finlandia",
+       "Finlandiya",
+       "Finnország",
+       "Suomi",
+       "Φινλανδία"
+      ]
+     }
+    ],
+    "banned": [
+     "fince",
+     "finlandia",
+     "finlandiya",
+     "finn",
+     "finnish",
+     "finnország",
+     "fiński",
+     "suomi",
+     "φινλανδία",
+     "φινλανδικά"
+    ]
+   },
+   {
+    "name_en": "Hungarian",
+    "wikidata": "Q9067",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hungarian_language",
+    "flores_code": "hun_Latn",
+    "own_code": "hu",
+    "names_in_set": [
+     "Hungarian",
+     "Macarca",
+     "magyar",
+     "unkari",
+     "węgierski",
+     "Ουγγρικά"
+    ],
+    "official_in": [
+     {
+      "en": "Hungary",
+      "labels": [
+       "Macaristan",
+       "Magyarország",
+       "Unkari",
+       "Węgry",
+       "Ουγγαρία"
+      ]
+     }
+    ],
+    "banned": [
+     "hungarian",
+     "macarca",
+     "macaristan",
+     "magyar",
+     "magyarország",
+     "unkari",
+     "węgierski",
+     "węgry",
+     "ουγγαρία",
+     "ουγγρικά"
+    ]
+   },
+   {
+    "name_en": "Greek",
+    "wikidata": "Q9129",
+    "wikipedia": "https://en.wikipedia.org/wiki/Greek_language",
+    "flores_code": "ell_Grek",
+    "own_code": "el",
+    "names_in_set": [
+     "Greek",
+     "Yunanca",
+     "grecki",
+     "görög",
+     "kreikka",
+     "Ελληνικά"
+    ],
+    "official_in": [
+     {
+      "en": "Greece",
+      "labels": [
+       "Grecja",
+       "Görögország",
+       "Kreikka",
+       "Yunanistan",
+       "Ελλάδα"
+      ]
+     },
+     {
+      "en": "Cyprus",
+      "labels": [
+       "Ciprus",
+       "Cypr",
+       "Kypros",
+       "Kıbrıs",
+       "Κύπρος"
+      ]
+     }
+    ],
+    "banned": [
+     "ciprus",
+     "cypr",
+     "grecja",
+     "grecki",
+     "greek",
+     "görög",
+     "görögország",
+     "kreikka",
+     "kypros",
+     "kıbrıs",
+     "yunanca",
+     "yunanistan",
+     "ελλάδα",
+     "ελληνικά",
+     "κύπρος"
+    ]
+   },
+   {
+    "name_en": "Turkish",
+    "wikidata": "Q256",
+    "wikipedia": "https://en.wikipedia.org/wiki/Turkish_language",
+    "flores_code": "tur_Latn",
+    "own_code": "tr",
+    "names_in_set": [
+     "Turkish",
+     "Türkçe",
+     "turecki",
+     "turkki",
+     "török",
+     "Τουρκικά"
+    ],
+    "official_in": [
+     {
+      "en": "Turkey",
+      "labels": [
+       "Turcja",
+       "Turkki",
+       "Törökország",
+       "Türkiye",
+       "Τουρκία"
+      ]
+     },
+     {
+      "en": "Cyprus",
+      "labels": [
+       "Ciprus",
+       "Cypr",
+       "Kypros",
+       "Kıbrıs",
+       "Κύπρος"
+      ]
+     }
+    ],
+    "banned": [
+     "ciprus",
+     "cypr",
+     "kypros",
+     "kıbrıs",
+     "turcja",
+     "turecki",
+     "turkish",
+     "turkki",
+     "török",
+     "törökország",
+     "türkiye",
+     "türkçe",
+     "κύπρος",
+     "τουρκία",
+     "τουρκικά"
+    ]
+   }
+  ]
+ }
+}
