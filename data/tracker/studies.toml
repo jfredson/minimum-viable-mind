@@ -747,7 +747,7 @@ protections.replicated = { value = false, reason = "Not opened.", source = "raou
 id = "vabba-2025"
 name = "Vagus nerve stimulation and a virtual 'cardiac rubber hand illusion' (a virtual hand flashing in or out of time with one's heartbeat)"
 source = "vabba-2025"
-first_appeared = { date = "2024-08-29", what = "preprint (Authorea), per its Europe PMC record PPR1199496; not opened (verify list: v-seth-vabba-preprint-date)", source = "vabba-2025" }
+first_appeared = { date = "2024-08-29", what = "preprint (Authorea, doi 10.22541/au.172492889.93460113/v1), dated by its Europe PMC record PPR1199496 and by Crossref (checked 2026-12-10); the OSF project osf.io/umrz4 holds only data and code", source = "vabba-2025" }
 data_collected = { when = "not stated; before 2024-08-07", reason = "The paper gives no collection dates (methods searched 2026-11-21); the journal received it on 2024-08-07.", source = "vabba-2025" }
 group = "Critchley group (last author; Brighton and Sussex Medical School, which gave the ethics approval)"
 camps = ["seth"]
@@ -779,7 +779,7 @@ protections.replicated = { value = false, reason = "No replication by another gr
 id = "harrison-2021"
 name = "Brain imaging while people learned to predict when breathing would become hard (7-tesla fMRI)"
 source = "harrison-2021"
-first_appeared = { date = "2021-03-26", what = "preprint (bioRxiv 10.1101/2021.03.24.436881), per its Europe PMC record PPR303322; not opened (verify list: v-seth-harrison-preprint-date)", source = "harrison-2021" }
+first_appeared = { date = "2021-03-26", what = "preprint (bioRxiv 10.1101/2021.03.24.436881), version 1, as bioRxiv's own record dates it (checked 2026-12-10)", source = "harrison-2021" }
 data_collected = { when = "not stated; before 2021-03-26", reason = "The paper gives no collection dates (methods searched 2026-11-21); the data were collected before the preprint appeared. The ethics approval number (BASEC-No. 2017-02330) suggests the study was approved in 2017 or later.", source = "harrison-2021" }
 group = "Stephan group (last author; University of Zurich and ETH Zurich, per the ethics approval and repositories)"
 camps = []
@@ -889,7 +889,7 @@ protections.replicated = { value = false, reason = "Not opened.", source = "thom
 id = "hense-2026"
 name = "Lines forming a face flash in the background while people do a counting task: who notices them, and what the brain does when they are seen"
 source = "hense-2026"
-first_appeared = { date = "2026-10-15", what = "publication (iScience, open access); OpenAlex also lists a submitted version on SSRN (doi 10.2139/ssrn.6642388) whose date was not established", source = "hense-2026" }
+first_appeared = { date = "2026-04-27", what = "submitted version on SSRN (doi 10.2139/ssrn.6642388), as dated by Crossref's record of its registration (read 2026-12-10; the SSRN page itself answered with a robot check). The journal publication (iScience, open access) followed on 2026-10-15", source = "hense-2026" }
 data_collected = { when = "not stated; before 2026-04-12", reason = "The paper gives no collection dates; it was received by the journal on 2026-04-12, so the data were collected before then. Its ethics approval number is from 2019 (2019-049-f-S).", source = "hense-2026" }
 group = "Straube group (last author), University of Münster (the same group as dellert-2025)"
 camps = []

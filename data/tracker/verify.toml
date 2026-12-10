@@ -74,6 +74,7 @@ records = ["sommer-wurtz-2002", "cole-sedgwick-1992", "scoville-milner-1957"]
 statement = "The studies the Working Positions page cites, with their years."
 rests_on = "The page's own citations; the papers were not opened. They move no score, because each predates the prediction."
 to_clear = "Open each and add its full citation and link, as the 'Link what you name' rule asks for anything public."
+progress_2026_12_10 = "Citations found through Europe PMC on 2026-12-10: Scoville WB, Milner B. Loss of recent memory after bilateral hippocampal lesions. J Neurol Neurosurg Psychiatry 20(1):11-21, 1957 (doi 10.1136/jnnp.20.1.11, free at PMC497229). Cole JD, Sedgwick EM. The perceptions of force and of movement in a man without large myelinated sensory afferents below the neck. J Physiol 449:503-515, 1992 (doi 10.1113/jphysiol.1992.sp019099). Sommer MA, Wurtz RH. A pathway in primate brain for internal monitoring of movements. Science 296:1480-1482, 2002 (doi 10.1126/science.1069590). Still to do: the 2004 Sommer and Wurtz paper and Cavanaugh and colleagues 2016, which the study record also names, need the Working Positions page's own citations to identify them. The links then go into the records."
 
 [[entry]]
 id = "v-cogitate-ed-table-1"
@@ -94,6 +95,7 @@ to_clear = "Open the journal version and check the quoted passages."
 # ======================================================================
 # Stage 3, Higher-order theories: drafted 2026-11-21 (first reading, one reader).
 # Verify entries for higher-order theories (stage 3 draft, 2026-11-21).
+progress_2026_12_10 = "Opened 2026-12-10: the Current Biology version (doi 10.1016/j.cub.2025.10.026, open access) at cell.com in the browser pane. None of the six passages quoted from the preprint appears word for word, and the substance has shifted. The journal version adds a Bayesian analysis that gives 'clear evidence for effects in fronto-parietal networks', weaker and more confined than the auditory effects. It says that 'a focal effect in the left middle frontal gyrus anatomically corresponds with a key role of the lateral PFC (especially Brodmann area 46/9) in conscious perception according to GNWT and HOT', and that 'our results provide evidence for a comparatively weak but not against any role of fronto-parietal brain areas in conscious perception'. The preprint's sentences 'Together, these results do not support a key role of the lateral PFC in conscious perception' and 'we expected awareness-related activity in auditory but not fronto-parietal brain areas' are not in the journal text. Still in it: 'a massive, widespread ignition associated with global information broadcasting does not seem to be required', and the strong, extensive auditory effects (STG, STS, MTG). The quotations need replacing with the journal's wording, and the outcome and commitment judgements need reading again against it. That is a matter for John's ruling, because it can move the scores of global workspace theory, integrated information theory, higher-order theories and recurrent processing theory."
 
 [[entry]]
 id = "v-hot-journal-text"
@@ -126,6 +128,7 @@ records = ["out-dellert-hot-pfc-involved", "com-dellert-hot-pfc-involved"]
 statement = "The Dellert et al. result as stated in the bioRxiv preprint; ConTraSt lists the Current Biology version (10.1016/j.cub.2025.10.026)."
 rests_on = "The preprint (2025-05-21). The journal version (2025-11-06) is on cell.com, not tried after cell.com answered other requests with a robot check. Same gap as the pilot's open entry v-dellert-journal."
 to_clear = "Close together with v-dellert-journal: open the journal version and check the quoted passages."
+progress_2026_12_10 = "See v-dellert-journal's progress note of 2026-12-10: the journal version was opened and differs from the preprint, including on the lateral prefrontal cortex."
 
 [[entry]]
 id = "v-mei-original-data"
@@ -141,6 +144,7 @@ to_clear = "Open the 2021 preprint (bioRxiv 10.1101/2021.01.12.426428) and confi
 # resting on a source this session did not open, or opened only in part, or opened
 # through a copy that is not the author's or the journal's own page. Shape as
 # data/tracker/verify.toml.
+progress_2026_12_10 = "bioRxiv's API (read 2026-12-10) gives version 1 as posted 2021-01-14, and its abstract describes 'a within-subject, high-precision fMRI approach', which fits Mei and Soto's 'data from a high-precision fMRI study'. The seven-person count is not yet confirmed: the bioRxiv full text is behind a robot check, and the Nature Human Behaviour version (doi 10.1038/s41562-021-01274-7) needs a sign-in, which John's Nature account would cover."
 
 [[entry]]
 id = "v-rpt-lamme-2010-copy"
@@ -152,7 +156,9 @@ to_clear = "John signs in to Taylor and Francis (tandfonline.com, doi 10.1080/17
 
 [[entry]]
 id = "v-rpt-lamme-2018-copy"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Opened 2026-12-10 at https://pmc.ncbi.nlm.nih.gov/articles/PMC6074090/ in the browser pane. All 13 passages quoted from lamme-2018 in the tracker's records were found word for word on the page, by a script that compared each quotation with the page text."
 records = ["rpt-van", "rpt-no-report-sensory", "rpt-unattended-local", "rpt-ff-unseen", "rpt-feedback-needed", "com-filimonov2022-rpt-van", "com-eiserbeck-rpt-van", "com-eiserbeck-rpt-unattended-local"]
 statement = "The passages quoted from Lamme 2018 (lamme-2018)."
 rests_on = "A copy of the PubMed Central page saved in this session's scratchpad on 2026-11-21 at 07:51 by the session that started this draft. When this drafting session tried PubMed Central and the Royal Society's site directly, both answered with a robot check, which was not bypassed. The pilot opened the same page on 2026-11-20."
@@ -178,6 +184,7 @@ to_clear = "Close together with v-dellert-journal."
 # Stage 3, Anil Seth's living-body view: drafted 2026-11-21 (first reading, one reader).
 # Verify list entries for Anil Seth's living-body view, drafted 2026-11-21. Same
 # shape as data/tracker/verify.toml.
+progress_2026_12_10 = "See v-dellert-journal's progress note of 2026-12-10: the journal version was opened, and the 'we expected' sentence that the commitment reading quotes is not in it."
 
 [[entry]]
 id = "v-seth-journal-text"
@@ -197,7 +204,9 @@ to_clear = "Open the paper on ScienceDirect (John's sign-in), then read it again
 
 [[entry]]
 id = "v-seth-2012-date"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "The Frontiers article page (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2011.00395/full), opened 2026-12-10, reads 'Received 04 November 2011, Accepted 20 December 2011, Published 10 January 2012' and 'Volume 2 - 2011'. The recorded date, 2012-01-10, is the journal's own publication date; the 2011 is the volume's year."
 records = ["seth-2012"]
 statement = "Seth, Suzuki and Critchley's model paper is dated 2012-01-10."
 rests_on = "The Europe PMC full-text record. The article is in the journal's 2011 volume (2:395), so the journal's own publication date may be in 2011."
@@ -312,6 +321,7 @@ records = ["orch-anaesthetic-mt"]
 statement = "No sharper proponents' statement of the anaesthesia test (for example which way a microtubule-stabilising drug should shift anaesthetic sensitivity) was dated before the studies."
 rests_on = "Hameroff 2020 ('Orch OR is the most complete, and most easily falsifiable theory of consciousness', Cognitive Neuroscience) and Hameroff 2006 (Anesthesiology) were not opened: the first answered 403, the second was not fetched."
 to_clear = "Open Hameroff 2020 (https://doi.org/10.1080/17588928.2020.1839037; Unpaywall lists it as free on the publisher's site) and Hameroff 2006 (https://doi.org/10.1097/00000542-200608000-00024). If either fixes a direction, the test wording of orch-anaesthetic-mt is revised by John's dated revision and li-2025 may read as against."
+progress_2026_12_10 = "Hameroff 2020 opened in full on 2026-12-10 at tandfonline.com in the browser pane (received 2020-09-02, published online 2020-11-24). It fixes no direction for a microtubule-stabilising drug's effect on anaesthetic sensitivity in animals. Its stated test is in the laboratory, on tubulin itself: 'If quantum interference in tubulin/microtubules is not found, or if found is not dampened by anesthetics, then Orch (and Orch OR) would be falsified.' Hameroff 2006 is still unread: the Anesthesiology page shows only the abstract, and the full text redirects to it."
 
 [[entry]]
 id = "v-orch-huang-2026"
@@ -382,7 +392,9 @@ to_clear = "John opens https://hal.science/hal-05284068 in a normal browser (fre
 
 [[entry]]
 id = "v-seth-vabba-preprint-date"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Crossref's record of the Authorea preprint (doi 10.22541/au.172492889.93460113/v1, read 2026-12-10) gives it as posted 2024-08-29. The OSF project the paper names (osf.io/umrz4, created 2023-02-19) holds only data and analysis files (neuECG_wide.xlsx, taVNS.R and taVNS_long.xlsx, all added 2024-07-31) and no preprint, read through the OSF API. So 2024-08-29 is the paper's earliest public appearance, as recorded."
 records = ["vabba-2025"]
 statement = "Vabba et al. 2025 first appeared as an Authorea preprint on 2024-08-29."
 rests_on = "The date in the preprint's Europe PMC record (PPR1199496); the preprint itself was not opened. The paper's data statement says a preprint is also on OSF (osf.io/umrz4), whose date was not checked."
@@ -390,7 +402,9 @@ to_clear = "Open the Authorea record and the OSF project and take the earliest d
 
 [[entry]]
 id = "v-seth-harrison-preprint-date"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "bioRxiv's own record (api.biorxiv.org/details/biorxiv/10.1101/2021.03.24.436881, read 2026-12-10) lists version 1 posted 2021-03-26 and version 2 on 2021-09-01. The recorded date stands."
 records = ["harrison-2021"]
 statement = "Harrison et al. 2021 first appeared as a bioRxiv preprint on 2021-03-26."
 rests_on = "The date in the preprint's Europe PMC record (PPR303322); the preprint itself was not opened. OpenAlex's bioRxiv link points to a later version (2021-09-01), so it does not confirm the first-posted date."
@@ -452,7 +466,9 @@ to_clear = "John signs in to ScienceDirect (Elsevier) in the browser pane, or a 
 
 [[entry]]
 id = "v-sm2-hense-preprint-date"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "SSRN's page answered the browser pane with a robot check on 2026-12-10, which was not bypassed. Crossref's record of the SSRN version (doi 10.2139/ssrn.6642388, type 'posted-content') shows that SSRN registered it on 2026-04-27, earlier than the journal publication of 2026-10-15. first_appeared in studies.toml is moved to 2026-04-27 on that record. As the entry said, the change cannot alter the commitment reading, because the prediction dates from 2001."
 records = ["hense-2026", "com-hense-2026-sm-inattentional"]
 statement = "Hense and colleagues (2026) first appeared publicly on 2026-10-15, the journal publication."
 rests_on = "OpenAlex lists a submitted version on SSRN (doi 10.2139/ssrn.6642388) whose date was not established. It cannot change the commitment reading (the prediction dates from 2001), only the study's recorded first appearance."

@@ -44,7 +44,7 @@ refuses them if any rule is broken, and one that computes every number from them
 7. **History.** None yet: everything was first written on 2026-11-20. From the next change on, a
    change to any record adds a `[[revision]]` table to it with the five fields the family uses
    (date, field, old value, new value, why).
-8. **Verify list.** `verify.toml`, one entry per statement, as rule 3.3 asks. Nine are open, one closed.
+8. **Verify list.** `verify.toml`, one entry per statement, as rule 3.3 asks. The number open is counted in `scores.json` (`open_verify_entries`); 46 on 2026-12-10.
 9. **Free notes.** `note` fields. Notes are never sent to the second reader, because some of them
    say what the first reader thought.
 10. **Validator.** `python3 scripts/tracker_scores.py --check`.
