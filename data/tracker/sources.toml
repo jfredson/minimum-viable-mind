@@ -154,11 +154,13 @@ found_through = "contrast"
 
 [[source]]
 id = "hatamimajoumerd-2022"
-citation = "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19), 2022"
-url = "https://doi.org/10.1016/j.cub.2022.07.068"
+citation = "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)"
+url = "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9"
+doi = "10.1016/j.cub.2022.07.068"
 published = "2022-08-17"
-published_source = "Europe PMC record"
-opened = "NOT OPENED. The publisher's page answered with a 'performing security verification' robot check on 2026-11-20, which was not bypassed. No open copy found in Europe PMC."
+published_source = "the article's own history: received 2022-04-21, revised 2022-06-16, accepted 2022-07-26, published 2022-08-17"
+opened = "2026-12-10, the publisher's PDF read in full (16 pages), saved by John from cell.com in his own browser after cell.com showed the browser pane a robot check; text extracted with pypdf, with typographic ligatures ('ﬁ') read as plain letters and line-end hyphens joined. On 2026-11-20 the page had answered with a robot check, which was not bypassed."
+registration = "The paper says: 'All of the experimental methods and main analyses were pre-registered and are available on the Open Science Framework: https://osf.io/8zg6b/'. The OSF project (created 2021-09-20) holds a file OSF_Preregistration_fMRI.pdf uploaded 2021-09-20 and a later OSF_Preregistration_fMRI_3.pdf uploaded 2022-02-22 (read through the OSF API on 2026-12-10). It is not a frozen OSF registration, and neither the paper nor the project says when the data were collected."
 found_through = "contrast"
 
 [[source]]

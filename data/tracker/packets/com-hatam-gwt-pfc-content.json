@@ -1,0 +1,67 @@
+{
+  "packet_id": "com-hatam-gwt-pfc-content",
+  "kind": "commitment",
+  "instructions": "You are one of two independent readers for a public record that scores theories of consciousness. A prediction counts for a study if the theory's proponents fixed it before they could have known the study's result: before the study's registration, for a study registered before its data were collected; before its earliest public appearance (preprint or publication), for any other study; before the data first appeared, for a study reanalysing earlier published data. A paper that states a prediction and tests it in the same paper does not count. When the dates or the commitment are unclear, the study is not counted. Read the passages and the dates, and decide whether the earlier record, by the theory's proponents, commits the theory to the prediction as the study tests it, in time. Decide: BEFORE, NOT-BEFORE, or UNCLEAR. Answer in JSON: {\"verdict\": \"before\"|\"not-before\"|\"unclear\", \"reason\": \"two to four plain sentences\", \"unsure\": true|false, \"unsure_why\": \"...\"}.",
+  "theory": "Global workspace theory",
+  "core_claim": {
+    "quote": "The prefrontal cortex is posited to play a key role in the GNW because of the greater density of neurons thought to be critical for global broadcasting of information, but it is not proposed as the exclusive territory for conscious access.",
+    "source": {
+      "citation": "Mashour GA, Roelfsema P, Changeux J-P, Dehaene S. Conscious processing and the global neuronal workspace hypothesis. Neuron 105(5):776-798, 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770991/",
+      "date": "2020-03-04"
+    }
+  },
+  "prediction": {
+    "statement": "What is consciously seen is represented in prefrontal cortex, so that its content can be decoded there, whether or not the person has to report it or use it in a task.",
+    "stated_by": "the theory's proponents",
+    "first_stated": {
+      "date": "2013-12-29",
+      "passage": "Global information sharing and routing would rely on a set of interconnected high-level cortical regions forming a ‘global workspace’ and involving primarily the dorsolateral prefrontal cortex, but also additional hubs in inferior parietal cortex, mid-temporal cortex, and precuneus",
+      "source": {
+        "citation": "Dehaene S, Charles L, King J-R, Marti S. Toward a computational theory of conscious processing. Current Opinion in Neurobiology 25:76-84, 2014",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5635963/",
+        "date": "2013-12-29"
+      }
+    },
+    "test_for": "Features of a stimulus that the person consciously sees (its category, orientation, identity) can be decoded from prefrontal activity, including when the stimulus or the feature is irrelevant to the task and nothing is reported.",
+    "test_against": "A feature the person consciously sees can be decoded from sensory cortex but not from prefrontal cortex, in a design sensitive enough to find it in prefrontal cortex for other features."
+  },
+  "study": {
+    "name": "Decoding perceptual awareness across the brain with a no-report fMRI masking design",
+    "source": {
+      "citation": "Hatamimajoumerd E, Ratan Murty NA, Pitts M, Cohen MA. Decoding perceptual awareness across the brain with a no-report fMRI masking paradigm. Current Biology 32(19):4139-4149, 2022 (open access, CC BY-NC-ND)",
+      "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01217-9",
+      "date": "2022-08-17"
+    },
+    "first_appeared": "2022-08-17 (publication (no preprint found: OpenAlex lists only the journal and PubMed))",
+    "data_collected": {
+      "when": "not stated; before 2022-04-21",
+      "basis": "The paper gives no scanning dates; it was received by the journal on 2022-04-21. A pre-registration file was uploaded to its OSF project on 2021-09-20, but nothing says whether that came before the scanning."
+    }
+  },
+  "passages": [
+    {
+      "text": "Global information sharing and routing would rely on a set of interconnected high-level cortical regions forming a ‘global workspace’ and involving primarily the dorsolateral prefrontal cortex",
+      "source": {
+        "citation": "Dehaene S, Charles L, King J-R, Marti S. Toward a computational theory of conscious processing. Current Opinion in Neurobiology 25:76-84, 2014",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5635963/",
+        "date": "2013-12-29"
+      }
+    },
+    {
+      "text": "The predictions of both theories pertain to the true NCC, and should accordingly hold true regardless of the subjects’ task.",
+      "source": {
+        "citation": "Melloni L, Mudrik L, Pitts M, et al. Preregistration file v1, January 2019: Accelerating research on consciousness: an adversarial collaboration to test contradictory predictions of global neuronal workspace and integrated information theory. OSF project mbcfy, component wz8mj",
+        "url": "https://osf.io/wz8mj/",
+        "date": "2019-01-16"
+      }
+    }
+  ],
+  "dates": {
+    "statement": "2013-12-29 (dehaene-2014); 2019-01-16 (cogitate-prereg-v1)",
+    "study_first_appeared": "2022-08-17 (publication; no preprint found)",
+    "registration": "a pre-registration file on OSF project 8zg6b, uploaded 2021-09-20 and revised 2022-02-22; not frozen, and not shown to precede the data",
+    "data_collected": "not stated; before 2022-04-21 (received)"
+  },
+  "this_reading_is": "the second reading"
+}

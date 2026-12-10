@@ -105,16 +105,18 @@ protections.replicated = { value = false, reason = "Not assessed.", source = "co
 id = "hatamimajoumerd-2022"
 name = "Decoding perceptual awareness across the brain with a no-report fMRI masking design"
 source = "hatamimajoumerd-2022"
-first_appeared = { date = "2022-08-17", what = "publication (an earlier preprint, if any, not found)", source = "hatamimajoumerd-2022" }
-group = "Cohen group (last author, per Europe PMC)"
+first_appeared = { date = "2022-08-17", what = "publication (no preprint found: OpenAlex lists only the journal and PubMed)", source = "hatamimajoumerd-2022" }
+data_collected = { when = "not stated; before 2022-04-21", reason = "The paper gives no scanning dates; it was received by the journal on 2022-04-21. A pre-registration file was uploaded to its OSF project on 2021-09-20, but nothing says whether that came before the scanning.", source = "hatamimajoumerd-2022" }
+group = "Cohen group (Michael A. Cohen, last and corresponding author)"
 camps = []
+camps_reason = "No author is a proponent named in the records for any listed theory. Michael Pitts is a co-author of the Cogitate registration (cogitate-prereg-v1), an adversarial collaboration that both theories' proponents signed; he is there as one of its organisers, not as a proponent of either theory, as the Cogitate study's own record treats its organisers (camps = [])."
 found_through = "contrast"
-opened = false
-not_counted_reason = "Not opened: the publisher answered with a robot check, which was not bypassed, and no open copy was found. No judgement is made on it. John could open it in the browser pane; it would be read against gwt-pfc-content and iit-posterior."
-protections.registered = { value = false, reason = "Not opened.", source = "hatamimajoumerd-2022" }
-protections.outside_camp = { value = false, reason = "Not opened.", source = "hatamimajoumerd-2022" }
-protections.rival_agreed = { value = false, reason = "Not opened.", source = "hatamimajoumerd-2022" }
-protections.replicated = { value = false, reason = "Not opened.", source = "hatamimajoumerd-2022" }
+opened = true
+bears_on = ["gwt-pfc-content", "iit-posterior"]
+protections.registered = { value = false, reason = "The paper says its methods and main analyses were pre-registered, and the OSF project holds a pre-registration file uploaded 2021-09-20. But it is a file on a project, revised 2022-02-22, not a frozen registration, and nothing shows it came before the data were collected. Cogitate's protection rests on files 'frozen prior to the commencement of data acquisition'; this one cannot be shown to meet that.", source = "hatamimajoumerd-2022" }
+protections.outside_camp = { value = true, reason = "Not run by any listed theory's proponents (see camps_reason).", source = "hatamimajoumerd-2022" }
+protections.rival_agreed = { value = false, reason = "No rival camps agreed in advance what would count for or against each side.", source = "hatamimajoumerd-2022" }
+protections.replicated = { value = false, reason = "No later repeat by another group found.", source = "hatamimajoumerd-2022" }
 
 # ------------------------------------------ studies the Working Positions page cites
 # Recorded from the page's own citations only; the papers themselves were not opened,
