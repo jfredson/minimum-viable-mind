@@ -1,0 +1,93 @@
+{
+  "packet_id": "out2-dellert-gwt-ignition",
+  "kind": "outcome",
+  "instructions": "You are one of two independent readers for a public record that scores theories of consciousness. Read the prediction, the wording of what would count for and against it, and the passages from the study. Decide whether this study's result is FOR the prediction, AGAINST it, or MIXED (parts for and parts against, or a result that cannot tell the two apart). Judge only from the material given; if you rely on anything else, say what. Answer in JSON: {\"verdict\": \"for\"|\"against\"|\"mixed\", \"reason\": \"two to four plain sentences\", \"unsure\": true|false, \"unsure_why\": \"what would change your answer, or empty\"}.",
+  "theory": "Global workspace theory",
+  "core_claim": {
+    "quote": "Ignition is characterized by the sudden, coherent, and exclusive activation of a subset of workspace neurons coding for the current conscious content, with the remainder of the workspace neurons being inhibited.",
+    "source": {
+      "citation": "Mashour GA, Roelfsema P, Changeux J-P, Dehaene S. Conscious processing and the global neuronal workspace hypothesis. Neuron 105(5):776-798, 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770991/",
+      "date": "2020-03-04"
+    }
+  },
+  "prediction": {
+    "statement": "When a stimulus becomes conscious, activity rises suddenly and late (about 250 to 300 ms after it appears) and spreads to prefrontal and parietal cortex; stimuli that stay unconscious do not do this. It holds whatever the sense, and whether or not the stimulus is reported.",
+    "stated_by": "the theory's proponents",
+    "first_stated": {
+      "date": "2013-12-29",
+      "passage": "conscious access is often characterized by a late non-linear amplification of activation which invades a distributed set of parietal, prefrontal and cingulate areas",
+      "source": {
+        "citation": "Dehaene S, Charles L, King J-R, Marti S. Toward a computational theory of conscious processing. Current Opinion in Neurobiology 25:76-84, 2014",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5635963/",
+        "date": "2013-12-29"
+      }
+    },
+    "test_for": "Comparing physically identical stimuli that are and are not consciously perceived, the perceived ones produce a late (after about 250 ms), sudden increase of activity in prefrontal and parietal cortex, also when no report is required; or, where every stimulus is seen, each new percept produces such a response in prefrontal cortex.",
+    "test_against": "In a design that removes the need to report, awareness-related differences are confined to sensory cortex, with no reliable prefrontal or parietal increase."
+  },
+  "study": {
+    "name": "Auditory awareness without report, measured with fMRI (inattentional deafness)",
+    "source": {
+      "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+      "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+      "date": "2025-05-21"
+    },
+    "first_appeared": "2025-05-21 (preprint (bioRxiv))",
+    "data_collected": {
+      "when": "not stated; before 2025-05-21",
+      "basis": "The preprint gives no collection dates (methods searched 2026-11-20); the data were collected before the preprint appeared."
+    }
+  },
+  "passages": [
+    {
+      "text": "Auditory awareness was associated with strong, extensive, significant activation in secondary auditory regions (STG, STS, MTG).",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    },
+    {
+      "text": "In comparison, activation in the insula, the inferior, middle, and superior frontal gyrus, as well as the precuneus, was weaker, more spatially confined, and only detected in the Bayesian analysis.",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    },
+    {
+      "text": "Indeed, our Bayesian analysis of awareness effects in the absence of task relevance supported the frequentist findings of the strong, extensive activation in bilateral secondary auditory brain areas (STG, STS, and MTG) discussed above, but also provided clear evidence for effects in fronto-parietal networks, even though these activations were comparatively weaker and spatially more restricted.",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    },
+    {
+      "text": "Thus, while these areas may play a role in auditory consciousness, a massive, widespread ignition associated with global information broadcasting does not seem to be required.",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    },
+    {
+      "text": "Whereas the location of these effects is compatible with information broadcasting in a global workspace, their strength does not correspond to its assumed large-scale ignition.",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    },
+    {
+      "text": "We want to emphasize that our results provide evidence for a comparatively weak but not against any role of fronto-parietal brain areas in conscious perception, and conclusions should be made with caution.",
+      "source": {
+        "citation": "Dellert T, Balster H, Schlossmacher I, Bruchmann M, Moeck R, Straube T. Neural correlates of consciousness in an auditory no-report fMRI study. bioRxiv 2025.05.16.654468; published in Current Biology, 2025 (10.1016/j.cub.2025.10.026)",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01334-X",
+        "date": "2025-05-21"
+      }
+    }
+  ],
+  "this_reading_is": "the second reading"
+}

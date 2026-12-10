@@ -149,3 +149,27 @@ The 24 checks:
 
 One more check (v-seth-preprint-v1) needs no action unless a study from the second half of 2024 turns up
 that tests Seth's two living-body predictions. A ruling could close it on those terms.
+
+## Later the same day: John's rulings, and what they did
+
+John answered both proposals on 2026-12-10: "Yes to both proposals, go ahead".
+
+**The Dellert study.**
+- Four new judgement records quote the journal text: `out2-dellert-gwt-ignition`, `out2-dellert-iit-posterior`,
+  `out2-dellert-hot-pfc-involved` and `com2-dellert-rpt-no-report-sensory`.
+- Each replaces its earlier record for scoring, through a "superseded" entry in `rulings.toml`. The earlier
+  records stay in the file as they were.
+- The first readings were made by fresh agents given only the packet. The second readings are by
+  Gemini, under a $1 ceiling written into the spending record before the first call.
+- The source record now points at the journal version, and its opened note says when the quoting
+  changed.
+
+**The 24 subscription checks.**
+- 21 are closed by narrowing each statement to what was opened. The earlier wording is kept beside the
+  new one as `statement_before_2026_12_10`.
+- The quoted sources whose journal text was not read (Seth 2025, Lamme 2010 and Eiserbeck 2022) now
+  name, in their citations, the copy the quotations come from. Martin 2023's citation already did.
+- Of the three that could move a score, Hatamimajoumerd 2022 turned out to be open access on
+  cell.com. It needs no author request, only its two readings, which wait on John's go for the small
+  spend. The other two (Liu 2026, and Lau and Rosenthal 2011) are requests to their authors, drafted
+  for John to send.

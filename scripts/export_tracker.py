@@ -316,6 +316,11 @@ def main(argv=None) -> int:
                 continue
             s = studies[j["study"]]
             o, ost = ts.settle(j, MODE)
+            if ost == "superseded":
+                # A record replaced by a later one for the same study and prediction (for
+                # example the Dellert judgements put again with the journal text, 2026-12-10);
+                # the replacing record is listed instead, as in tracker_scores.py.
+                continue
             cverdict, cst = com.get((pid, s["id"]), (None, "unread"))
             c = counted_by.get((pid, s["id"]))
             if c:

@@ -3298,3 +3298,114 @@ reason = "The theory's 2014 statement says it adopts the Diósi–Penrose scheme
 unsure = true
 unsure_why = "The study passages do not say which range of the cutoff its limits exclude, so I cannot tell from them whether the nuclear-scale value the theory prefers is the one tested or ruled out. One point comes from my own background knowledge and not from the passages: Penrose has at times set his version apart from Diósi's version, which needs a cutoff parameter. If the record treats those as two versions of the model, the answer could be no. The passages do not show such a difference."
 blind_note = "A fresh agent given only the packet, with no file or web access and no earlier reading."
+
+# ===================================================== added 2026-12-10, John's ruling
+# John (2026-12-10, "Yes to both proposals, go ahead"): the Dellert study is quoted from its
+# Current Biology version (opened 2026-12-10), which differs from the preprint the earlier
+# records quoted, and its four judgements are read again by both readers. Each record below
+# replaces the earlier one for scoring (see rulings.toml). Reference numbers set as superscripts
+# in the journal text are left out of the quotations. The first reading of each is by a fresh
+# agent given only the packet, with no file or web access and no earlier reading.
+
+[[judgement]]
+id = "out2-dellert-gwt-ignition"
+kind = "outcome"
+prediction = "gwt-ignition"
+study = "dellert-2025"
+replaces = "out-dellert-gwt-ignition"
+passages = [
+  { source = "dellert-2025", text = "Auditory awareness was associated with strong, extensive, significant activation in secondary auditory regions (STG, STS, MTG)." },
+  { source = "dellert-2025", text = "In comparison, activation in the insula, the inferior, middle, and superior frontal gyrus, as well as the precuneus, was weaker, more spatially confined, and only detected in the Bayesian analysis." },
+  { source = "dellert-2025", text = "Indeed, our Bayesian analysis of awareness effects in the absence of task relevance supported the frequentist findings of the strong, extensive activation in bilateral secondary auditory brain areas (STG, STS, and MTG) discussed above, but also provided clear evidence for effects in fronto-parietal networks, even though these activations were comparatively weaker and spatially more restricted." },
+  { source = "dellert-2025", text = "Thus, while these areas may play a role in auditory consciousness, a massive, widespread ignition associated with global information broadcasting does not seem to be required." },
+  { source = "dellert-2025", text = "Whereas the location of these effects is compatible with information broadcasting in a global workspace, their strength does not correspond to its assumed large-scale ignition." },
+  { source = "dellert-2025", text = "We want to emphasize that our results provide evidence for a comparatively weak but not against any role of fronto-parietal brain areas in conscious perception, and conclusions should be made with caution." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "mixed"
+reason = "In this design, where the sounds did not need to be reported, awareness went with strong, widespread activation in the brain's auditory areas, and only weaker, more limited activation in frontal and parietal areas, which appeared in the Bayesian analysis alone. That frontal and parietal activity is not what the wording for 'against' requires, because the authors say the Bayesian analysis gave clear evidence for it. Yet it is not the large-scale ignition the prediction describes, and the authors conclude that massive, widespread ignition does not seem to be required. Because fMRI is too slow to show whether the rise came late (after about 250 ms) and suddenly, the timing part of the prediction cannot be checked here."
+unsure = true
+unsure_why = "If the prediction only asks for some reliable prefrontal or parietal increase without report, the result leans 'for'. If it needs ignition that is strong and widespread, the result leans 'against'. The verdict depends on how much weight the word 'sudden' and the size of the effect carry in the wording for 'for'."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out2-dellert-iit-posterior"
+kind = "outcome"
+prediction = "iit-posterior"
+study = "dellert-2025"
+replaces = "out-dellert-iit-posterior"
+passages = [
+  { source = "dellert-2025", text = "Auditory awareness was associated with strong, extensive, significant activation in secondary auditory regions (STG, STS, MTG)." },
+  { source = "dellert-2025", text = "In comparison, activation in the insula, the inferior, middle, and superior frontal gyrus, as well as the precuneus, was weaker, more spatially confined, and only detected in the Bayesian analysis." },
+  { source = "dellert-2025", text = "Indeed, our Bayesian analysis of awareness effects in the absence of task relevance supported the frequentist findings of the strong, extensive activation in bilateral secondary auditory brain areas (STG, STS, and MTG) discussed above, but also provided clear evidence for effects in fronto-parietal networks, even though these activations were comparatively weaker and spatially more restricted." },
+  { source = "dellert-2025", text = "Moreover, a focal effect in the left middle frontal gyrus anatomically corresponds with a key role of the lateral PFC (especially Brodmann area 46/9) in conscious perception according to GNWT and HOT." },
+  { source = "dellert-2025", text = "We want to emphasize that our results provide evidence for a comparatively weak but not against any role of fronto-parietal brain areas in conscious perception, and conclusions should be made with caution." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "mixed"
+reason = "Without any report from participants, auditory awareness came with strong, widespread activity in secondary auditory areas of the temporal cortex, which is part of the posterior region the prediction names, and that part is for it. The study also found awareness-related activity in frontal and parietal areas, including a focal effect in the left middle frontal gyrus of the prefrontal cortex, although this was weaker, more confined, and seen only in the Bayesian analysis. The study measured activation and did not test whether prefrontal cortex adds information beyond the posterior regions, so neither the 'for' wording nor the 'against' wording is met cleanly. The authors themselves say the result supports a weak role for frontal areas, not the absence of one."
+unsure = true
+unsure_why = "If the record reads any reliable prefrontal awareness activity without report as prefrontal cortex adding information, the verdict would lean against. If it counts only decoding or necessity tests, the weak frontal activation would not count against, and the strong posterior result would make it lean for."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out2-dellert-hot-pfc-involved"
+kind = "outcome"
+prediction = "hot-pfc-involved"
+study = "dellert-2025"
+replaces = "out-dellert-hot-pfc-involved"
+passages = [
+  { source = "dellert-2025", text = "Auditory awareness was associated with strong, extensive, significant activation in secondary auditory regions (STG, STS, MTG)." },
+  { source = "dellert-2025", text = "While awareness-related activation was also observed in fronto-parietal regions, it was comparatively weaker, more spatially confined, and only detected in a liberal Bayesian analysis." },
+  { source = "dellert-2025", text = "While the bilateral insula and inferior frontal gyrus, as well as the left middle and superior frontal gyrus and inferior frontal junction, showed significant stimulus effects in the aware but not in the unaware group, the awareness contrast did not reveal significant effects in these areas." },
+  { source = "dellert-2025", text = "This was partially because sub-threshold frontal activity occurred even during unaware processing, canceling out corresponding effects in the NCC contrast." },
+  { source = "dellert-2025", text = "Indeed, our Bayesian analysis of awareness effects in the absence of task relevance supported the frequentist findings of the strong, extensive activation in bilateral secondary auditory brain areas (STG, STS, and MTG) discussed above, but also provided clear evidence for effects in fronto-parietal networks, even though these activations were comparatively weaker and spatially more restricted." },
+  { source = "dellert-2025", text = "Moreover, a focal effect in the left middle frontal gyrus anatomically corresponds with a key role of the lateral PFC (especially Brodmann area 46/9) in conscious perception according to GNWT and HOT." },
+  { source = "dellert-2025", text = "We want to emphasize that our results provide evidence for a comparatively weak but not against any role of fronto-parietal brain areas in conscious perception, and conclusions should be made with caution." },
+  { source = "brown-lau-ledoux-2019", text = "But it is a mistake to generalize from these null findings, because studies using more sensitive methods showed clear involvement of higher-order mechanisms, even when the subjects were not required to report about the stimuli [71-73]." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "mixed"
+reason = "The study found strong awareness-related activity in auditory cortex. Frontal and parietal awareness effects, including a small spot in the left middle frontal gyrus, showed up only in a lenient Bayesian analysis, and the standard awareness contrast found no significant frontal effect, partly because frontal activity also appeared when the sounds were not perceived. That is not the clean prefrontal difference the 'for' wording asks for. It is not the 'against' result either, because awareness differences were not confined to sensory cortex and the authors say their data do not argue against a frontal role. The study also measured overall activation, not the information prefrontal cortex carries or its interaction with sensory cortex, which is what the prediction names."
+unsure = true
+unsure_why = "If the record counts any reliable Bayesian evidence for prefrontal awareness effects without report as enough, this would lean 'for', though weakly. A multivariate or connectivity analysis showing prefrontal information about perceived sounds, or showing none by a method sensitive enough to find it, would settle it."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "com2-dellert-rpt-no-report-sensory"
+kind = "commitment"
+prediction = "rpt-no-report-sensory"
+study = "dellert-2025"
+replaces = "com-dellert-rpt-no-report-sensory"
+passages = [
+  { source = "lamme-2010", text = "This paper is about seeing." },
+  { source = "lamme-2018", text = "Adding more widespread recurrent interactions—including fronto-parietal activation—may give you the ability to cognitively manipulate and report the conscious visual percept, but this is not explaining the unconscious/conscious transition itself [60]." },
+  { source = "dellert-2025", text = "In contrast, the recurrent processing theory (RPT) argues that localized re-entrant activity within sensory cortices is sufficient to give rise to consciousness." },
+]
+dates = { statement = "2010-08-18 (lamme-2010); 2018-07-30 (lamme-2018)", study_first_appeared = "2025-05-21 (bioRxiv preprint; not registered)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "unclear"
+reason = "The dates are not in doubt. The 2010 and 2018 statements by the theory's proponent come years before the study's preprint of 2025-05-21. What is in doubt is whether those statements commit the theory to this test. Both earlier passages are about vision only: the 2010 paper says it is about seeing, and the 2018 passage speaks of the conscious visual percept. The study tests hearing, and the only passage that states the theory in general sensory terms comes from the study's own authors, not from the theory's proponents."
+unsure = true
+unsure_why = "A second reader could fairly treat recurrent processing theory as a general claim about all sensory cortex, since it is often described that way. On that reading the vision-only wording would be incidental, and the verdict would be BEFORE. Nothing in the material shows the proponents themselves extending the claim to hearing before the study appeared."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
