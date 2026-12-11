@@ -6,11 +6,11 @@ import { data } from '../lib/project';
 import { prose } from '../lib/prose';
 ---
 
-<Base title="The ladder · Minimum Viable Mind" description="The eight stages of the build programme, what each has delivered, what remains, and which account of consciousness it adjudicates.">
+<Base title="The ladder · Minimum Viable Mind" description="The eight stages of the project, what each has delivered, what remains, and which account of consciousness each one tests.">
   <section class="hero">
     <p class="eyebrow">The ladder</p>
     <h1>One component at a time</h1>
-    <p class="lede">A metric registered before the scaffold runs. Keep what moves the metric, kill what doesn't. The subtraction is the science. Stages are ordered so each one's instruments are reusable by the next; the early stages test current systems, the later ones build what is missing.</p>
+    <p class="lede">The ladder is the project's eight stages, in order. Before any piece is built and run, the measure it will be judged by, and what would count as failure, are written down and fixed in advance; the project calls this registering the test. A piece that moves the measure is kept, and one that doesn't is dropped, because taking pieces out and seeing what breaks is how the project learns. The stages are ordered so that each one's measuring tools can be reused by the next: the early stages test AI systems that exist now, and the later ones build what those systems lack.</p>
   </section>
 
   <section class="section">
@@ -21,7 +21,7 @@ import { prose } from '../lib/prose';
             <p class="eyebrow">Stage {s.id}</p>
             <h2 class="stage-name">{s.name}</h2>
           </div>
-          <div class="stage-status"><Status value={s.status} /><Meter value={s.progress} caption={`${s.progress}% of the deliverable exists`} small /></div>
+          <div class="stage-status"><Status value={s.status} /><Meter value={s.progress} caption={`${s.progress}% of what the stage set out to deliver exists`} small /></div>
         </header>
         <p class="prose"><Fragment set:html={prose(s.one_line)} /></p>
         <div class="stage-cols">
@@ -34,7 +34,7 @@ import { prose } from '../lib/prose';
             {s.remaining.length ? <ul class="plain">{s.remaining.map((d) => <li set:html={prose(d)} />)}</ul> : <p class="dim">Nothing. The stage is closed.</p>}
           </div>
         </div>
-        <p class="adjudicates"><span class="kicker-inline">Adjudicates</span> <Fragment set:html={prose(s.adjudicates)} /></p>
+        <p class="adjudicates"><span class="kicker-inline">What it tests</span> <Fragment set:html={prose(s.adjudicates)} /></p>
       </article>
     ))}
   </section>
@@ -42,8 +42,8 @@ import { prose } from '../lib/prose';
   <section class="section">
     <div class="callout">
       <p class="kicker" style="margin-top:0">Standing limits, carried into every stage</p>
-      <p class="prose" style="margin:0 0 8px">Mutual opacity bounds every positive result at "non-zero on the gradient". No behavioural or interpretability result closes the gap between structure and inner life; these experiments are informative about which structures are present, which is decidable, not about the metaphysics, which is not.</p>
-      <p class="prose" style="margin:0">Depth is not safe. The properties that make a system worth calling a mind are the ones that make it hard to correct. No depth stage runs without its corrigibility check committed first (<Fragment set:html={prose('spec/corrigibility-commitments.md')} />, version 1.1).</p>
+      <p class="prose" style="margin:0 0 8px">No one can see directly into another mind's experience, from either side, a limit The Calibration Problem calls mutual opacity. So the most a positive result here can say is that a system sits somewhere above zero on the scale ("non-zero on the gradient"), never that it is conscious. No result from behaviour, or from looking inside a model, closes the gap between how a system is built and whether it has an inner life. These experiments can show which structures are present, which can be settled; they cannot show whether those structures are experience, which cannot.</p>
+      <p class="prose" style="margin:0">A deeper mind is not a safer one: the properties that make a system worth calling a mind are the ones that make it hard to correct. So no stage that builds depth runs until its check that the system stays open to correction (its corrigibility check) has been written down and fixed (<Fragment set:html={prose('spec/corrigibility-commitments.md')} />, version 1.1).</p>
     </div>
   </section>
 </Base>

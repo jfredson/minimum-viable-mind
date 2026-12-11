@@ -12,7 +12,7 @@ kind = 1
 item = "2"
 field = "stages[3].delivered[2]"
 pages = ["ladder/index.html"]
-text = "Wager W1 (sycophancy reproduces) splits by family: fires for Gemini, loses for both Claude models."
+text = "Prediction W1, that the known habit of telling people what they want to hear (sycophancy) shows up again, splits by maker: it held for Gemini and failed for both Claude models."
 
 [[sentence]]
 kind = 1
@@ -68,7 +68,7 @@ kind = 2
 item = "13"
 field = "site/src/pages/spend.astro"
 pages = ["spend/index.html"]
-text = "Source of truth: the compute ledger , reconciled against RunPod's own billing at each phase boundary."
+text = "The figures come from the compute ledger , checked against RunPod's own billing at the end of each phase of the work."
 
 [[sentence]]
 kind = 2

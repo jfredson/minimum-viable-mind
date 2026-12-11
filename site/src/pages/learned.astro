@@ -8,18 +8,18 @@ const findings = [...data.findings].sort((a, b) => (a.date < b.date ? 1 : a.date
 const stageName = (id: string) => data.stages.find((s) => s.id === id)?.name ?? '';
 ---
 
-<Base title="What we have learned · Minimum Viable Mind" description="Registered results, diagnostics ruled for the record, and the process lessons that changed how the work runs.">
+<Base title="What we have learned · Minimum Viable Mind" description="The results of tests fixed in advance, the checks recorded alongside them, and the lessons that changed how the work runs.">
   <section class="hero">
     <p class="eyebrow">Learned</p>
     <h1>What the instruments have said so far</h1>
-    <p class="lede">Registered results and diagnostics ruled for the record, newest first, each with what it found and what it changed. Nulls are findings here; the project is built so that every outcome is worth having.</p>
+    <p class="lede">What the project's tests have found, newest first, each with what it found and what it changed. A registered result comes from a test whose measure and failure condition were written down and fixed before it ran; a diagnostic is a check made along the way and entered in the record by a decision; a process lesson changed how the work runs. A test that finds nothing still counts as a finding here, because the project is built so that every outcome is worth having.</p>
   </section>
 
   <section class="section">
     <div class="summary-row">
       <div><div class="stat">{data.derived.counts.findings}</div><div class="stat-label">findings on record</div></div>
-      <div><div class="stat">{data.derived.counts.findings_by_kind.registered ?? 0}</div><div class="stat-label">registered results</div></div>
-      <div><div class="stat">{data.derived.counts.findings_by_kind.process ?? 0}</div><div class="stat-label">process lessons</div></div>
+      <div><div class="stat">{data.derived.counts.findings_by_kind.registered ?? 0}</div><div class="stat-label">results of tests fixed in advance</div></div>
+      <div><div class="stat">{data.derived.counts.findings_by_kind.process ?? 0}</div><div class="stat-label">lessons about how the work runs</div></div>
     </div>
   </section>
 
@@ -41,7 +41,7 @@ const stageName = (id: string) => data.stages.find((s) => s.id === id)?.name ?? 
   <section class="section">
     <div class="callout">
       <p class="kicker" style="margin-top:0">The arc in one paragraph</p>
-      <p class="prose" style="margin:0">Instruments that can lose can be built, and they show where a test could not decide: the first registered removal test gave an ambiguous result, because its data do not separate routing from a centre, and the self-report was never subtracted. Alignment training moves the policy, not the geometry. Under pressure, frontier models mask rather than capitulate. An installed self-register in a purpose-built model turned out to be a mural, so the centre has to be acquired; an acquired one is learnable, ownership-specific and replicated, and not yet localised. "A structural signature of self-indexing" was struck on 2026-09-20; what can be said is that the ownership input is load-bearing on three seeds and the matched contrast could not be run. Nothing here claims a conscious machine.</p>
+      <p class="prose" style="margin:0">Instruments that can lose can be built, and they show where a test could not decide: the first registered removal test gave an ambiguous result, because its data do not separate routing from a centre, and the self-report was never subtracted. The training that teaches a model to behave well changes what it does, not how its internal picture of itself is laid out. Under pressure, the leading AI models hide what they hold rather than give it up. A part built into a small purpose-made model to hold 'this is me' turned out to be a mural, a picture of a self that did no work, so a centre, if there is one, has to be learned. A learned one turned out to be learnable, about which actions are the model's own, and repeatable across training runs, but it has not yet been found at any one place inside the model. The claim of "a structural signature of self-indexing" was withdrawn on 2026-09-20. What can be said is that the model depended on the input telling it which actions are its own, in three separate training runs, and that the matched comparison that would have shown more could not be run. Nothing here claims a conscious machine.</p>
     </div>
   </section>
 </Base>
