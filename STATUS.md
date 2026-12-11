@@ -16,6 +16,28 @@ of 2026-12-21 — while the weekend roadmap (`docs/weekend-roadmap-2026-09-24.md
 only a schedule laid over that dated line and gives way to it wherever the two
 disagree.
 
+## WHERE THINGS STAND 2026-12-11 — the spending record runs to today: about $447 to $466 across every vendor
+
+*Written 2026-12-11 by the working session that brought the spending record up to date, on branch
+`claude/spending-record-55726f` (not merged). Nothing was spent and no paid call was made.*
+
+- **The total.** `docs/spending-record.md` now runs from 2026-07-12 to 2026-12-11: about $446.76 to
+  $466.36 traced, of which about $415.11 is billed or measured. Since 2026-10-24 it adds $20.40 on
+  RunPod (the balance, read with `runpodctl me` on 2026-12-11, fell from $65.62 to $45.22: the loop
+  removal test's five runs, about $8.91, and about $11.49 of storage) and $6.93 on Google (every call
+  to Gemini as the theories tracker's second reader, 2026-11-20 to 2026-12-10, from the token counts
+  in the answer files). No Anthropic or OpenAI spend since 2026-10-19.
+- **Fixed on the way.** Six Gemini rows had been filed in the rented-machine table; they are in the
+  Google table now. The site's spend line counted the $0.77 machine of 2026-10-24 twice; it now
+  gives the total. `data/project.toml` (`[spend]`, a timeline row) and the headline file follow.
+- **Still untraced, not counted.** The third Anthropic top-up of 2026-08-02, experiment 1's API calls
+  of July, one Gemini call of 2026-12-10 that timed out (at most about $0.17), and RunPod's billing
+  history, which this Mac could not reach, to confirm no top-up since 2026-08-16. The true Gemini bill
+  for October to December is on Google's console. The storage volume's standing charge (about
+  $0.31 a day now) still has no go.
+- **Next.** A line-by-line check of the total by a session that did not build it, as the roadmap
+  step requires.
+
 ## WHERE THINGS STAND 2026-11-21 — all ten entries on the theories tracker are scored, with the weekly reading's waiting count; the site is built on its own branch and waits on an independent check
 
 *Written 2026-11-21 by the site's working session, at the master session's request, on branch
@@ -366,7 +388,8 @@ vendor at about $281 to $300, when the ledger read about $181. From the
 record as it stands, the programme's spend across every vendor is roughly
 $335 to $360 *(corrected 2026-10-25: the completed spending record,
 `docs/spending-record.md`, puts it at about $419 to $439 from 2026-07-12 to
-2026-10-24, with a few earlier API calls untraced and not counted; the table
+2026-10-24, with a few earlier API calls untraced and not counted, and at
+about $447 to $466 to 2026-12-11 since it was brought up to date; the table
 below missed the rented machines before the ledger opened, $42.85, and
 storage with no ledger row)*:
 
