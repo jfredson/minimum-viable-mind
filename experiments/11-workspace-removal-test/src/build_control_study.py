@@ -9,6 +9,10 @@ and words for each step of the chain. This script opens each page (the plain tex
 the date recorded) and keeps the first sentence that holds all the named words. A step with no such sentence is
 reported, and the item is not used until a sentence is found: nothing rests on memory.
 
+Continents are named as in the new items (Oceania, not Australia), so the control uses one list throughout.
+The Space Needle item's "intermediate" is the study's own field ("Seattle"); the middle fact is the state,
+Washington, which the item does not name either.
+
 Three items are left out because their right answer is contested, which section 8 forbids:
 - super-populous-capital: since 2023 the most populous country is India, not China;
 - christmas-season: Christmas falls in summer in the southern hemisphere, and the item names no hemisphere;
@@ -30,17 +34,17 @@ NUM = "Answer with the number only."
 # name: (answer as scored, four wrong, answer instruction, [(page, [words in one sentence]), ...])
 ITEMS = {
     "amazon-language": ("Portuguese", ["Spanish", "French", "Italian", "English"], WORD,
-                        [("Amazon River", ["Brazil", "Atlantic"]), ("Brazil", ["Portuguese"])]),
+                        [("Amazon River", ["across Brazil to the Atlantic"]), ("Brazil", ["Portuguese"])]),
     "atomic-80-state": ("liquid", ["solid", "gas", "plasma", "crystal"], WORD,
                         [("Mercury (element)", ["80"]), ("Mercury (element)", ["liquid"])]),
     "basketball-players": ("5", ["6", "7", "9", "11"], NUM,
                            [("Basketball", ["Springfield"]), ("Basketball", ["five"])]),
     "birthstone-emerald-month": ("5", ["4", "6", "7", "8"], NUM,
-                                 [("Birthstone", ["May", "Emerald"])]),
+                                 [("Emerald", ["birthstone for May"])]),
     "chem-atmosphere-Z": ("7", ["6", "8", "9", "10"], NUM,
                           [("Atmosphere of Earth", ["78", "nitrogen"]), ("Nitrogen", ["atomic number 7"])]),
     "chem-bones-Z": ("20", ["12", "30", "56", "82"], NUM,
-                     [("Bone", ["mainly calcium"]), ("Calcium", ["atomic number 20"])]),
+                     [("Calcium", ["most abundant metal", "human body"]), ("Bone", ["mainly calcium"]), ("Calcium", ["atomic number 20"])]),
     "chem-organic-Z": ("6", ["5", "7", "8", "14"], NUM,
                        [("Organic compound", ["carbon"]), ("Carbon", ["atomic number 6"])]),
     "chem-photosynthesis-Z": ("8", ["1", "2", "6", "7"], NUM,
@@ -65,7 +69,7 @@ ITEMS = {
                       [("March", ["Mars"]), ("Mars (mythology)", ["war"])]),
     "osu-rival-mascot": ("wolverine", ["badger", "tiger", "bear", "eagle"], WORD,
                          [("Michigan–Ohio State football rivalry", ["Michigan"]), ("Wolverine", ["University of Michigan", "mascot"])]),
-    "paper-continent": ("Asia", ["Europe", "Africa", "Australia", "Antarctica"], WORD,
+    "paper-continent": ("Asia", ["Europe", "Africa", "Oceania", "Antarctica"], WORD,
                         [("Paper", ["China"]), ("China", ["Asia"])]),
     "planet-3-moons": ("1", ["0", "2", "3", "4"], NUM,
                        [("Earth", ["third planet"]), ("Moon", ["only natural satellite"])]),
@@ -77,9 +81,9 @@ ITEMS = {
                            [("Space Needle", ["Seattle"]), ("Washington (state)", ["Canadian province", "north"])]),
     "spider-legs": ("8", ["4", "5", "6", "10"], NUM,
                     [("Spider", ["web"]), ("Spider", ["eight legs"])]),
-    "super-smallest-continent": ("Europe", ["Asia", "Africa", "Australia", "Antarctica"], WORD,
+    "super-smallest-continent": ("Europe", ["Asia", "Africa", "Oceania", "Antarctica"], WORD,
                                  [("Vatican City", ["smallest"]), ("Vatican City", ["Europe"])]),
-    "violin-strings": ("4", ["3", "5", "6", "7"], NUM,
+    "violin-strings": ("4", ["3", "6", "7", "8"], NUM,
                        [("Fiddle", ["violin"]), ("Violin", ["four strings"])]),
 }
 
@@ -121,7 +125,7 @@ def page_text(title):
 
 def find(title, words):
     real, text = page_text(title)
-    for s in re.split(r"(?<=[.!?])\s+|\n+", text):
+    for s in re.split(r"(?<=[a-z0-9\)\]][.!?])\s+|\n+", text):
         if all(w.lower() in s.lower() for w in words):
             return real, s.strip()
     return real, None

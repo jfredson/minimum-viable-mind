@@ -1,9 +1,10 @@
 """The positive control's content list, data/control.json (item authoring spec, section 9; design, section 5).
 
 Two parts:
-1. the 26 usable two-step items of the reference repository's probe-swap set, from data/control_study.json
-   (src/build_control_study.py; three of the 29 are left out as contested);
-2. 74 new two-step items, built here from two saved Wikidata answers read on 2026-12-11
+1. the usable two-step items of the reference repository's probe-swap set, from data/control_study.json
+   (src/build_control_study.py): 25 of the 29, three left out as contested and one (chem-atmosphere-Z) because
+   its right answer, 7, is already in its prompt as the first digit of "78";
+2. new two-step items, enough to make 100 (75), built here from two saved Wikidata answers read on 2026-12-11
    (data/wikidata/control_persons_2026-12-11.json and control_countries_2026-12-11.json). Each is a chain from a
    well-known person to the country where they were born, then to one fact about that country. The country, the
    middle fact, is never written in the item.
@@ -56,6 +57,16 @@ Three more rules, added after the first draw showed why they are needed (each na
   "Mandarin" and "Chinese" are as right, and the word is left out of the other items' wrong answers;
 - **a language with a special status in a country is never one of its wrong answers:** French for Lebanon and
   Arabic for Israel;
+- **for the capital kind, the person must not have been born in the capital or inside it** (Wikidata: the place
+  of birth is the capital, or lies within it through "located in" links, P131). Otherwise the answer is the
+  birthplace itself, reached in one step. The saved answer is
+  data/wikidata/control_birthplace_in_capital_2026-12-11.json (48 places);
+- **the same holds for the Brussels region:** a person born in one of its towns (Ixelles, for example) was born
+  in Brussels in everyday speech, although Wikidata does not put those towns inside the City of Brussels. So
+  Belgium is left out of the capital kind for anyone born in the Brussels-Capital Region (Q240);
+- **two countries are left out of the capital kind:** Israel, because Jerusalem's standing as its capital is
+  disputed between countries, and any country whose capital carries the country's own name (Luxembourg), because
+  there the middle fact gives the answer away;
 - **a label must look like a name:** it starts with a capital letter and holds no digit or comma. On the day of
   reading, one person's English label (Q5812, Novak Djokovic) had been vandalised into a string of letters.
 
@@ -109,6 +120,14 @@ LANGUAGE_OUT = {"People's Republic of China"}
 NOT_WRONG = {("language", "Lebanon"): {"French"}, ("language", "Israel"): {"Arabic"}}
 
 
+IN_CAPITAL = {b["place"]["value"].rsplit("/", 1)[-1] for b in json.load(open(os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "..", "data", "wikidata", "control_birthplace_in_capital_2026-12-11.json")))["results"]["bindings"]}
+
+
+IN_BRUSSELS_REGION = {b["place"]["value"].rsplit("/", 1)[-1] for b in json.load(open(os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "..", "data", "wikidata", "control_birthplace_in_brussels_region_2026-12-11.json")))["results"]["bindings"]}
+
+
 def looks_like_name(s):
     return bool(s) and s[0].isupper() and not any(ch.isdigit() or ch == "," for ch in s)
 
@@ -155,6 +174,8 @@ def answer_for(kind, c):
     a = label.split()[-1].lower()
     if label.lower() == "pound sterling":
         a = "pound"
+    if a == "bir":          # Wikidata's English label misspells the Ethiopian birr
+        a = "birr"
     return (a, q) if a.isalpha() else (None, None)
 
 
@@ -209,6 +230,12 @@ def build_new():
             if not ans:
                 continue
             if k == "capital" and cl in CAPITAL_MOVED and e["born"] < CAPITAL_MOVED[cl]:
+                continue
+            if k == "capital" and next(iter(e["places"])) in IN_CAPITAL:
+                continue
+            if k == "capital" and (cl == "Israel" or cl.lower() in ans.lower() or ans.lower() in cl.lower()):
+                continue
+            if k == "capital" and next(iter(e["places"])) in IN_BRUSSELS_REGION:
                 continue
             if k == "currency" and cl in CURRENCY_FROM and e["born"] < CURRENCY_FROM[cl]:
                 continue

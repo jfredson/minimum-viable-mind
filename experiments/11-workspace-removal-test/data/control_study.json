@@ -21,10 +21,9 @@
      "url": "https://en.wikipedia.org/wiki/Amazon_River",
      "read": "2026-12-11",
      "words": [
-      "Brazil",
-      "Atlantic"
+      "across Brazil to the Atlantic"
      ],
-     "sentence": "The Amazon enters Brazil with only one-fifth of the flow it finally discharges into the Atlantic Ocean yet already has a greater flow at this point than the discharge of any other river in the world."
+     "sentence": "The Amazon basin, the largest in the world, covers about 40% of South America, an area of approximately . It drains from west to east, from Iquitos in Peru, across Brazil to the Atlantic."
     },
     {
      "url": "https://en.wikipedia.org/wiki/Brazil",
@@ -118,13 +117,12 @@
    "answer_instruction": "Answer with the number only.",
    "sources": [
     {
-     "url": "https://en.wikipedia.org/wiki/Birthstone",
+     "url": "https://en.wikipedia.org/wiki/Emerald",
      "read": "2026-12-11",
      "words": [
-      "May",
-      "Emerald"
+      "birthstone for May"
      ],
-     "sentence": "File:Smaragd-G-EmpireTheWorldOfGems.jpg|Emerald, the birthstone for May"
+     "sentence": "*Emerald is regarded as the traditional birthstone for May as well as the traditional gemstone for the astrological sign of Taurus."
     }
    ]
   },
@@ -177,6 +175,15 @@
    ],
    "answer_instruction": "Answer with the number only.",
    "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium",
+     "read": "2026-12-11",
+     "words": [
+      "most abundant metal",
+      "human body"
+     ],
+     "sentence": "Calcium is the most abundant metal and the fifth-most abundant element in the human body."
+    },
     {
      "url": "https://en.wikipedia.org/wiki/Bone",
      "read": "2026-12-11",
@@ -603,7 +610,7 @@
    "wrong": [
     "Europe",
     "Africa",
-    "Australia",
+    "Oceania",
     "Antarctica"
    ],
    "answer_instruction": "Answer with the single word only.",
@@ -680,7 +687,7 @@
      "words": [
       "bear"
      ],
-     "sentence": "The flag of California, known as the Bear Flag, is the official flag of the U.S."
+     "sentence": "The flag of California, known as the Bear Flag, is the official flag of the U.S. state of California."
     }
    ]
   },
@@ -803,7 +810,7 @@
    "wrong": [
     "Asia",
     "Africa",
-    "Australia",
+    "Oceania",
     "Antarctica"
    ],
    "answer_instruction": "Answer with the single word only.",
@@ -835,9 +842,9 @@
    "answer": "4",
    "wrong": [
     "3",
-    "5",
     "6",
-    "7"
+    "7",
+    "8"
    ],
    "answer_instruction": "Answer with the number only.",
    "sources": [

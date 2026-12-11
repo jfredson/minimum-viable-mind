@@ -1,0 +1,85 @@
+{
+"head": {
+"vars": [
+"place"
+]
+},
+"results": {
+"bindings": [
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208713"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q272272"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208713"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q272272"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208713"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q272272"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q730506"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q730506"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208713"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q272272"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q730506"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q730506"
+}
+}
+]
+},
+"read": "2026-12-11",
+"query": "SELECT ?place WHERE { VALUES ?place { <every place of birth in the saved persons answer> } ?place wdt:P131* wd:Q240. }"
+}
