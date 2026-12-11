@@ -470,7 +470,9 @@ to_clear = "John signs in to Elsevier (ScienceDirect) in the browser pane; a ses
 
 [[entry]]
 id = "v-seth-raoul-not-opened"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Opened: John opened the free HAL copy in the browser pane on 2026-12-11 and saved it, and it was read in full. Raoul et al. 2025 now has an outcome judgement (against, unsure: no effect of heartbeat-sensing accuracy in the rubber hand illusion, and the reverse direction where an effect appeared) and a commitment judgement (before), both with a first reading only. No score moves: the prediction does not separate the theory from a rival (its testability judgement), so its outcomes are recorded but score nothing, and the two new judgements have one reader each, which settled scoring leaves out until a second reader has read them."
 records = ["raoul-2025"]
 statement = "Raoul et al. 2025 takes the place for seth-low-interoception-more-illusion but has no judgement, because its full text was not opened."
 rests_on = "Its abstract only (Europe PMC). The publisher's page (ScienceDirect) returned no article text and the free repository copy (HAL, hal-05284068) returned a robot check, on 2026-11-21."

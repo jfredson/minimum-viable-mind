@@ -1842,6 +1842,46 @@ unsure = true
 unsure_why = "The 2012 model is about the brain's predictions of body signals; the study manipulates and measures people's stated expectations of emotion. Whether the 2012 passage commits the theory to this stand-in is the open question. The asymmetry the study found (direction of mismatch) is something the 2012 text does not address in so many words; the study's authors read the model as predicting symmetry."
 
 [[judgement]]
+id = "out-raoul-seth-low-interoception-more-illusion"
+kind = "outcome"
+prediction = "seth-low-interoception-more-illusion"
+study = "raoul-2025"
+passages = [
+  { source = "raoul-2025", text = "We found no significant interaction effect between asynchrony and any of the covariates, nor any significant main effect of covariates (main and interaction effects for all models are reported in SI Table 9 and Table 10).", note = "Section 3.3, the rubber hand illusion; the covariates include cardiac interoceptive accuracy (heartbeat counting). P-values were corrected for 22 comparisons." },
+  { source = "raoul-2025", text = "Step 3 revealed no significant effect of interoceptive accuracy on ownership in the synchronous condition (beta = -3.12, CI = [-9.21,2.96], p = 0.31, Figure 2.B) and a trend in the asynchronous condition (beta = 5.36, CI = [-0.73,11.44], p = 0.084, as shown by the red line Figure 2.B).", note = "Section 3.1, the whole-body illusion driven by movement (visuo-motor), not by touch." },
+  { source = "raoul-2025", text = "Furthermore, we showed that low interoceptive accuracy is linked to robust agency and robust ownership.", note = "Section 5, Conclusion. 'Robust' here means less embodiment of the avatar when its movements lag behind the participant's." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-11"
+order = "first"
+verdict = "against"
+reason = "The prediction says people who sense their heartbeat less well should feel the illusion more strongly under synchronous seen-and-felt stroking. In the rubber hand illusion, 70 girls, heartbeat-sensing accuracy had no significant effect on ownership, either on its own or with the timing of the stroking. In the virtual whole-body illusions it had no effect under synchronous stimulation. Where it did matter, when the avatar's movements lagged, the direction was the reverse of the prediction: better heartbeat sensers embodied the lagging avatar more (agency, p < .001), and the authors conclude that low heartbeat-sensing accuracy goes with a more robust, less easily fooled sense of the body."
+unsure = true
+unsure_why = "The rubber hand result is a corrected null, not a reversed relation, and the paper does not report the synchronous-condition slope for the rubber hand separately, so a reader could read 'mixed'. The reversed relation appears only when the avatar lagged and only in the movement-driven illusion, which is not the condition the prediction names. Heartbeat counting is a disputed measure, which the authors note, and six participants could not report a count (missing values were filled with the mean)."
+
+[[judgement]]
+id = "com-raoul-seth-low-interoception-more-illusion"
+kind = "commitment"
+prediction = "seth-low-interoception-more-illusion"
+study = "raoul-2025"
+passages = [
+  { source = "seth-2012", text = "People with lower interoceptive predictive ability may more readily assimilate exteroceptive (e.g., correlated visual and tactile) cues in localizing interoceptive and proprioceptive signals, while people with good interoceptive predictive ability may rely less on these exteroceptive cues." },
+  { source = "raoul-2025", text = "Considering the conflicting reports on the influence of interoceptive accuracy (Suzuki et al., 2013; Tsakiris et al., 2011), it was difficult to formulate any hypothesis, but we hoped to provide data to help disentangle this issue." },
+]
+dates = { statement = "2012-01-10", study_first_appeared = "2025-09-10" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-11"
+order = "first"
+verdict = "before"
+reason = "The 2012 statement appeared more than thirteen years before the study, and the study is by a group outside the theory's camp, so the ordinary dating rule applies: the prediction was fixed long before the result could be known. The study itself names the question as open and states no hypothesis of its own on it."
+unsure = true
+unsure_why = "As for the Suzuki study: the 2012 passage is hedged ('may') and was offered as the model's reading of an earlier finding by another group, so a reader could say it does not commit the theory."
+
+[[judgement]]
 id = "com-suzuki-seth-low-interoception-more-illusion"
 kind = "commitment"
 prediction = "seth-low-interoception-more-illusion"

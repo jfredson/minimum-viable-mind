@@ -745,19 +745,19 @@ protections.replicated = { value = false, reason = "No replication by another gr
 
 [[study]]
 id = "raoul-2025"
-name = "Self-reflection traits, heartbeat sensing and body-ownership illusions in 70 young girls (rubber hand and virtual whole body)"
+name = "Self-reflection traits, heartbeat sensing and body-ownership illusions in 70 girls aged 10 to 17 (rubber hand and virtual whole body)"
 source = "raoul-2025"
 first_appeared = { date = "2025-09-10", what = "publication online, per Europe PMC (no preprint found in Europe PMC; the HAL repository copy was deposited later, 2025-09-26)", source = "raoul-2025" }
-group = "Grosbras group (last author, per Europe PMC's author list; affiliation not read, paper not opened)"
+data_collected = { when = "not stated; after the ethics approval and before 2025-09-10", reason = "The paper gives no collection dates. Its ethics approval number is 2021-05-06-09 (Aix-Marseille University), which suggests approval in 2021, so the data were collected between then and publication.", passage = "The study received approval from the ethics committee of Aix-Marseille University (2021-05-06-09).", source = "raoul-2025" }
+group = "Grosbras group (last and corresponding author; Aix Marseille Univ, CNRS, CRPN, Marseille)"
 camps = []
 found_through = "searches-2026-11-21-seth (seth-low-interoception-more-illusion, rank 1)"
-opened = false
-bears_on = []
-not_counted_reason = "Not opened. The publisher's copy (ScienceDirect) and the open repository copy (HAL, hal-05284068) both answered with a robot check, which was not got past. No judgement is made on it. Its abstract (read through Europe PMC) says it measured heartbeat-sensing accuracy and ownership in a rubber hand illusion and a whole-body illusion; opened, it would be read against seth-low-interoception-more-illusion. John could open it in a normal browser (HAL is free; ScienceDirect lists it as open access)."
-protections.registered = { value = false, reason = "Not opened.", source = "raoul-2025" }
-protections.outside_camp = { value = false, reason = "Not opened. (From the Europe PMC author list, Raoul, Sarlegna, Goulon and Grosbras, no author is an author of a Seth proponents' statement used here, so it would be outside the camp.)", source = "raoul-2025" }
-protections.rival_agreed = { value = false, reason = "Not opened.", source = "raoul-2025" }
-protections.replicated = { value = false, reason = "Not opened.", source = "raoul-2025" }
+opened = true
+bears_on = ["seth-low-interoception-more-illusion"]
+protections.registered = { value = false, reason = "No registration is mentioned in the paper (full text read, the HAL copy).", source = "raoul-2025" }
+protections.outside_camp = { value = true, reason = "None of the four authors (Raoul, Sarlegna, Goulon, Grosbras) is an author of a Seth proponents' statement used here. The paper cites Seth's work as background and makes no prediction from it.", source = "raoul-2025" }
+protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "raoul-2025" }
+protections.replicated = { value = false, reason = "No replication by another group found. The paper lists earlier failures to replicate the Tsakiris et al. 2011 finding, which are other studies, not replications of this one.", source = "raoul-2025" }
 
 [[study]]
 id = "vabba-2025"

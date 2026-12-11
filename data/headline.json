@@ -70,10 +70,10 @@
     "distinguishing_predictions": 53,
     "theories_scored": 10,
     "theories_listed": 10,
-    "worked_out_on": "2026-12-10",
+    "worked_out_on": "2026-12-11",
     "last_reading": "2026-12-08",
     "waiting_studies": 1,
-    "version": "e4ca0bb",
+    "version": "593ac73",
     "script": "scripts/tracker_scores.py --mode settled, through scripts/export_tracker.py"
   }
 }
