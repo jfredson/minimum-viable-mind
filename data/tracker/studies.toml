@@ -1038,12 +1038,13 @@ group = "Similowski group (last author), Paris"
 camps = []
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = false
-bears_on = ["dam-feeling-required"]
-not_counted_reason = "The full text is behind a subscription and no open copy exists, so the study is recorded but not read, and it carries no judgement (verify entry v-dam-bret-2026-fulltext). From the abstract: thirteen adults with congenital central hypoventilation syndrome, whose sensing of carbon dioxide in the blood is abolished or nearly abolished, reported unpleasant breathing at rest (nine of thirteen, against none of eighteen healthy people) and still felt more discomfort when carbon dioxide rose."
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-feeling-required"]
 protections.registered = { value = false, reason = "No registration named in the abstract; the full text was not opened.", source = "bret-2026" }
 protections.outside_camp = { value = true, reason = "No author is an author of a Damasio statement used in these records (author list from Europe PMC).", source = "bret-2026" }
 protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "bret-2026" }
 protections.replicated = { value = false, reason = "Not assessed; the study was not opened.", source = "bret-2026" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures patients missing one sensing channel (carbon dioxide) who still feel their breathing as unpleasant, where dam-feeling-required's test needs feelings of the body's state absent by validated measures, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."
 
 [[study]]
 id = "mukherjee-2024"
@@ -1055,11 +1056,13 @@ group = "Loney group (last author), University at Buffalo"
 camps = []
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = true
-bears_on = ["dam-insula"]
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-insula"]
 protections.registered = { value = false, reason = "No registration mentioned (full text searched).", source = "mukherjee-2024" }
 protections.outside_camp = { value = true, reason = "No author is an author of a Damasio statement used in these records.", source = "mukherjee-2024" }
 protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "mukherjee-2024" }
 protections.replicated = { value = false, reason = "No replication of this alcohol result by another group was found. The paper cites other groups finding the same pattern for morphine and cocaine, which is a related result, not a replication of this one.", source = "mukherjee-2024" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures rats' learned avoidance of a taste and a place, where dam-insula's test names a person with both insulae lost, judged by self-report and by observers' ratings, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."
 
 [[study]]
 id = "yacawych-2026"
@@ -1088,9 +1091,10 @@ camps = ["damasio"]
 camps_reason = "Antonio Damasio is an author, and he is an author of the proponents' statements used in these records (damasio-2023, damasio-2024, singer-damasio-2025, damasio-tranel-2013)."
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = false
-bears_on = ["dam-nss"]
-not_counted_reason = "Neither the journal version (Elsevier subscription) nor the bioRxiv full text (a robot block) could be opened, so the study carries no judgement (verify entry v-dam-carvalho-2019-fulltext). From the abstract it shows signalling between neighbouring body-sensing nerve cell bodies outside synapses in rats, in the nerve ganglion beside the spinal cord and in the vagus nerve's own ganglion, and that blocking one receptor changes it. Note for whoever reads it: the prediction it would bear on (dam-nss) was first stated by the proponents in 2025, six years after this paper, and this is the proponents' own lab, so on the dating rules it would be read as 'not before' even once opened."
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-nss"]
 protections.registered = { value = false, reason = "Not opened.", source = "carvalho-2019" }
 protections.outside_camp = { value = false, reason = "Run with a proponent of the theory as an author (see camps_reason).", source = "carvalho-2019" }
 protections.rival_agreed = { value = false, reason = "Not opened.", source = "carvalho-2019" }
 protections.replicated = { value = false, reason = "Not opened.", source = "carvalho-2019" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures signalling between nerve cell bodies in the dorsal root ganglion, beside the spinal cord, where dam-nss's test names signalling between body-sensing fibres of the vagus nerve, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."

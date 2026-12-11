@@ -606,7 +606,9 @@ to_clear = "John signs in to Elsevier (ScienceDirect) in the browser pane, or as
 
 [[entry]]
 id = "v-dam-carvalho-2019-fulltext"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Moot since 2026-12-10: carvalho-2019 is taken out of the sample on John's ruling of that day ('Yes, all three'), because it measures signalling in the dorsal root ganglion where dam-nss's test names the vagus nerve, so its full text is no longer needed for any judgement."
 records = ["carvalho-2019"]
 statement = "What the study of signalling between neighbouring body-sensing nerve cell bodies outside synapses found, and whether it bears on the prediction about such signalling in the body-sensing nerves (dam-nss)."
 rests_on = "Two abstracts only: the journal abstract in Europe PMC (PubMed id 31689490) and the preprint abstract in bioRxiv's own record (10.1101/702563). The journal version (Neuroscience, Elsevier) needs a subscription, and a plain fetch of the bioRxiv full text was answered with a robot block (Cloudflare error 1015) on 2026-11-21."
@@ -614,7 +616,9 @@ to_clear = "The bioRxiv copy is free: John opens https://www.biorxiv.org/content
 
 [[entry]]
 id = "v-dam-prediction-search-2026-11-21"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "A blind second screen (Gemini, 2026-12-10) agrees with the first on 265 of 268 rows and found nothing qualifying that was passed over. It rejected three of the four taken studies (bret-2026, mukherjee-2024, carvalho-2019) as measuring something other than what the test names. On John's ruling of 2026-12-10 ('Yes, all three') the three are taken out, which leaves yacawych-2026, the one both screeners accept. No other result qualifies, so no study takes their places."
 records = ["dam-feeling-required", "dam-subcortical", "dam-insula", "dam-nonneural", "dam-nss", "dam-no-nervous-system", "dam-ai"]
 statement = "That the four studies taken are the most recent qualifying ones for this theory, and that nothing qualifying was passed over."
 rests_on = "Seven searches of Europe PMC, one per prediction, run 2026-11-21 by the fixed method, and screening on titles and abstracts only, up to the first forty results of each. The results screened and the reason for each are in the drafting notes beside this file (screen.md). Three predictions (dam-subcortical, dam-no-nervous-system, dam-ai) yielded nothing qualifying, so four studies were taken rather than five."
