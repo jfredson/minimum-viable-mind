@@ -69,7 +69,7 @@ in the total is not recorded as paid from credits; the poll's Anthropic call, fo
 | Dates | What | The go | Spent | Source |
 |---|---|---|---|---|
 | 2026-07-12 to 2026-08-06 | Before the ledger opened: the removal test (experiment 1) and other early rented work | Before goes were recorded per run; John's own work and approvals. No go is on record for any of it | $42.85 | RunPod billing exports, quoted in `docs/w37-spend-review-2026-09-16.md`, section 6 ("of which before the ledger opened") |
-| 2026-08-07 to 2026-09-16 | The ledger's rows from the first pilot to the A3 self-delete test, including the lost pilot of a model with 30 million adjustable numbers ($97.04) and its re-run (about $18.90), plus storage on days with no machine | Each machine row's go is in the compute ledger: the registered caps of 2026-08-07 ($200) and 2026-08-16 ($400, Amendment A2), and John's go per launch, except about $17.82 of the lost pilot, spent after its safety cut-off failed, which no go covered. The storage has no go | $215.33 (machines $194.03, storage $21.31) | the same section 6, "of which ledger era"; the compute ledger's rows |
+| 2026-08-07 to 2026-09-16 | The ledger's rows from the first pilot to the A3 self-delete test, including the lost pilot of a model with 30 million adjustable numbers ($97.04) and its re-run (about $18.90), plus storage on days with no machine | Each machine row's go is in the compute ledger: the registered caps of 2026-08-07 ($200) and 2026-08-16 ($400, Amendment A2), and John's go per launch, except about $17.82 of the lost pilot, spent after its safety cut-off failed, which no go covered. The storage had no go when it was charged; John approved the volume afterwards, on 2026-12-11 (see the rows below) | $215.33 (machines $194.03, storage $21.31) | the same section 6, "of which ledger era"; the compute ledger's rows |
 | 2026-09-17 | Amendment A3's second and third training runs (different random starts), launched together | "Go" (John, quoted in the ledger row) | $20.10, from measured machine lifetimes | compute ledger, row of 2026-09-17 |
 | 2026-09-19 | The control-learnability pilot (unregistered) | "Go. Launch the control-learnability pilot as staged…" (John, quoted in the ledger row) | about $9.90 | compute ledger, row of 2026-09-19 and its correction of 2026-09-21 |
 | 2026-09-20 | Recovery of that pilot's final checkpoint | "Go, recover the checkpoint, and kill the watchdog." (John) | $0.07 | compute ledger, row of 2026-09-20 |
@@ -83,8 +83,8 @@ in the total is not recorded as paid from credits; the poll's Anthropic call, fo
 | 2026-11-21 | The loop removal test, the chained-lookup calibration trial, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $3" (John, 2026-11-21) | about $0.28 (6 minutes 19 seconds at $2.69 an hour; pod `bv7fg322jpjvui`, 23:14:51 to 23:21:10 UTC; the balance had fallen $0.10 at first reading) | `experiments/10-loop-removal-test/chain-calibration-findings-2026-11-21.md`; the row in the table further down |
 | 2026-11-23 | The loop removal test, step 4b (the measurement rehearsal), on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $20" (John, 2026-11-23) | about $1.93 (43 minutes at $2.69 an hour; pod `u0sk3t5ioug90x`; the balance had fallen $1.81 at first reading) | `experiments/10-loop-removal-test/step4b-findings-2026-11-23.md`; the row in the table further down |
 | 2026-11-24 | The loop removal test, the step-4b rerun on the pilot rebuilt for design version 0.14, scored by margin, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $10" (John, 2026-11-24) | about $2.53 (56 minutes at $2.69 an hour; pod `tnkqyhw5g8117e`; the balance had fallen $2.43 at first reading) | `experiments/10-loop-removal-test/step4b-rerun-findings-2026-11-24.md`; the row in the table further down |
-| 2026-09-17 to 2026-10-24 | Storage for the network volume on days with no machine, which has no ledger row | **None.** It is a standing charge, about $0.24 a day since late September | about $10.12, by subtraction | the balance of $65.62 after the machine of 2026-10-24 ($370.00 − $65.62 = $304.38) less every row above it |
-| 2026-10-25 to 2026-12-11 | The same storage charge, on every day with no machine | **None**, as above. RunPod's account showed a standing charge of $0.013 an hour on 2026-12-11, with no machine running | about $11.49, by subtraction | the balance's fall from $65.62 to $45.22 (`runpodctl me`, 2026-12-11), $20.40, less the five machine rows of 2026-11-21 to 2026-11-24 ($8.91) |
+| 2026-09-17 to 2026-10-24 | Storage for the network volume on days with no machine, which has no ledger row | **None when charged.** John approved it afterwards, on 2026-12-11, when asked whether to approve the volume or delete it: "Approve it". That is a standing approval for the charge, about $0.31 a day now. It is a standing charge, about $0.24 a day since late September | about $10.12, by subtraction | the balance of $65.62 after the machine of 2026-10-24 ($370.00 − $65.62 = $304.38) less every row above it |
+| 2026-10-25 to 2026-12-11 | The same storage charge, on every day with no machine | **John, 2026-12-11, after the fact:** "Approve it", a standing approval for about $0.31 a day, as above. RunPod's account showed a standing charge of $0.013 an hour on 2026-12-11, with no machine running | about $11.49, by subtraction | the balance's fall from $65.62 to $45.22 (`runpodctl me`, 2026-12-11), $20.40, less the five machine rows of 2026-11-21 to 2026-11-24 ($8.91) |
 | **All rented machines** | | | **$324.78** | $370.00 put in, less the balance of $45.22 on 2026-12-11 |
 
 ### Google (Gemini)
@@ -224,7 +224,9 @@ $0.25 a day, which agrees.
   request). The total stood. Three errors that did not move it were fixed:
   the count of Gemini calls, the sources named for the five loop removal
   test rows, and the site's line that every spend was approved in advance,
-  which the storage charge breaks.
+  which the storage charge breaks. Later the same day John approved the
+  storage charge ("Approve it"), after the fact; the site's line now says
+  so.
 - **Six Gemini rows moved.** The tracker's readings of 2026-11-20 and
   2026-11-21 had been filed in the rented-machine table. They are now in
   the Google table, with the same figures.
@@ -263,13 +265,15 @@ Anthropic top-ups, so it supersedes that rebuild.
 
 ## What needs John's ruling
 
-1. **The network volume's standing charge has no go.** It was about $0.24 a
-   day (about $7 a month) through November, and RunPod showed $0.013 an hour
-   (about $0.31 a day) on 2026-12-11. Since 2026-09-17 it has come to
-   about $21.61 of the total ($10.12 to 2026-10-24 and $11.49 since). It
-   runs for as long as the volume exists, and the spending ruling says every new spend needs its own go. Either a go for it
-   as a standing line, or deleting the volume once its files are confirmed
-   held elsewhere; deletion cannot be undone and is John's call.
+1. **Settled 2026-12-11: the network volume's standing charge is approved.**
+   It was about $0.24 a day (about $7 a month) through November, and RunPod
+   showed $0.013 an hour (about $0.31 a day) on 2026-12-11. Since 2026-09-17
+   it had come to about $21.61 of the total ($10.12 to 2026-10-24 and $11.49
+   since), with no go. Asked whether to approve it as a standing line or
+   delete the volume, John said "Approve it" on 2026-12-11. The approval came
+   after the charge, not before it, so the record does not count the charge
+   to 2026-12-11 as approved in advance. From 2026-12-11 it is a standing
+   approval for about $0.31 a day, for as long as the volume exists.
 2. **The third Anthropic top-up of 2026-08-02** can only be read on
    Anthropic's console, which a session cannot see. If John reads it, it
    moves from "Untraced" into the total.

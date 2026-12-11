@@ -34,7 +34,8 @@ disagree.
   of July, one Gemini call of 2026-12-10 that timed out (at most about $0.17), and RunPod's billing
   history, which this Mac could not reach, to confirm no top-up since 2026-08-16. The true Gemini bill
   for October to December is on Google's console. The storage volume's standing charge (about
-  $0.31 a day now) still has no go.
+  $0.31 a day now) had no go until John approved it on 2026-12-11 ("Approve it"), after the fact; it is
+  now a standing approval.
 - **Next.** A line-by-line check of the total by a session that did not build it, as the roadmap
   step requires.
 
