@@ -1,9 +1,11 @@
 """Build data/authors.json and data/code_languages.json (item authoring spec, sections 3 and 7).
 
 Every answer carries the Wikipedia page read on 2026-11-27 and the sentence that supports it, taken
-from the saved copies in data/sources/. Then section 3's token rules are applied with both tokenisers:
-an author's name, scored at the start of the reply with no leading space, must have a first token of
-three or more characters in both, different from every other author's first token in the family.
+from the saved copies in data/sources/. Section 3's rules 1 to 3 are applied here. Since the amendment of
+2026-12-11 (spec section 18), answers are scored as a whole: rule 4 (a first token of three or more
+characters) is dropped, and rule 5 (different first tokens) is applied to each item's draw by the generator,
+not to the pool. Each author's tokens, scored at the start of the reply with no leading space, are recorded
+for both tokenisers so the generator can apply it.
 Run: .venv/bin/python -I src/build_answer_lists.py <hf-cache-dir>
 """
 import json, os, sys, re
@@ -14,6 +16,8 @@ toks = {"qwen": Tokenizer.from_file(os.path.join(cache, "qwen3.5-4b-tokenizer", 
         "gemma": Tokenizer.from_file(os.path.join(cache, "gemma-3-4b-it-tokenizer", "tokenizer.json"))}
 summ = json.load(open(os.path.join(D, "sources", "wikipedia_summaries_2026-11-27.json")))
 code = json.load(open(os.path.join(D, "sources", "code_language_sentences_2026-11-27.json")))
+def tokens(name):
+    return {k: [x.replace("▁", "").replace("Ġ", "") for x in t.encode(name, add_special_tokens=False).tokens] for k, t in toks.items()}
 def first_token(name):
     return {k: t.encode(name, add_special_tokens=False).tokens[0].replace("▁", "").replace("Ġ", "") for k, t in toks.items()}
 def first_sentence(page):
@@ -40,20 +44,10 @@ for fam, lang, name, page in POOL:
     reasons = []
     if name in DROP_RULE2: reasons.append("rule 2: " + DROP_RULE2[name])
     if not re.fullmatch(r"[A-Za-z]+", name): reasons.append("rule 3: letter outside the plain alphabet")
-    if any(len(v) < 3 for v in ft.values()): reasons.append(f"rule 4: first token shorter than three characters {ft}")
+    # rule 4 dropped by the amendment of 2026-12-11 (spec section 18)
     rows.append({"family": fam, "language": lang, "name": name, "wikipedia": summ[page]["url"], "read": "2026-11-27",
-                 "supporting_sentence": first_sentence(page), "first_tokens": ft, "dropped": reasons})
-# rule 5: first tokens distinct within the family, among the authors still kept
-for fam in ("family1", "family4"):
-    kept = [r for r in rows if r["family"] == fam and not r["dropped"]]
-    for k in ("qwen", "gemma"):
-        seen = {}
-        for r in kept:
-            seen.setdefault(r["first_tokens"][k], []).append(r["name"])
-        for tok, names in seen.items():
-            if len(names) > 1:
-                for r in kept[1:]:
-                    if r["name"] in names[1:]: r["dropped"].append(f"rule 5: first token '{tok}' shared with {names[0]} ({k})")
+                 "supporting_sentence": first_sentence(page), "first_tokens": ft, "tokens": tokens(name), "dropped": reasons})
+# rule 5 now applies to each item's draw (spec section 18), in the generator.
 json.dump({"authors": rows}, open(os.path.join(D, "authors.json"), "w"), ensure_ascii=False, indent=1)
 for r in rows: print(r["family"], r["language"], r["name"], r["first_tokens"], "DROPPED: " + "; ".join(r["dropped"]) if r["dropped"] else "kept")
 CODE = [("TypeScript","function","Microsoft","TypeScript"),("Go","func","Google","Go (programming language)"),

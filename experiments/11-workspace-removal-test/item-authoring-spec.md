@@ -2,7 +2,7 @@
 
 *Version 1 was written on 2026-11-27, on John's "Yes, write the spec", before any content list, generator or
 item existed. The design it carries out is `docs/workspace-removal-test-design-2026-11-26.md`, version 0.7.1
-(commit 6b60f14).*
+(commit 6b60f14), amended to version 0.7.2 on 2026-12-11 (section 18).*
 
 *Version 1's first check found twelve problems, RT-568 to RT-579
 (`docs/reviews/2026-11-27-workspace-removal-test-item-authoring-spec-first-check-claude-code.md`). Three were
@@ -867,3 +867,46 @@ files.
   little.
 - **Gemma 3 4B's configuration gives 34 layers,** with a width of 2,560. Step 0 confirms this and maps the band
   from it.
+
+## 18. Amendment, 2026-12-11: each answer is scored as a whole
+
+**Why.** By John's ruling of 2026-12-11 ("Yes, adopt it";
+`docs/rulings/2026-12-11-workspace-test-whole-answer-scoring-ruling.md`), the design, now version 0.7.2, scores
+each candidate as a whole: the sum of the log-probabilities of all its word pieces, each given the ones before
+it. The first content lists (2026-11-27) showed that both tokenisers split most authors' names into a first
+piece of one or two letters, so a first-piece score would mostly have measured a first letter. Section 3's rule
+4 then kept only 4 of the 29 authors, and none in family 4.
+
+**What changes here.**
+1. **The authors' rules (section 3).**
+   - **Rule 4** (a first token of three or more characters) **is dropped.**
+   - **Rule 5 moves from the pool to the item.** When the seed draws an item's five authors, one for each
+     language, their first tokens, as section 8's table defines them, must all differ under both tokenisers.
+     A draw that fails is skipped. The balance rule in section 4 ("each author is the right answer about equally
+     often") applies to the draws that pass.
+   - Rules 1 to 3 are unchanged.
+   - **Effect, measured on 2026-12-11.** 27 of the 29 authors pass; Lorca and Hikmet stay out under rule 2.
+     Every author can be drawn into an item that passes. In family 1 every possible draw passes. In family 4
+     the three authors whose first token in Qwen is "K" (Kivi, Karinthy and Kazantzakis) pass in 12 of their 27
+     possible draws each, and the others in 20 to 60 of theirs. Turkish keeps one author, Pamuk.
+2. **Section 8's table** keeps every string and context. Each candidate is scored as the whole string in that
+   context. "Its first token" keeps its meaning in that section, because the distinct-first-token rule and the
+   no-copy rule's test 1 still use it.
+3. **Family 2's stand-in words (section 5).** Each stand-in word, with its leading space, must also have the same
+   number of tokens as the source's next piece, with its leading space, under each tokeniser. Otherwise a
+   stand-in split into more pieces would score lower for that reason alone, and the routine margin would be
+   wider than the count deserves. If fewer than three such words exist, the routine twin, and so the passage,
+   is rejected, and the count is reported. For the fits twin, a failure drops only the fits twin.
+4. **Step 0's report (section 10)** gains three lines, each reported and deciding nothing:
+   - for each family and twin, the share of the clean margin that comes from the first token;
+   - how many items pass the 2.2-nat gate under whole-answer scoring and under first-token scoring, and how
+     often the two margins disagree in sign;
+   - the mean number of tokens in right and in wrong candidates, by family and twin.
+
+**What does not change.** The distinct-first-token rule, the no-copy rule, the reply-boundary check, the gate, the
+removal on every position, and the lens checks. Every name the lens checks read is one token in both tokenisers,
+measured on 2026-12-11: the ten language names and five programming-language names with a leading space, and
+the eight tens words (" twenty" to " ninety").
+
+**The cost of a rented run** rises a little: each candidate's later tokens are read too. Step 0's estimate
+includes it.

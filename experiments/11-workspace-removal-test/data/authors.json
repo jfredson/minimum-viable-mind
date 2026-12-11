@@ -11,9 +11,16 @@
     "qwen": "H",
     "gemma": "Hugo"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'H', 'gemma': 'Hugo'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "H",
+     "ugo"
+    ],
+    "gemma": [
+     "Hugo"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -25,6 +32,16 @@
    "first_tokens": {
     "qwen": "Vol",
     "gemma": "Vol"
+   },
+   "tokens": {
+    "qwen": [
+     "Vol",
+     "taire"
+    ],
+    "gemma": [
+     "Vol",
+     "taire"
+    ]
    },
    "dropped": []
   },
@@ -39,6 +56,16 @@
     "qwen": "Bal",
     "gemma": "Bal"
    },
+   "tokens": {
+    "qwen": [
+     "Bal",
+     "zac"
+    ],
+    "gemma": [
+     "Bal",
+     "zac"
+    ]
+   },
    "dropped": []
   },
   {
@@ -52,9 +79,17 @@
     "qwen": "Go",
     "gemma": "Go"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Go', 'gemma': 'Go'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Go",
+     "ethe"
+    ],
+    "gemma": [
+     "Go",
+     "ethe"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -66,6 +101,16 @@
    "first_tokens": {
     "qwen": "Sch",
     "gemma": "Sch"
+   },
+   "tokens": {
+    "qwen": [
+     "Sch",
+     "iller"
+    ],
+    "gemma": [
+     "Sch",
+     "iller"
+    ]
    },
    "dropped": []
   },
@@ -80,9 +125,16 @@
     "qwen": "K",
     "gemma": "Kafka"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'K', 'gemma': 'Kafka'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "K",
+     "afka"
+    ],
+    "gemma": [
+     "Kafka"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -95,9 +147,19 @@
     "qwen": "C",
     "gemma": "C"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'C', 'gemma': 'C'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "C",
+     "erv",
+     "antes"
+    ],
+    "gemma": [
+     "C",
+     "erv",
+     "antes"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -110,9 +172,18 @@
     "qwen": "L",
     "gemma": "L"
    },
+   "tokens": {
+    "qwen": [
+     "L",
+     "orca"
+    ],
+    "gemma": [
+     "L",
+     "orca"
+    ]
+   },
    "dropped": [
-    "rule 2: the source names him 'García Lorca'",
-    "rule 4: first token shorter than three characters {'qwen': 'L', 'gemma': 'L'}"
+    "rule 2: the source names him 'García Lorca'"
    ]
   },
   {
@@ -126,9 +197,18 @@
     "qwen": "N",
     "gemma": "Ner"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'N', 'gemma': 'Ner'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "N",
+     "er",
+     "uda"
+    ],
+    "gemma": [
+     "Ner",
+     "uda"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -141,9 +221,17 @@
     "qwen": "D",
     "gemma": "D"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'D', 'gemma': 'D'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "D",
+     "ante"
+    ],
+    "gemma": [
+     "D",
+     "ante"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -156,9 +244,19 @@
     "qwen": "B",
     "gemma": "B"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'B', 'gemma': 'B'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "B",
+     "occ",
+     "accio"
+    ],
+    "gemma": [
+     "B",
+     "occ",
+     "accio"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -170,6 +268,17 @@
    "first_tokens": {
     "qwen": "Man",
     "gemma": "Man"
+   },
+   "tokens": {
+    "qwen": [
+     "Man",
+     "z",
+     "oni"
+    ],
+    "gemma": [
+     "Man",
+     "zoni"
+    ]
    },
    "dropped": []
   },
@@ -184,9 +293,19 @@
     "qwen": "S",
     "gemma": "S"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'S', 'gemma': 'S'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "S",
+     "aram",
+     "ago"
+    ],
+    "gemma": [
+     "S",
+     "aram",
+     "ago"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -199,9 +318,17 @@
     "qwen": "Am",
     "gemma": "Am"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Am', 'gemma': 'Am'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Am",
+     "ado"
+    ],
+    "gemma": [
+     "Am",
+     "ado"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family1",
@@ -214,9 +341,17 @@
     "qwen": "P",
     "gemma": "P"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'P', 'gemma': 'P'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "P",
+     "essoa"
+    ],
+    "gemma": [
+     "P",
+     "essoa"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -229,9 +364,16 @@
     "qwen": "L",
     "gemma": "Lem"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'L', 'gemma': 'Lem'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "L",
+     "em"
+    ],
+    "gemma": [
+     "Lem"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -244,9 +386,17 @@
     "qwen": "Pr",
     "gemma": "Pr"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Pr', 'gemma': 'Pr'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Pr",
+     "us"
+    ],
+    "gemma": [
+     "Pr",
+     "us"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -259,9 +409,18 @@
     "qwen": "Re",
     "gemma": "Rey"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Re', 'gemma': 'Rey'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Re",
+     "ym",
+     "ont"
+    ],
+    "gemma": [
+     "Rey",
+     "mont"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -274,9 +433,17 @@
     "qwen": "K",
     "gemma": "K"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'K', 'gemma': 'K'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "K",
+     "ivi"
+    ],
+    "gemma": [
+     "K",
+     "ivi"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -289,9 +456,17 @@
     "qwen": "Le",
     "gemma": "Le"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Le', 'gemma': 'Le'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Le",
+     "ino"
+    ],
+    "gemma": [
+     "Le",
+     "ino"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -304,9 +479,18 @@
     "qwen": "W",
     "gemma": "Walt"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'W', 'gemma': 'Walt'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "W",
+     "alt",
+     "ari"
+    ],
+    "gemma": [
+     "Walt",
+     "ari"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -319,9 +503,17 @@
     "qwen": "Ar",
     "gemma": "Ar"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Ar', 'gemma': 'Ar'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Ar",
+     "any"
+    ],
+    "gemma": [
+     "Ar",
+     "any"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -334,9 +526,17 @@
     "qwen": "Ad",
     "gemma": "Ad"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'Ad', 'gemma': 'Ad'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "Ad",
+     "y"
+    ],
+    "gemma": [
+     "Ad",
+     "y"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -349,9 +549,19 @@
     "qwen": "K",
     "gemma": "K"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'K', 'gemma': 'K'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "K",
+     "arin",
+     "thy"
+    ],
+    "gemma": [
+     "K",
+     "arin",
+     "thy"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -364,9 +574,21 @@
     "qwen": "K",
     "gemma": "Kaz"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'K', 'gemma': 'Kaz'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "K",
+     "az",
+     "antz",
+     "akis"
+    ],
+    "gemma": [
+     "Kaz",
+     "ant",
+     "zak",
+     "is"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -379,9 +601,20 @@
     "qwen": "C",
     "gemma": "C"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'C', 'gemma': 'C'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "C",
+     "av",
+     "af",
+     "y"
+    ],
+    "gemma": [
+     "C",
+     "ava",
+     "fy"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -394,9 +627,18 @@
     "qwen": "E",
     "gemma": "Ely"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'E', 'gemma': 'Ely'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "E",
+     "ly",
+     "tis"
+    ],
+    "gemma": [
+     "Ely",
+     "tis"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -409,9 +651,18 @@
     "qwen": "P",
     "gemma": "Pam"
    },
-   "dropped": [
-    "rule 4: first token shorter than three characters {'qwen': 'P', 'gemma': 'Pam'}"
-   ]
+   "tokens": {
+    "qwen": [
+     "P",
+     "am",
+     "uk"
+    ],
+    "gemma": [
+     "Pam",
+     "uk"
+    ]
+   },
+   "dropped": []
   },
   {
    "family": "family4",
@@ -424,9 +675,19 @@
     "qwen": "H",
     "gemma": "Hik"
    },
+   "tokens": {
+    "qwen": [
+     "H",
+     "ik",
+     "met"
+    ],
+    "gemma": [
+     "Hik",
+     "met"
+    ]
+   },
    "dropped": [
-    "rule 2: the source says 'commonly known as Nâzım Hikmet'",
-    "rule 4: first token shorter than three characters {'qwen': 'H', 'gemma': 'Hik'}"
+    "rule 2: the source says 'commonly known as Nâzım Hikmet'"
    ]
   }
  ]
