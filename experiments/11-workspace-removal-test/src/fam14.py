@@ -72,7 +72,8 @@ class Family:
         self.zipf_cap, self.match = zipf_cap, match
         self.banned = sorted({b.lower() for L in self.langs for b in L["banned"]})
         all_auth = wrt.authors()
-        self.all_author_names = sorted({a["name"] for a in all_auth})
+        # filter 3 covers every name in authors.json, the dropped ones included (section 4)
+        self.all_author_names = sorted({a["name"] for a in wrt.authors(kept_only=False)})
         self.authors = {L["name_en"]: [a for a in all_auth if a["family"] == fam and a["language"] == L["name_en"]]
                         for L in self.langs}
         self.names = [L["name_en"] for L in self.langs]

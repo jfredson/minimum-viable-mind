@@ -14,8 +14,9 @@ and 4) and `src/supply_count_family2.py` (family 2). Their full results, with ev
 - **The cause is one rule: the Zipf cap on the next sentence's first word.** Section 4 uses a passage only if
   the first word of the next sentence is fairly rare in all five languages at once. But a sentence usually
   begins with an article or a pronoun ("Le", "Der", "El", "Ο"), and FLORES+ has only 562 articles. Across the
-  whole corpus, 26 articles in family 1, and 14 in family 4, have even one next sentence that meets the cap and
-  the frequency matching.
+  whole corpus, only 26 articles in family 1, and 14 in family 4, have even one next sentence that meets the cap
+  and the frequency matching at the base rules. After both relaxation steps it is 48 and 65, against the 160 per
+  family that the three slices need together.
 - **Family 2 (line length) yields nothing as the specification writes it, because of one word in its own task
   line.** With that line reworded, every book gives its full ten passages: 40 in the reserve slice, exactly the
   40 needed with no slack, and 130 in each half.
@@ -80,8 +81,9 @@ matching at 2.0, gives:
 | 4 | 30 | 70 | 60 |
 
 Family 4's reserve is still short, and half B falls to exactly 60 in both families, so the larger reserve buys
-little. Greek is family 4's scarcest language in every run, because its first words are matched against four
-languages in another alphabet.
+little. In the runs without the cap, Greek is family 4's scarcest language, which fits its first words being
+matched against four languages in another alphabet. Under the specification's own rules, Finnish and Turkish are
+sometimes scarcer.
 
 ## Family 2, line length
 
@@ -108,13 +110,37 @@ The reserve slice has exactly 40, so it has no slack: if a later check drops a r
 **One more fault found, which the rewording makes harmless for supply.** Section 8 says that for a one- or
 two-character answer, "words that merely begin with the letter ... do not count". But test 1 does count them when
 a tokeniser splits off the first letter as its own token: a word split as "f" + "jord" puts the token "f" at a word
-start. With the rewording, about 19% of passages still fail the no-copy rule on one of the five letters, mostly
-for this reason, and the books still give their full ten. So the count does not depend on it. It is reported for
-the generator's review, and nothing is changed for it.
+start. With the rewording, about half of the passages that reach the no-copy check still fail it (294 rejected,
+300 kept, across all 30 books). In a sample of eight books, 69 of the failures were a class letter split off as its
+own token at a word start, and 44 were a next word that already appears in the passage, which is the rule working
+as meant. The books still give their full ten, so the count does not depend on the letter fault. It is reported
+for the generator's review, and nothing is changed for it here.
+
+*(An earlier draft of this report gave "about 19%". The check found that figure did not match the data, and also
+that family 2's next word and stand-ins were being tested for copying without their leading space; that bug is
+fixed, and the counts above come from the corrected script.)*
 
 **Choices made in building family 2,** where the specification leaves the builder a choice, are listed at the head
 of `src/fam2.py` for review. For example, a stand-in word copies the first-letter capital of the next piece, and
 stretches holding Gutenberg's markup for italics or footnotes are not used.
+
+## Points the count depends on, named for review
+
+- **How equal shares are set.** Section 4 says each language's share is "set by the language with the fewest
+  usable passages", but each article goes to only one language, so a language's usable count is not what it can
+  actually get. The script takes the smallest count after the articles are shared out, which is the workable
+  reading. The one-pass sharing-out sometimes ends one share (five passages) below the best possible assignment:
+  family 1 without the cap, half A, 80 against 85; family 4 without the cap, halves A and B, 70 against 75.
+- **Which window is tried.** At each starting sentence, the script tries only the longest window of two to four
+  sentences that fits the length rule, which is how this count reads "as many as fit". If every window that fits
+  were tried, the no-cap halves would rise from 80 and 70 to 90 and 90 in family 1, and from 70 and 70 to 75 and 75
+  in family 4 (measured by the check). The reserve slices and the results under the specification's rules do not
+  change.
+- **Half B's seed.** The order in which half B's articles are shared out uses the generation seed, which is fixed
+  at registration. The count uses 3 in its place, so half B's figures could move by about one share either way.
+- **Rounding the cut.** Section 2 says 15%, but not how a fraction is rounded. For the 30 books, 15% is 4.5. The
+  script rounds half to the even number, giving 4 books (40 passages); rounding half up would give 5 (50
+  passages). For the 562 articles the question does not arise (84.3 rounds to 84 either way).
 
 ## What waits on John
 

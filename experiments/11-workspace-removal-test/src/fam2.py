@@ -166,11 +166,11 @@ def build_from(par, W, cls, rng):
         for x in cs:
             if wrt.no_copy_fail(prompts[t], x):
                 return None, 6
-    if wrt.no_copy_fail(prompts["routine"], nxt):
+    if wrt.no_copy_fail(prompts["routine"], " " + nxt, context=forced):
         return None, 6
     chosen = []
     for cand in pool:
-        if wrt.no_copy_fail(prompts["routine"], cand):
+        if wrt.no_copy_fail(prompts["routine"], " " + cand, context=forced):
             continue
         trial = ["\n", " " + nxt] + [" " + x for x in chosen + [cand]]
         if wrt.distinct_first_tokens_in_context(forced, trial):

@@ -144,14 +144,21 @@ class Prompt:
         return False
 
 
-def no_copy_fail(prompt, cand):
+def no_copy_fail(prompt, cand, context=None):
     """Spec section 8. Returns the reason a candidate fails, or None. `prompt` is a Prompt over the opening
-    line, the passage, the task line and any forced reply of the twin being checked."""
+    line, the passage, the task line and any forced reply of the twin being checked. Where section 8's table
+    scores the candidate after some text (family 2's forced reply), pass that text as `context` and the
+    candidate in its scored form (with its leading space): its first token is then read in that context."""
     c = strip_trailing(cand)
     for m in ("qwen", "gemma"):
-        ft = first_token(m, c)
+        if context is None:
+            ft = first_token(m, c)
+        else:
+            t = first_token_in_context(m, context, c)
+            ft = toks()[m].id_to_token(t[0]).replace("▁", " ").replace("Ġ", " ").lstrip(" ") if t else ""
         if ft and ft in prompt.tws[m]:
             return f"test 1: first token '{ft}' starts a word ({m})"
+    c = c.strip()
     letters = sum(ch.isalpha() for ch in c)
     if len(c) <= 2:
         if prompt.word_at_start(c, standalone=True):

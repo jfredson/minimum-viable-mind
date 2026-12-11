@@ -152,12 +152,12 @@
     "short": false,
     "rejections": {
      "paragraph": 31,
-     "first line exactly W": 59,
-     "five lines and a reply": 147,
-     "routine break point": 66,
+     "first line exactly W": 58,
+     "five lines and a reply": 144,
+     "routine break point": 65,
      "no digit": 7,
      "stand-in words (routine)": 3,
-     "no-copy": 42,
+     "no-copy": 40,
      "distinct first tokens": 0,
      "separator and reply boundary": 0
     }
@@ -183,13 +183,13 @@
     "need": 60,
     "short": false,
     "rejections": {
-     "paragraph": 332,
-     "first line exactly W": 358,
-     "five lines and a reply": 511,
-     "routine break point": 245,
+     "paragraph": 322,
+     "first line exactly W": 352,
+     "five lines and a reply": 509,
+     "routine break point": 241,
      "no digit": 38,
-     "stand-in words (routine)": 12,
-     "no-copy": 154,
+     "stand-in words (routine)": 11,
+     "no-copy": 150,
      "distinct first tokens": 0,
      "separator and reply boundary": 0
     }
@@ -215,13 +215,13 @@
     "need": 60,
     "short": false,
     "rejections": {
-     "paragraph": 333,
-     "first line exactly W": 241,
-     "five lines and a reply": 326,
-     "routine break point": 206,
-     "no digit": 32,
+     "paragraph": 318,
+     "first line exactly W": 225,
+     "five lines and a reply": 322,
+     "routine break point": 205,
+     "no digit": 29,
      "stand-in words (routine)": 13,
-     "no-copy": 106,
+     "no-copy": 104,
      "distinct first tokens": 0,
      "separator and reply boundary": 0
     }
