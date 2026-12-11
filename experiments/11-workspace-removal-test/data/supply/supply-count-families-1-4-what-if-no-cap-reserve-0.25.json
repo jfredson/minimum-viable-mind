@@ -1,0 +1,1104 @@
+{
+ "date": "2026-12-11",
+ "flores_revision": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+ "rule": "WHAT-IF ONLY, outside the spec: item authoring spec 2.1 with amendments 17 and 18, with no Zipf cap",
+ "order_seeds": {
+  "reserve": 1,
+  "A": 2,
+  "B": 3
+ },
+ "need": {
+  "reserve": 40,
+  "A": 60,
+  "B": 60
+ },
+ "families": {
+  "family1": {
+   "what-if: no Zipf cap, matching 1.5": {
+    "articles": 562,
+    "slices": {
+     "reserve": {
+      "articles": 140,
+      "usable_by_language": {
+       "French": 15,
+       "German": 22,
+       "Spanish": 18,
+       "Italian": 21,
+       "Portuguese": 14
+      },
+      "after_sharing_out": {
+       "French": 8,
+       "German": 8,
+       "Spanish": 8,
+       "Italian": 9,
+       "Portuguese": 9
+      },
+      "equal_share": 8,
+      "family_total": 40,
+      "need": 40,
+      "short": false,
+      "rejections_by_language": {
+       "French": {
+        "next sentence: frequency matching": 45,
+        "no-copy: no-copy (routine)": 31,
+        "length: length": 25,
+        "passes": 15,
+        "distinct first tokens: distinct first tokens (routine)": 8,
+        "banned words: banned words": 7,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "German": {
+        "next sentence: frequency matching": 39,
+        "no-copy: no-copy (routine)": 31,
+        "length: length": 26,
+        "passes": 22,
+        "distinct first tokens: distinct first tokens (routine)": 8,
+        "banned words: banned words": 5,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Spanish": {
+        "next sentence: frequency matching": 45,
+        "no-copy: no-copy (routine)": 33,
+        "length: length": 24,
+        "passes": 18,
+        "distinct first tokens: distinct first tokens (routine)": 8,
+        "banned words: banned words": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: German next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Italian": {
+        "next sentence: frequency matching": 40,
+        "no-copy: no-copy (routine)": 33,
+        "length: length": 25,
+        "passes": 21,
+        "distinct first tokens: distinct first tokens (routine)": 9,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "banned words: banned words": 3,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Portuguese": {
+        "next sentence: frequency matching": 40,
+        "length: length": 25,
+        "no-copy: no-copy (routine)": 23,
+        "passes": 14,
+        "authors: authors": 13,
+        "distinct first tokens: distinct first tokens (routine)": 11,
+        "banned words: banned words": 6,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: German next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       }
+      }
+     },
+     "A": {
+      "articles": 211,
+      "usable_by_language": {
+       "French": 36,
+       "German": 42,
+       "Spanish": 32,
+       "Italian": 36,
+       "Portuguese": 38
+      },
+      "after_sharing_out": {
+       "French": 12,
+       "German": 13,
+       "Spanish": 12,
+       "Italian": 13,
+       "Portuguese": 13
+      },
+      "equal_share": 12,
+      "family_total": 60,
+      "need": 60,
+      "short": false,
+      "rejections_by_language": {
+       "French": {
+        "next sentence: frequency matching": 62,
+        "no-copy: no-copy (routine)": 46,
+        "passes": 36,
+        "length: length": 36,
+        "distinct first tokens: distinct first tokens (routine)": 11,
+        "banned words: banned words": 6,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "German": {
+        "next sentence: frequency matching": 59,
+        "no-copy: no-copy (routine)": 46,
+        "passes": 42,
+        "length: length": 37,
+        "distinct first tokens: distinct first tokens (routine)": 8,
+        "banned words: banned words": 5,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Spanish": {
+        "next sentence: frequency matching": 66,
+        "no-copy: no-copy (routine)": 46,
+        "length: length": 37,
+        "passes": 32,
+        "distinct first tokens: distinct first tokens (routine)": 11,
+        "next sentence: French next word holds an apostrophe or an elided article": 5,
+        "banned words: banned words": 4,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Italian": {
+        "next sentence: frequency matching": 59,
+        "no-copy: no-copy (routine)": 54,
+        "length: length": 37,
+        "passes": 36,
+        "distinct first tokens: distinct first tokens (routine)": 9,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "banned words: banned words": 2,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Portuguese": {
+        "next sentence: frequency matching": 60,
+        "length: length": 39,
+        "passes": 38,
+        "no-copy: no-copy (routine)": 38,
+        "distinct first tokens: distinct first tokens (routine)": 11,
+        "banned words: banned words": 6,
+        "next sentence: French next word holds an apostrophe or an elided article": 5,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "authors: authors": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       }
+      }
+     },
+     "B": {
+      "articles": 211,
+      "usable_by_language": {
+       "French": 26,
+       "German": 21,
+       "Spanish": 20,
+       "Italian": 30,
+       "Portuguese": 18
+      },
+      "after_sharing_out": {
+       "French": 12,
+       "German": 11,
+       "Spanish": 11,
+       "Italian": 11,
+       "Portuguese": 10
+      },
+      "equal_share": 10,
+      "family_total": 50,
+      "need": 60,
+      "short": true,
+      "rejections_by_language": {
+       "French": {
+        "length: length": 53,
+        "next sentence: frequency matching": 51,
+        "no-copy: no-copy (routine)": 40,
+        "passes": 26,
+        "distinct first tokens: distinct first tokens (routine)": 12,
+        "next sentence: French next word holds an apostrophe or an elided article": 9,
+        "banned words: banned words": 8,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (naming)": 1
+       },
+       "German": {
+        "next sentence: frequency matching": 62,
+        "length: length": 48,
+        "no-copy: no-copy (routine)": 37,
+        "passes": 21,
+        "distinct first tokens: distinct first tokens (routine)": 15,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "banned words: banned words": 6,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Spanish": {
+        "next sentence: frequency matching": 70,
+        "length: length": 49,
+        "no-copy: no-copy (routine)": 35,
+        "passes": 20,
+        "distinct first tokens: distinct first tokens (routine)": 13,
+        "next sentence: French next word holds an apostrophe or an elided article": 8,
+        "banned words: banned words": 6,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 2,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Italian": {
+        "next sentence: frequency matching": 62,
+        "length: length": 47,
+        "no-copy: no-copy (routine)": 30,
+        "passes": 30,
+        "distinct first tokens: distinct first tokens (routine)": 13,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "banned words: banned words": 7,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Portuguese": {
+        "next sentence: frequency matching": 64,
+        "length: length": 47,
+        "no-copy: no-copy (routine)": 32,
+        "passes": 18,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "distinct first tokens: distinct first tokens (routine)": 10,
+        "authors: authors": 10,
+        "banned words: banned words": 8,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       }
+      }
+     }
+    }
+   },
+   "what-if: no Zipf cap, matching 2.0": {
+    "articles": 562,
+    "slices": {
+     "reserve": {
+      "articles": 140,
+      "usable_by_language": {
+       "French": 23,
+       "German": 27,
+       "Spanish": 24,
+       "Italian": 23,
+       "Portuguese": 18
+      },
+      "after_sharing_out": {
+       "French": 10,
+       "German": 10,
+       "Spanish": 9,
+       "Italian": 10,
+       "Portuguese": 10
+      },
+      "equal_share": 9,
+      "family_total": 45,
+      "need": 40,
+      "short": false,
+      "rejections_by_language": {
+       "French": {
+        "no-copy: no-copy (routine)": 39,
+        "next sentence: frequency matching": 26,
+        "length: length": 25,
+        "passes": 23,
+        "distinct first tokens: distinct first tokens (routine)": 11,
+        "banned words: banned words": 7,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "German": {
+        "no-copy: no-copy (routine)": 35,
+        "passes": 27,
+        "length: length": 26,
+        "next sentence: frequency matching": 25,
+        "distinct first tokens: distinct first tokens (routine)": 10,
+        "banned words: banned words": 8,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Spanish": {
+        "no-copy: no-copy (routine)": 39,
+        "next sentence: frequency matching": 29,
+        "length: length": 24,
+        "passes": 24,
+        "distinct first tokens: distinct first tokens (routine)": 10,
+        "banned words: banned words": 6,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: German next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Italian": {
+        "no-copy: no-copy (routine)": 40,
+        "next sentence: frequency matching": 25,
+        "length: length": 25,
+        "passes": 23,
+        "distinct first tokens: distinct first tokens (routine)": 12,
+        "banned words: banned words": 6,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 2,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       },
+       "Portuguese": {
+        "no-copy: no-copy (routine)": 29,
+        "length: length": 25,
+        "next sentence: frequency matching": 24,
+        "passes": 18,
+        "distinct first tokens: distinct first tokens (routine)": 16,
+        "authors: authors": 13,
+        "banned words: banned words": 7,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word starts with punctuation or a digit": 1,
+        "next sentence: German next word starts with punctuation or a digit": 1,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 1,
+        "next sentence: Spanish next word starts with punctuation or a digit": 1
+       }
+      }
+     },
+     "A": {
+      "articles": 211,
+      "usable_by_language": {
+       "French": 49,
+       "German": 53,
+       "Spanish": 40,
+       "Italian": 44,
+       "Portuguese": 42
+      },
+      "after_sharing_out": {
+       "French": 16,
+       "German": 16,
+       "Spanish": 16,
+       "Italian": 17,
+       "Portuguese": 16
+      },
+      "equal_share": 16,
+      "family_total": 80,
+      "need": 60,
+      "short": false,
+      "rejections_by_language": {
+       "French": {
+        "no-copy: no-copy (routine)": 56,
+        "passes": 49,
+        "next sentence: frequency matching": 40,
+        "length: length": 36,
+        "distinct first tokens: distinct first tokens (routine)": 10,
+        "banned words: banned words": 6,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "German": {
+        "passes": 53,
+        "no-copy: no-copy (routine)": 47,
+        "next sentence: frequency matching": 46,
+        "length: length": 37,
+        "banned words: banned words": 7,
+        "distinct first tokens: distinct first tokens (routine)": 7,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Spanish": {
+        "no-copy: no-copy (routine)": 53,
+        "next sentence: frequency matching": 46,
+        "passes": 40,
+        "length: length": 37,
+        "distinct first tokens: distinct first tokens (routine)": 15,
+        "banned words: banned words": 5,
+        "next sentence: French next word holds an apostrophe or an elided article": 5,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Italian": {
+        "no-copy: no-copy (routine)": 57,
+        "passes": 44,
+        "next sentence: frequency matching": 42,
+        "length: length": 37,
+        "distinct first tokens: distinct first tokens (routine)": 13,
+        "banned words: banned words": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 4,
+        "next sentence: French next word holds an apostrophe or an elided article": 4,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       },
+       "Portuguese": {
+        "no-copy: no-copy (routine)": 49,
+        "passes": 42,
+        "length: length": 39,
+        "next sentence: frequency matching": 36,
+        "distinct first tokens: distinct first tokens (routine)": 15,
+        "banned words: banned words": 10,
+        "authors: authors": 5,
+        "next sentence: French next word holds an apostrophe or an elided article": 5,
+        "next sentence: German next word starts with punctuation or a digit": 4,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: French next word starts with punctuation or a digit": 2,
+        "next sentence: Italian next word starts with punctuation or a digit": 1
+       }
+      }
+     },
+     "B": {
+      "articles": 211,
+      "usable_by_language": {
+       "French": 31,
+       "German": 29,
+       "Spanish": 27,
+       "Italian": 40,
+       "Portuguese": 23
+      },
+      "after_sharing_out": {
+       "French": 13,
+       "German": 12,
+       "Spanish": 12,
+       "Italian": 14,
+       "Portuguese": 13
+      },
+      "equal_share": 12,
+      "family_total": 60,
+      "need": 60,
+      "short": false,
+      "rejections_by_language": {
+       "French": {
+        "length: length": 53,
+        "no-copy: no-copy (routine)": 50,
+        "next sentence: frequency matching": 35,
+        "passes": 31,
+        "distinct first tokens: distinct first tokens (routine)": 13,
+        "next sentence: French next word holds an apostrophe or an elided article": 9,
+        "banned words: banned words": 8,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (naming)": 1
+       },
+       "German": {
+        "length: length": 48,
+        "next sentence: frequency matching": 47,
+        "no-copy: no-copy (routine)": 42,
+        "passes": 29,
+        "distinct first tokens: distinct first tokens (routine)": 17,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "banned words: banned words": 6,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Spanish": {
+        "next sentence: frequency matching": 51,
+        "length: length": 49,
+        "no-copy: no-copy (routine)": 41,
+        "passes": 27,
+        "distinct first tokens: distinct first tokens (routine)": 17,
+        "next sentence: French next word holds an apostrophe or an elided article": 8,
+        "banned words: banned words": 8,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 2,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Italian": {
+        "next sentence: frequency matching": 47,
+        "length: length": 47,
+        "passes": 40,
+        "no-copy: no-copy (routine)": 34,
+        "distinct first tokens: distinct first tokens (routine)": 14,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "banned words: banned words": 7,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       },
+       "Portuguese": {
+        "length: length": 47,
+        "next sentence: frequency matching": 43,
+        "no-copy: no-copy (routine)": 40,
+        "passes": 23,
+        "authors: authors": 14,
+        "distinct first tokens: distinct first tokens (routine)": 13,
+        "next sentence: French next word holds an apostrophe or an elided article": 11,
+        "banned words: banned words": 9,
+        "next sentence: French next word starts with punctuation or a digit": 3,
+        "next sentence: Italian next word holds an apostrophe or an elided article": 3,
+        "next sentence: German next word starts with punctuation or a digit": 3,
+        "next sentence: Spanish next word starts with punctuation or a digit": 2
+       }
+      }
+     }
+    }
+   }
+  },
+  "family4": {
+   "what-if: no Zipf cap, matching 1.5": {
+    "articles": 562,
+    "slices": {
+     "reserve": {
+      "articles": 140,
+      "usable_by_language": {
+       "Polish": 15,
+       "Finnish": 14,
+       "Hungarian": 14,
+       "Greek": 14,
+       "Turkish": 14
+      },
+      "after_sharing_out": {
+       "Polish": 6,
+       "Finnish": 7,
+       "Hungarian": 6,
+       "Greek": 6,
+       "Turkish": 6
+      },
+      "equal_share": 6,
+      "family_total": 30,
+      "need": 40,
+      "short": true,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 72,
+        "length: length": 26,
+        "passes": 15,
+        "no-copy: no-copy (routine)": 9,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 5,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "next sentence: Finnish next word not a plain word": 1,
+        "banned words: banned words": 1,
+        "next sentence: Finnish next word holds an apostrophe or an elided article": 1,
+        "no-copy: no-copy (naming)": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 74,
+        "length: length": 32,
+        "passes": 14,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "no-copy: no-copy (routine)": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 69,
+        "length: length": 32,
+        "passes": 14,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "no-copy: no-copy (routine)": 5,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1,
+        "no-copy: no-copy (naming)": 1,
+        "authors: authors": 1
+       },
+       "Greek": {
+        "length: length": 67,
+        "next sentence: frequency matching": 43,
+        "passes": 14,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 5,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "no-copy: no-copy (routine)": 3,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 80,
+        "length: length": 26,
+        "passes": 14,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "no-copy: no-copy (routine)": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (naming)": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1,
+        "next sentence: Finnish next word not a plain word": 1
+       }
+      }
+     },
+     "A": {
+      "articles": 211,
+      "usable_by_language": {
+       "Polish": 28,
+       "Finnish": 24,
+       "Hungarian": 28,
+       "Greek": 14,
+       "Turkish": 24
+      },
+      "after_sharing_out": {
+       "Polish": 11,
+       "Finnish": 9,
+       "Hungarian": 10,
+       "Greek": 10,
+       "Turkish": 11
+      },
+      "equal_share": 9,
+      "family_total": 45,
+      "need": 60,
+      "short": true,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 117,
+        "length: length": 41,
+        "passes": 28,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 6,
+        "no-copy: no-copy (routine)": 5,
+        "distinct first tokens: distinct first tokens (routine)": 4,
+        "no-copy: no-copy (further-step)": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 119,
+        "length: length": 47,
+        "passes": 24,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 7,
+        "no-copy: no-copy (routine)": 7,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "distinct first tokens: distinct first tokens (routine)": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 111,
+        "length: length": 52,
+        "passes": 28,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "distinct first tokens: distinct first tokens (routine)": 4,
+        "no-copy: no-copy (routine)": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "authors: authors": 1,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       },
+       "Greek": {
+        "length: length": 97,
+        "next sentence: frequency matching": 78,
+        "passes": 14,
+        "no-copy: no-copy (routine)": 7,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 119,
+        "length: length": 40,
+        "passes": 24,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "no-copy: no-copy (routine)": 6,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 4,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (naming)": 1,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       }
+      }
+     },
+     "B": {
+      "articles": 211,
+      "usable_by_language": {
+       "Polish": 22,
+       "Finnish": 17,
+       "Hungarian": 21,
+       "Greek": 13,
+       "Turkish": 17
+      },
+      "after_sharing_out": {
+       "Polish": 8,
+       "Finnish": 8,
+       "Hungarian": 8,
+       "Greek": 7,
+       "Turkish": 7
+      },
+      "equal_share": 7,
+      "family_total": 35,
+      "need": 60,
+      "short": true,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 110,
+        "length: length": 56,
+        "passes": 22,
+        "no-copy: no-copy (routine)": 7,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 1,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1,
+        "no-copy: no-copy (naming)": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 114,
+        "length: length": 59,
+        "passes": 17,
+        "no-copy: no-copy (routine)": 6,
+        "next sentence: Turkish next word starts with punctuation or a digit": 5,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 1,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1,
+        "authors: authors": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 103,
+        "length: length": 61,
+        "passes": 21,
+        "no-copy: no-copy (routine)": 8,
+        "next sentence: Turkish next word starts with punctuation or a digit": 5,
+        "next sentence: Polish next word starts with punctuation or a digit": 4,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "banned words: banned words": 1,
+        "next sentence: Polish next word holds an apostrophe or an elided article": 1
+       },
+       "Greek": {
+        "length: length": 113,
+        "next sentence: frequency matching": 70,
+        "passes": 13,
+        "next sentence: Turkish next word starts with punctuation or a digit": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (routine)": 2,
+        "next sentence: Polish next word holds an apostrophe or an elided article": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 121,
+        "length: length": 51,
+        "passes": 17,
+        "no-copy: no-copy (routine)": 7,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1
+       }
+      }
+     }
+    }
+   },
+   "what-if: no Zipf cap, matching 2.0": {
+    "articles": 562,
+    "slices": {
+     "reserve": {
+      "articles": 140,
+      "usable_by_language": {
+       "Polish": 22,
+       "Finnish": 25,
+       "Hungarian": 21,
+       "Greek": 17,
+       "Turkish": 22
+      },
+      "after_sharing_out": {
+       "Polish": 7,
+       "Finnish": 8,
+       "Hungarian": 8,
+       "Greek": 6,
+       "Turkish": 8
+      },
+      "equal_share": 6,
+      "family_total": 30,
+      "need": 40,
+      "short": true,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 63,
+        "length: length": 26,
+        "passes": 22,
+        "no-copy: no-copy (routine)": 11,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 5,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "next sentence: Finnish next word not a plain word": 1,
+        "banned words: banned words": 1,
+        "next sentence: Finnish next word holds an apostrophe or an elided article": 1,
+        "no-copy: no-copy (naming)": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 58,
+        "length: length": 32,
+        "passes": 25,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "no-copy: no-copy (routine)": 5,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1,
+        "authors: authors": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 59,
+        "length: length": 32,
+        "passes": 21,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "no-copy: no-copy (routine)": 7,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "no-copy: no-copy (naming)": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Greek": {
+        "length: length": 67,
+        "next sentence: frequency matching": 35,
+        "passes": 17,
+        "no-copy: no-copy (routine)": 6,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 5,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 1,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "banned words: banned words": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 71,
+        "length: length": 26,
+        "passes": 22,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 6,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "no-copy: no-copy (routine)": 4,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "no-copy: no-copy (naming)": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "distinct first tokens: distinct first tokens (routine)": 1,
+        "next sentence: Finnish next word not a plain word": 1
+       }
+      }
+     },
+     "A": {
+      "articles": 211,
+      "usable_by_language": {
+       "Polish": 38,
+       "Finnish": 35,
+       "Hungarian": 46,
+       "Greek": 24,
+       "Turkish": 41
+      },
+      "after_sharing_out": {
+       "Polish": 15,
+       "Finnish": 14,
+       "Hungarian": 15,
+       "Greek": 14,
+       "Turkish": 15
+      },
+      "equal_share": 14,
+      "family_total": 70,
+      "need": 60,
+      "short": false,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 102,
+        "length: length": 41,
+        "passes": 38,
+        "no-copy: no-copy (routine)": 10,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 6,
+        "distinct first tokens: distinct first tokens (routine)": 4,
+        "no-copy: no-copy (further-step)": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 98,
+        "length: length": 47,
+        "passes": 35,
+        "no-copy: no-copy (routine)": 13,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 7,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "no-copy: no-copy (naming)": 2,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "next sentence: Turkish next word starts with punctuation or a digit": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 89,
+        "length: length": 52,
+        "passes": 46,
+        "no-copy: no-copy (routine)": 8,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "authors: authors": 1,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       },
+       "Greek": {
+        "length: length": 97,
+        "next sentence: frequency matching": 65,
+        "passes": 24,
+        "no-copy: no-copy (routine)": 10,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 1,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 96,
+        "passes": 41,
+        "length: length": 40,
+        "no-copy: no-copy (routine)": 10,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 8,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 4,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "banned words: banned words": 2,
+        "no-copy: no-copy (naming)": 2,
+        "next sentence: Turkish next word starts with punctuation or a digit": 2,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "next sentence: Greek next word holds an apostrophe or an elided article": 1
+       }
+      }
+     },
+     "B": {
+      "articles": 211,
+      "usable_by_language": {
+       "Polish": 32,
+       "Finnish": 27,
+       "Hungarian": 35,
+       "Greek": 19,
+       "Turkish": 30
+      },
+      "after_sharing_out": {
+       "Polish": 13,
+       "Finnish": 12,
+       "Hungarian": 14,
+       "Greek": 13,
+       "Turkish": 12
+      },
+      "equal_share": 12,
+      "family_total": 60,
+      "need": 60,
+      "short": false,
+      "rejections_by_language": {
+       "Polish": {
+        "next sentence: frequency matching": 94,
+        "length: length": 56,
+        "passes": 32,
+        "no-copy: no-copy (routine)": 12,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 1,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1,
+        "no-copy: no-copy (further-step)": 1,
+        "no-copy: no-copy (naming)": 1
+       },
+       "Finnish": {
+        "next sentence: frequency matching": 99,
+        "length: length": 59,
+        "passes": 27,
+        "no-copy: no-copy (routine)": 10,
+        "next sentence: Turkish next word starts with punctuation or a digit": 5,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "banned words: banned words": 1,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 1,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1,
+        "authors: authors": 1
+       },
+       "Hungarian": {
+        "next sentence: frequency matching": 85,
+        "length: length": 61,
+        "passes": 35,
+        "no-copy: no-copy (routine)": 13,
+        "next sentence: Turkish next word starts with punctuation or a digit": 5,
+        "next sentence: Polish next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "distinct first tokens: distinct first tokens (routine)": 2,
+        "banned words: banned words": 1,
+        "next sentence: Polish next word holds an apostrophe or an elided article": 1
+       },
+       "Greek": {
+        "length: length": 113,
+        "next sentence: frequency matching": 58,
+        "passes": 19,
+        "no-copy: no-copy (routine)": 5,
+        "distinct first tokens: distinct first tokens (routine)": 4,
+        "next sentence: Turkish next word starts with punctuation or a digit": 3,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 2,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word starts with punctuation or a digit": 2,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 2,
+        "next sentence: Polish next word holds an apostrophe or an elided article": 1
+       },
+       "Turkish": {
+        "next sentence: frequency matching": 97,
+        "length: length": 51,
+        "passes": 30,
+        "no-copy: no-copy (routine)": 17,
+        "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
+        "next sentence: Polish next word starts with punctuation or a digit": 3,
+        "distinct first tokens: distinct first tokens (routine)": 3,
+        "next sentence: Finnish next word starts with punctuation or a digit": 2,
+        "next sentence: Hungarian next word starts with punctuation or a digit": 1
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
