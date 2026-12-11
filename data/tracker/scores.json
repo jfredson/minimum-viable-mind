@@ -5,16 +5,15 @@
     "gemini"
   ],
   "judgement_status": {
-    "agreed": 121,
+    "agreed": 122,
     "ruled": 44,
-    "one-reader": 2,
-    "disagreed": 0,
+    "one-reader": 0,
+    "disagreed": 1,
     "open-for-john": 0,
     "unread": 0,
     "superseded": 6
   },
   "unsettled": [
-    "com-lo-ast-covary",
     "out-lo-ast-covary"
   ],
   "theories": {
@@ -306,9 +305,9 @@
     "ast": {
       "name": "Attention schema theory",
       "judgement_status": {
-        "agreed": 10,
+        "agreed": 11,
         "ruled": 6,
-        "one-reader": 2
+        "disagreed": 1
       },
       "one_reader_only": false,
       "testability": 66.7,
