@@ -957,3 +957,29 @@ the options were the count's, so authorship is mixed.
 Both halves of every family reach the design's 60.
 
 **What does not change.** Everything else in sections 2, 4 and 5, and amendments 17 and 18.
+
+## 20. Amendment, 2026-12-11: John's two rulings on the answer lists
+
+**Why.** The content lists' check (`docs/reviews/2026-12-11-workspace-test-content-lists-check-claude-code.md`,
+findings 2 and 4) raised two questions that section 3 and section 7 leave to John. He ruled on both on 2026-12-11:
+"Yes, both". The recommendations were the author's, so authorship is mixed.
+
+**1. Rust stays, with Mozilla as its "first developed at" answer.**
+- **The question.** Section 7 keeps Rust only if its source supports "first developed at Mozilla" in plain terms.
+  Its Wikipedia article (read 2026-11-27, saved in `data/sources/`) says Graydon Hoare "created Rust in 2006 while
+  working at Mozilla, which officially sponsored the project in 2009". The same article also says Rust began as his
+  personal project, written in his free time.
+- **The ruling.** That source is plain enough. None of the four wrong answers (Microsoft, Google, JetBrains, EPFL)
+  could be right under any reading, so the item is not contested between its candidates.
+- **The result.** Family 3 keeps its five languages, and does not return to review.
+
+**2. The authors' rule 1: a nationality sentence counts.**
+- **The question.** Rule 1 asks that an author wrote mainly in the language, "by the source's account". For several
+  authors the best source sentence gives only a nationality, for example "a French novelist and playwright".
+- **The ruling.** A source sentence giving the author's nationality counts as the language they wrote in, unless the
+  source names another language they wrote in.
+- **The result.** Pessoa stays dropped: his source says he published four books in English and one in Portuguese.
+  The other 26 authors stand, each with the sentence saved in
+  `data/sources/author_language_sentences_2026-12-11.json`.
+
+**What does not change.** Everything else in sections 3 and 7, and amendments 17 to 19.
