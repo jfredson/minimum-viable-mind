@@ -1,6 +1,6 @@
 {
  "written": "2026-12-11",
- "note": "Family 3's template content (item authoring spec, section 7), written by the author. Kotlin and Scala 3 get no import lines: every standard import path in those languages begins with kotlin., java. or scala., which section 7 forbids, and section 7 allows at most two, so none is a valid number.",
+ "note": "Family 3's template content (item authoring spec, section 7), written by the author. Kotlin and Scala 3 get no import lines: every standard import path in those languages begins with kotlin., java. or scala., which section 7 forbids, and section 7 allows at most two, so none is a valid number. On 2026-12-11 the orchard's field \"yield\" was renamed \"harvest\": \"yield\" is a reserved word in Rust, so every Rust snippet with that field failed to parse.",
  "subjects": [
   {
    "subject": "inventory",
@@ -402,7 +402,7 @@
        "kind": "whole"
       },
       {
-       "words": "yield",
+       "words": "harvest",
        "kind": "decimal"
       },
       {

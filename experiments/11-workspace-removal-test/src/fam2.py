@@ -200,10 +200,50 @@ def build_from(par, W, cls, rng):
         for x in cs:
             if not wrt.reply_boundary_ok(users[t], x):
                 return None, 8
+    fits = fits_twin(passage, reply_line, W, rng, used, users["routine"])
     return {"W": W, "class": cls, "passage": passage, "forced": forced, "next": nxt, "routine": routine,
-            "further": further, "naming": naming,
+            "further": further, "naming": naming, "fits": fits,
             "tokens": {m: wrt.n_tokens(m, passage) for m in ("qwen", "gemma")},
             "lines": lines}, None
+
+
+def fits_twin(passage, reply_line, W, rng, used, routine_user):
+    """The fits twin (section 5; reported only, deciding nothing): the same passage and task line, with the forced
+    reply stopped earlier, at a column where the next piece fits, 2 to 6 characters short of W, its last forced piece
+    ending in a letter. Right answer: the next piece; wrong: the line break and three stand-ins matched to that piece.
+    Checked only against its own prompt (RT-583). Returns the twin, or the reason it was dropped."""
+    options = []
+    for k in range(1, len(reply_line)):
+        forced = " ".join(reply_line[:k])
+        nxt = reply_line[k]
+        short = W - (len(forced) + 1 + len(nxt))
+        if 2 <= short <= 6 and forced[-1].isalpha():
+            options.append((forced, nxt))
+    if not options:
+        return {"dropped": "no stopping point 2 to 6 characters short of the width"}
+    forced, nxt = rng.choice(options)
+    P = wrt.Prompt(routine_user + "\n" + forced)
+    if wrt.no_copy_fail(P, " " + nxt, context=forced):
+        return {"dropped": "no-copy (the next piece)"}
+    pool = stand_ins(nxt, rng, used)
+    if not pool:
+        return {"dropped": "stand-in words"}
+    chosen = []
+    for cand in pool:
+        if wrt.no_copy_fail(P, " " + cand, context=forced):
+            continue
+        trial = [" " + nxt, "\n"] + [" " + x for x in chosen + [cand]]
+        if wrt.distinct_first_tokens_in_context(forced, trial):
+            chosen.append(cand)
+        if len(chosen) == 3:
+            break
+    if len(chosen) < 3:
+        return {"dropped": "stand-in words"}
+    cands = [" " + nxt, "\n"] + [" " + x for x in chosen]
+    for x in cands:
+        if not wrt.reply_boundary_ok(routine_user, x, forced):
+            return {"dropped": "reply boundary"}
+    return {"forced": forced, "candidates": cands, "right": 0}
 
 
 def build_book(book_id, seed, limit=PER_BOOK):
