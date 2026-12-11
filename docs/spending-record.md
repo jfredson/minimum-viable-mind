@@ -39,7 +39,7 @@ below, which are not in it.
 | Google, the Stage 3 grid's Gemini arm, 2026-08-02 | $49.77 | Billed: Google Cloud's August bill |
 | Anthropic, the Stage 3 grid's Claude arm, 2026-08-02 | at least $40.56 | Billed in part: two of the three automatic top-ups the run set off; the third is untraced |
 | API calls from 2026-10-07 to 2026-10-19 (the poll, Gate A tier 2, the battery rehearsal, the far-end repair) | about $24.72 to $44.32 | Estimated from token counts or the runner's records; the true bills are on the vendors' consoles |
-| Google, the theories tracker's second reader, 2026-11-20 to 2026-12-10 (159 answered calls, 7 more that returned no answer) | $6.93 | Worked out from the token counts Google returned with every call, at Google's published price for the day; the true bill is on Google's console |
+| Google, the theories tracker's second reader, 2026-11-20 to 2026-12-10 (205 answered calls, and 6 more that returned no answer: 5 that used up their output allowance and 1 that timed out) | $6.93 | Worked out from the token counts Google returned with every call, at Google's published price for the day; the true bill is on Google's console |
 | **Total traced** | **about $446.76 to $466.36** | the range comes only from the estimates in the fourth line |
 
 Of that, about $415.11 is billed or measured (the rented machines, the
@@ -53,9 +53,13 @@ $439). What it adds since then: $20.40 on RunPod (the balance fell from
 $65.62 to $45.22: five loop-removal-test machines, about $8.91, and about
 $11.49 of storage on days with no machine) and $6.93 on Google.
 
-**Out of pocket and from credits.** Only the battery rehearsal's and the
-far-end repair's Anthropic calls are recorded as paid from John's Max-plan
-credits (about $13.06, plus a share of the repair's $1.12). Everything else
+**Out of pocket and from credits.** Only the battery rehearsal's second
+start and the far-end repair are recorded as paying their Anthropic calls
+from John's Max-plan credits: a share of the rehearsal's Anthropic total of
+about $13.06, and a share of the repair's $1.12. The rehearsal's first start
+went through the older key in the default workspace, before the project's
+own workspace existed (see "Which key and which pocket" below), so its
+Anthropic calls are not recorded as paid from credits. Everything else
 in the total is not recorded as paid from credits; the poll's Anthropic call, for one, drew on the same organisation balance the credits now cover.
 
 ## Every line, by vendor
@@ -74,11 +78,11 @@ in the total is not recorded as paid from credits; the poll's Anthropic call, fo
 | 2026-10-04 | Four development runs of the successor experiment, on models of 10 million adjustable numbers | John's go for the development runs, quoted in the rows | $1.47 | compute ledger, the four rows of 2026-10-04 |
 | 2026-10-09 | Three verification reruns of the successor experiment, same size | The registered repair, about $1.14 approved; billed $0.16 over at the $1.19 hourly rate | $1.30 | compute ledger, the three rows of 2026-10-09 |
 | 2026-10-24 | The split removal test's two free fixes, moved off the Mac | "Go on RunPod for the rest of the Minimum Viable Mind run, up to $2…" (John, relayed by the fourth weekend master session) | about $0.77 | `experiments/09-split-removal-test/rehearsal/fixes-findings-2026-10-24.md`; the row in the table further down |
-| 2026-11-21 | The loop removal test, step 4a, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $8" for an RTX 5090, then, with no 5090 free, "Full PRO 6000, $15" (John, 2026-11-21) | $3.61 (balance $59.04 before, $55.43 after; pod `owz9imevb2axdq`, 21:27:01 to 22:47:40 UTC) | `experiments/10-loop-removal-test/step4a-runbook.md`; the row in the table further down |
-| 2026-11-21 | The loop removal test, the answer-only scoring trial, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $5" (John, 2026-11-21) | $0.56 (balance $55.40 before, $54.84 after; pod `foxsrxnhgmi1xo`, 22:54:45 to 23:07:27 UTC) | `experiments/10-loop-removal-test/scoring-trial-priced-proposal-2026-11-21.md`; the row in the table further down |
-| 2026-11-21 | The loop removal test, the chained-lookup calibration trial, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $3" (John, 2026-11-21) | about $0.28 (6 minutes 19 seconds at $2.69 an hour; pod `bv7fg322jpjvui`, 23:14:51 to 23:21:10 UTC; the balance had fallen $0.10 at first reading) | `experiments/10-loop-removal-test/chain-calibration-priced-proposal-2026-11-21.md`; the row in the table further down |
-| 2026-11-23 | The loop removal test, step 4b (the measurement rehearsal), on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $20" (John, 2026-11-23) | about $1.93 (43 minutes at $2.69 an hour; pod `u0sk3t5ioug90x`; the balance had fallen $1.81 at first reading) | `experiments/10-loop-removal-test/step4b-priced-proposal-2026-11-23.md`; the row in the table further down |
-| 2026-11-24 | The loop removal test, the step-4b rerun on the pilot rebuilt for design version 0.14, scored by margin, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $10" (John, 2026-11-24) | about $2.53 (56 minutes at $2.69 an hour; pod `tnkqyhw5g8117e`; the balance had fallen $2.43 at first reading) | `experiments/10-loop-removal-test/step4b-rerun-priced-proposal-2026-11-23.md` and its addendum; the row in the table further down |
+| 2026-11-21 | The loop removal test, step 4a, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $8" for an RTX 5090, then, with no 5090 free, "Full PRO 6000, $15" (John, 2026-11-21) | $3.61 (balance $59.04 before, $55.43 after; pod `owz9imevb2axdq`, 21:27:01 to 22:47:40 UTC) | `experiments/10-loop-removal-test/step4a-findings-2026-11-21.md`; the row in the table further down |
+| 2026-11-21 | The loop removal test, the answer-only scoring trial, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $5" (John, 2026-11-21) | $0.56 (balance $55.40 before, $54.84 after; pod `foxsrxnhgmi1xo`, 22:54:45 to 23:07:27 UTC) | `experiments/10-loop-removal-test/scoring-trial-findings-2026-11-21.md`; the row in the table further down |
+| 2026-11-21 | The loop removal test, the chained-lookup calibration trial, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $3" (John, 2026-11-21) | about $0.28 (6 minutes 19 seconds at $2.69 an hour; pod `bv7fg322jpjvui`, 23:14:51 to 23:21:10 UTC; the balance had fallen $0.10 at first reading) | `experiments/10-loop-removal-test/chain-calibration-findings-2026-11-21.md`; the row in the table further down |
+| 2026-11-23 | The loop removal test, step 4b (the measurement rehearsal), on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $20" (John, 2026-11-23) | about $1.93 (43 minutes at $2.69 an hour; pod `u0sk3t5ioug90x`; the balance had fallen $1.81 at first reading) | `experiments/10-loop-removal-test/step4b-findings-2026-11-23.md`; the row in the table further down |
+| 2026-11-24 | The loop removal test, the step-4b rerun on the pilot rebuilt for design version 0.14, scored by margin, on one RTX PRO 6000 Blackwell (96 GB) | "Go, up to $10" (John, 2026-11-24) | about $2.53 (56 minutes at $2.69 an hour; pod `tnkqyhw5g8117e`; the balance had fallen $2.43 at first reading) | `experiments/10-loop-removal-test/step4b-rerun-findings-2026-11-24.md`; the row in the table further down |
 | 2026-09-17 to 2026-10-24 | Storage for the network volume on days with no machine, which has no ledger row | **None.** It is a standing charge, about $0.24 a day since late September | about $10.12, by subtraction | the balance of $65.62 after the machine of 2026-10-24 ($370.00 − $65.62 = $304.38) less every row above it |
 | 2026-10-25 to 2026-12-11 | The same storage charge, on every day with no machine | **None**, as above. RunPod's account showed a standing charge of $0.013 an hour on 2026-12-11, with no machine running | about $11.49, by subtraction | the balance's fall from $65.62 to $45.22 (`runpodctl me`, 2026-12-11), $20.40, less the five machine rows of 2026-11-21 to 2026-11-24 ($8.91) |
 | **All rented machines** | | | **$324.78** | $370.00 put in, less the balance of $45.22 on 2026-12-11 |
@@ -163,6 +167,14 @@ so they are **not in the total**.
    would confirm it; a session could not reach that page from this Mac on
    2026-12-11 (the address RunPod's tool uses for billing did not resolve).
 
+7. **A refund RunPod may still owe.** On 2026-08-16 a request for a $17.82
+   credit went to RunPod for the pilot that ran past its safety cut-off
+   (worklog entry "RunPod overrun ticket submitted", `6064f708`;
+   `experiments/06-mvm-0a-constructed-self-index/runpod-ticket-overrun.md`).
+   No outcome is on record, and the balances show no credit landing. If one
+   ever lands, it adds to the money put in, and RunPod's charges would then
+   be that much more than the $324.78 here.
+
 Together the first four could be roughly $20 to $50, on the paper's own words and
 John's 2026-08-30 allowance, but that is a guess and is not counted.
 
@@ -207,6 +219,12 @@ $0.25 a day, which agrees.
   runs as a routine on the same plan, so neither adds to any bill; the
   downloads for the workspace removal test (2026-11-27) and the loop
   removal test's tokeniser (2026-11-21) were free.
+- **Checked the same day by a session that did not build it**
+  (`docs/reviews/2026-12-11-spending-record-check.md`, in its own pull
+  request). The total stood. Three errors that did not move it were fixed:
+  the count of Gemini calls, the sources named for the five loop removal
+  test rows, and the site's line that every spend was approved in advance,
+  which the storage charge breaks.
 - **Six Gemini rows moved.** The tracker's readings of 2026-11-20 and
   2026-11-21 had been filed in the rented-machine table. They are now in
   the Google table, with the same figures.
