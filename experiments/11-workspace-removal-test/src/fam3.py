@@ -76,7 +76,7 @@ def const_line(lang, words, value):
     if lang == "Rust":
         return f"const {upper_snake(words)}: {'&str' if s else 'u32'} = {v};"
     if lang == "Kotlin":
-        return f"const val {upper_snake(words)} = {v}"
+        return f"val {upper_snake(words)} = {v}"   # no `const`: section 7 allows no modifiers
     return f"val {upper_camel(words)} = {v}"
 
 
@@ -187,7 +187,10 @@ def parse_batch(lang, snippets):
                   "const sf=ts.createSourceFile(f,fs.readFileSync(f,'utf8'),ts.ScriptTarget.Latest,true);"
                   "console.log(sf.parseDiagnostics.length===0?'ok':'bad');}") % json.dumps(os.path.join(TSC_DIR, "node_modules", "typescript"))
             r = subprocess.run(["node", "-e", js] + files, capture_output=True, text=True)
-            return [x == "ok" for x in r.stdout.split()]
+            res = r.stdout.split()
+            if r.returncode != 0 or len(res) != len(files):
+                raise RuntimeError("the TypeScript parser did not answer for every snippet:\n" + r.stderr[-2000:])
+            return [x == "ok" for x in res]
         # Kotlin and Scala 3: one compiler run for the batch, each snippet in its own package
         ext = {"Kotlin": "kt", "Scala": "scala"}[lang]
         files = []

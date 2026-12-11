@@ -467,7 +467,7 @@
        "Finnish": 30,
        "Hungarian": 41,
        "Greek": 20,
-       "Turkish": 34
+       "Turkish": 33
       },
       "after_sharing_out": {
        "Polish": 15,
@@ -542,11 +542,11 @@
        "Turkish": {
         "next sentence: frequency matching": 113,
         "length: length": 54,
-        "passes": 34,
-        "no-copy: no-copy (routine)": 18,
+        "passes": 33,
+        "no-copy: no-copy (routine)": 20,
         "next sentence: Polish next word starts with punctuation or a digit": 4,
-        "distinct first tokens: distinct first tokens (routine)": 4,
         "next sentence: Turkish next word starts with punctuation or a digit": 4,
+        "distinct first tokens: distinct first tokens (routine)": 3,
         "next sentence: Turkish next word holds an apostrophe or an elided article": 3,
         "next sentence: Finnish next word starts with punctuation or a digit": 2,
         "no-copy: no-copy (naming)": 1,

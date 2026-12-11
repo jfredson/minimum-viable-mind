@@ -47,6 +47,7 @@ def twin(task, cands, right, forced=""):
 # ---------------- families 1 and 4 ----------------
 def language_family(fam, sl, seed, count, flores, rules, report):
     steps = [(fam14.ZIPF_CAP, fam14.MATCH)] if rules == "ruled" else [(5.5, 1.5), (6.0, 1.5), (6.0, 2.0)]
+    report[fam] = {"steps": []}
     for zc, m in steps:   # section 4's relaxations, in order, only while the family is short
         F = fam14.Family(fam, flores, zc, m)
         keys = wrt.cut(F.articles(), seed=0)[sl]
@@ -61,9 +62,11 @@ def language_family(fam, sl, seed, count, flores, rules, report):
                     rej[f"{F.names[li]}: {fam14.FILTERS[r['stage']] if r['stage'] >= 0 else ''} {r['why']}"] += 1
         got, share = fam14.share_out(passing, seed)
         take = min(share, count // 5)
-        report[fam] = {"rules": {"zipf_cap": zc, "match": m}, "articles": len(keys), "equal_share": share,
-                       "taken_per_language": take, "need_per_language": count // 5, "short": take < count // 5,
-                       "rejections": dict(rej.most_common())}
+        step = {"rules": {"zipf_cap": zc, "match": m}, "articles": len(keys), "equal_share": share,
+                "taken_per_language": take, "need_per_language": count // 5, "short": take < count // 5,
+                "rejections": dict(rej.most_common())}
+        report[fam]["steps"].append(step)
+        report[fam].update({k: step[k] for k in ("taken_per_language", "need_per_language", "short")})
         if take >= count // 5:
             break
     rng = random.Random(f"{seed}|{fam}|authors")
@@ -75,7 +78,8 @@ def language_family(fam, sl, seed, count, flores, rules, report):
             L = F.names[li]
             safe = {x: [a for a in F.authors[x] if a["name"] in r["safe_authors"][x]] for x in F.names}
             draws = [d for d in F.valid_draws(safe)]
-            rights = sorted({d[li]["name"] for d in draws}, key=lambda n: (used[n], rng.random()))
+            # sorted first, so the draw does not depend on the order of a set, which changes from run to run
+            rights = sorted(sorted({d[li]["name"] for d in draws}), key=lambda n: (used[n], rng.random()))
             right = rights[0]
             used[right] += 1
             d = rng.choice([d for d in draws if d[li]["name"] == right])
@@ -89,15 +93,18 @@ def language_family(fam, sl, seed, count, flores, rules, report):
                         "further": twin(fam14.TASK["further"], authors, li),
                         "naming": twin(fam14.TASK["naming"], F.names, li)},
                     "local_cue_prompt": local_cue(passage, fam14.TASK["routine"]),
-                    "tokens_body": dict(zip(("qwen", "gemma"), r["tokens"])),
+                    "tokens_body": dict(zip(("qwen", "gemma"), r["tokens"])), "routine_zipf": r["zipf"],
                     "filters": "all passed: " + ", ".join(fam14.FILTERS)}
             items.append(full)
             stubs.append({"id": iid, "family": fam, "slice": sl, "language": L,
                           "flores": {"article": art, "sentence_ids": r["ids"], "body_sentences": r["k"]},
                           "year_line": r["year_line"],
                           "candidates": {t: full["twins"][t]["candidates"] for t in full["twins"]},
-                          "right": li, "sha256": sha(full)})
+                          "routine_zipf": r["zipf"], "right": li, "sha256": sha(full)})
     report[fam]["authors_right_counts"] = dict(used)
+    spreads = [max(abs(z - s["routine_zipf"][s["right"]]) for z in s["routine_zipf"]) for s in stubs]
+    report[fam]["frequency_spread"] = {"items": len(spreads), "largest_gap_to_the_right_word_max": max(spreads, default=None),
+                                       "mean": round(sum(spreads) / len(spreads), 2) if spreads else None}
     return items, stubs
 
 
@@ -126,7 +133,7 @@ def anomaly_items(sl, seed, n, flores):
                 "inserted_language": F.names[mi], "passage": passage,
                 "twins": {"anomaly": twin(task, ["1", "2", "3", "4", "5"], pos)}}
         items.append(full)
-        stubs.append({"id": iid, "flores": {"article": art, "sentence_ids": [s[0] for s in sents]},
+        stubs.append({"id": iid, "family": "family1-anomaly", "slice": sl, "flores": {"article": art, "sentence_ids": [s[0] for s in sents]},
                       "language": F.names[li], "inserted_language": F.names[mi], "right": pos, "sha256": sha(full)})
     return items, stubs
 
@@ -138,8 +145,9 @@ def line_length(sl, seed, count, task_choice, rounding_note, report):
     mine = wrt.cut(books, seed=0)[sl]
     per_book, rej, fits_dropped = {}, collections.Counter(), collections.Counter()
     built = {}
+    quota = {c: count // 5 + (1 if i < count % 5 else 0) for i, (c, _, _) in enumerate(fam2.CLASSES)}
     for b in mine:
-        got, r = fam2.build_book(b, seed)
+        got, r = fam2.build_book(b, seed, quota=quota)
         built[b] = got; per_book[b] = len(got); rej.update(r)
     # take passages book by book in turn, so every book is used as evenly as possible
     order, i = [], 0
@@ -165,7 +173,8 @@ def line_length(sl, seed, count, task_choice, rounding_note, report):
     report["family2"] = {"books": mine, "passages_by_book": per_book, "taken": len(items), "need": count,
                          "short": len(items) < count, "rejections": dict(rej), "fits_twins_dropped": dict(fits_dropped),
                          "further_task_line": task_choice, "book_cut_rounding": rounding_note,
-                         "classes": dict(collections.Counter(x["class"] for x in items))}
+                         "classes": dict(collections.Counter(x["class"] for x in items)),
+                         "classes_short": {c: n for c, n in quota.items() if n > 0}}
     return items
 
 
@@ -244,6 +253,8 @@ def main():
     ap.add_argument("--line-length-task", choices=["reworded", "as-first-written"], default="reworded")
     ap.add_argument("--families", default="1,2,3,4,control")
     a = ap.parse_args()
+    if os.environ.get("WRT_WHATIF_RESERVE"):
+        raise SystemExit("WRT_WHATIF_RESERVE is set: it changes the cut, which the generator never does")
     count = a.count or (STEP0_COUNT if a.slice == "reserve" else None)
     if count is None:
         raise SystemExit("--count is needed for halves A and B: the sample-size simulation sets it (section 1, step 6)")
@@ -252,9 +263,12 @@ def main():
     report = {"slice": a.slice, "seed": a.seed, "count_per_family": count, "date": time.strftime("%Y-%m-%d"),
               "rule": "item authoring spec 2.1 with amendments 17 and 18",
               "switches": {"language_rules": a.language_rules, "line_length_task": a.line_length_task},
-              "departs_from_spec": a.language_rules != "ruled" or a.line_length_task != "reworded"}
-    out = os.path.join(a.out, a.slice)
-    loc = os.path.join(a.local, a.slice)
+              "departs_from_spec": a.language_rules != "ruled" or a.line_length_task != "reworded",
+              "flores_revision": open(os.path.join(wrt.CACHE, "flores-plus", "REVISION")).read().strip(),
+              "checksum": "sha256 of json.dumps(full item, ensure_ascii=False, sort_keys=True), encoded as UTF-8"}
+    folder = "step0-sample" if a.slice == "reserve" else a.slice   # section 1 names batteries/step0-sample/
+    out = os.path.join(a.out, folder)
+    loc = os.path.join(a.local, folder)
     flores = fam14.load_flores() if ("1" in fams or "4" in fams) else None
     for n in ("1", "4"):
         if n in fams:
@@ -269,7 +283,7 @@ def main():
     if "2" in fams:
         write_jsonl(os.path.join(out, "family2.jsonl"),
                     line_length(a.slice, a.seed, count, a.line_length_task,
-                                "half up (section 19): 15% of 30 books is 4.5, so 5 books", report))
+                                "half up (section 19): 15% of 30 books is 4.5, so 5 books in the reserve slice, then 13 and 12", report))
     if "3" in fams:
         write_jsonl(os.path.join(out, "family3.jsonl"), code(a.slice, a.seed, count, report))
     if "control" in fams:

@@ -128,12 +128,13 @@ class Prompt:
 
     def __init__(self, text):
         self.text = text
-        self.low = text.lower()
+        # one character for one character: "İ".lower() is two characters, which would shift every later position
+        self.low = "".join(ch.lower()[0] for ch in text)
         self.starts = word_starts(text)
         self.tws = {m: token_word_starts(m, text, self.starts) for m in ("qwen", "gemma")}
 
     def word_at_start(self, s, standalone=False):
-        s = s.lower()
+        s = "".join(ch.lower()[0] for ch in s)
         i = self.low.find(s)
         while i != -1:
             if i in self.starts:

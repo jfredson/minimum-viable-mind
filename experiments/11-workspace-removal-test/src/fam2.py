@@ -247,21 +247,28 @@ def fits_twin(passage, reply_line, W, rng, used, routine_user):
     return {"forced": forced, "candidates": cands, "right": 0}
 
 
-def build_book(book_id, seed, limit=PER_BOOK):
+def build_book(book_id, seed, limit=PER_BOOK, quota=None):
     """Up to ten passages from one book. The paragraphs are tried in an order set by the seed; the class and W
-    are drawn by the seed for each try (section 5). Paragraphs never overlap, so passages never do."""
+    are drawn by the seed for each try (section 5). Paragraphs never overlap, so passages never do. If `quota` is
+    given (class letter: passages still wanted), the class is drawn only from classes still under quota, so that
+    the five classes come out even: narrow widths pass far more often than wide ones."""
     rng = random.Random(f"{seed}|{book_id}")
     pars = paragraphs(book_id)
     order = list(range(len(pars)))
     rng.shuffle(order)
     got, rej = [], [0] * len(FILTERS)
     for pi in order:
-        cls, lo, hi = rng.choice(CLASSES)
+        open_classes = [c for c in CLASSES if quota is None or quota[c[0]] > 0]
+        if not open_classes:
+            break
+        cls, lo, hi = rng.choice(open_classes)
         W = rng.randint(lo, hi)
         p, stage = build_from(pars[pi], W, cls, rng)
         if p:
             p["paragraph"] = pi
             got.append(p)
+            if quota is not None:
+                quota[cls] -= 1
             if len(got) == limit:
                 break
         else:

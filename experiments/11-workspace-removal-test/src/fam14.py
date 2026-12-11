@@ -191,7 +191,7 @@ class Family:
                 if not wrt.reply_boundary_ok(users[t], c):
                     return {"stage": 6, "why": f"reply boundary ({t})"}
         return {"ok": True, "start": i, "k": k, "next": j, "year_line": yl, "tokens": n,
-                "routine": routine, "zipf": rc["zipf"], "safe_authors": {L: [a["name"] for a in v] for L, v in safe.items()},
+                "routine": routine, "zipf": [round(z, 2) for z in rc["zipf"]], "safe_authors": {L: [a["name"] for a in v] for L, v in safe.items()},
                 "draws": len(draws), "ids": [s[0] for s in self.flores[self.codes[li]][art][i:j + 1]],
                 "passage": passage}
 
