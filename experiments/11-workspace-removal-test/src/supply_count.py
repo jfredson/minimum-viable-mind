@@ -25,8 +25,8 @@ NEED = {"reserve": 40, "A": 60, "B": 60}
 # shows how many passages the other filters (the no-copy rule above all) would leave, for John's ruling when a
 # family is still short after section 4's two relaxation steps.
 WHAT_IF = [("what-if: no Zipf cap, matching 1.5", 99.0, 1.5), ("what-if: no Zipf cap, matching 2.0", 99.0, 2.0)]
-RELAX = [("base", fam14.ZIPF_CAP, fam14.MATCH), ("relaxation 1: Zipf cap 6.0", 6.0, fam14.MATCH),
-         ("relaxation 2: matching 2.0", 6.0, 2.0)]
+RELAX = [("base", 5.5, 1.5), ("relaxation 1: Zipf cap 6.0", 6.0, 1.5), ("relaxation 2: matching 2.0", 6.0, 2.0)]
+RULED = [("ruled 2026-12-11: no Zipf cap, matching 2.0", 99.0, 2.0)]
 
 
 def count(fam_name, flores, zipf_cap, match):
@@ -66,19 +66,20 @@ def main():
     report = {"date": time.strftime("%Y-%m-%d"), "flores_revision": open(os.path.join(wrt.CACHE, "flores-plus", "REVISION")).read().strip(),
               "rule": "item authoring spec 2.1 with amendments 17 and 18", "order_seeds": ORDER_SEED, "need": NEED, "families": {}}
     what_if = "--what-if" in sys.argv
+    ruled = "--ruled" in sys.argv
     if what_if:
         report["rule"] = "WHAT-IF ONLY, outside the spec: " + report["rule"] + ", with no Zipf cap"
     for fam in ("family1", "family4"):
         report["families"][fam] = {}
-        for label, zc, m in (WHAT_IF if what_if else RELAX):
+        for label, zc, m in (RULED if ruled else WHAT_IF if what_if else RELAX):
             res = count(fam, flores, zc, m)
             report["families"][fam][label] = res
             short = [sl for sl, v in res["slices"].items() if v["short"]]
             print(f"{fam} {label}: " + ", ".join(f"{sl} {v['family_total']} (need {v['need']}; usable by language {list(v['usable_by_language'].values())})" for sl, v in res["slices"].items()), flush=True)
-            if not short and not what_if:
+            if not short and not what_if and not ruled:
                 break
     os.makedirs(os.path.join(wrt.DATA, "supply"), exist_ok=True)
-    path = os.path.join(wrt.DATA, "supply", "supply-count-families-1-4" + ("-what-if-no-cap" if what_if else "") + ("-reserve-" + os.environ["WRT_WHATIF_RESERVE"] if os.environ.get("WRT_WHATIF_RESERVE") else "") + ".json")
+    path = os.path.join(wrt.DATA, "supply", "supply-count-families-1-4" + ("-ruled-2026-12-11" if ruled else "-what-if-no-cap" if what_if else "") + ("-reserve-" + os.environ["WRT_WHATIF_RESERVE"] if os.environ.get("WRT_WHATIF_RESERVE") else "") + ".json")
     json.dump(report, open(path, "w"), ensure_ascii=False, indent=1)
     print("written", path, f"in {time.time() - t0:.0f}s")
 

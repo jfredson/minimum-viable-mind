@@ -209,15 +209,22 @@ def reply_boundary_ok(user, cand, assistant_prefix=""):
 SLICES = (("reserve", 0.15), ("A", 0.425), ("B", 0.425))
 
 
+def half_up(x):
+    """Round half up, by John's ruling of 2026-12-11 (spec section 19): 4.5 books is 5."""
+    import math
+    return int(math.floor(x + 0.5))
+
+
 def cut(keys, seed=0):
-    """Cut a list of source keys once into the three slices with one shuffle, seed 0 by default. The keys are
-    sorted first, so the cut does not depend on reading order."""
+    """Cut a list of source keys once into the three slices with one shuffle, seed 0 by default (section 2). The
+    keys are sorted first, so the cut does not depend on reading order. The reserve slice takes 15%, rounded half up
+    (section 19); half A takes half of the rest, rounded half up; half B the remainder."""
     ks = sorted(keys)
     random.Random(seed).shuffle(ks)
     n = len(ks)
     r = float(os.environ.get("WRT_WHATIF_RESERVE", "0.15"))   # what-if only; the spec fixes 0.15
-    a = round(n * r)
-    b = a + round(n * (1 - r) / 2)
+    a = half_up(n * r)
+    b = a + half_up((n - a) / 2)
     return {"reserve": ks[:a], "A": ks[a:b], "B": ks[b:]}
 
 

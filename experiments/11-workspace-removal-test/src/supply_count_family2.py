@@ -19,7 +19,9 @@ def main():
     slices = wrt.cut(items, seed=0)
     report = {"date": time.strftime("%Y-%m-%d"), "books_for_items": len(items), "padding_books": padding,
               "slices": {k: v for k, v in slices.items()}, "need": NEED, "runs": {}}
-    for label, line in (("as written", fam2.TASK_FURTHER_AS_WRITTEN), ("proposed rewording", fam2.TASK_FURTHER_REWORDED)):
+    runs = (("reworded, rounded half up (ruled 2026-12-11)", fam2.TASK_FURTHER_REWORDED),) if "--ruled" in sys.argv else \
+        (("as written", fam2.TASK_FURTHER_AS_WRITTEN), ("proposed rewording", fam2.TASK_FURTHER_REWORDED))
+    for label, line in runs:
         fam2.TASK["further"] = line
         run = {}
         for sl, bs in slices.items():
@@ -34,8 +36,8 @@ def main():
                        "need": NEED[sl], "short": sum(per_book.values()) < NEED[sl], "rejections": rej}
             print(label, sl, len(bs), "books,", sum(per_book.values()), "passages, need", NEED[sl], flush=True)
         report["runs"][label] = run
-    fam2.TASK["further"] = fam2.TASK_FURTHER_AS_WRITTEN
-    path = os.path.join(wrt.DATA, "supply", "supply-count-family-2.json")
+    fam2.TASK["further"] = fam2.TASK_FURTHER_REWORDED
+    path = os.path.join(wrt.DATA, "supply", "supply-count-family-2" + ("-ruled-2026-12-11" if "--ruled" in sys.argv else "") + ".json")
     json.dump(report, open(path, "w"), indent=1)
     print("written", path, f"in {time.time() - t0:.0f}s")
 

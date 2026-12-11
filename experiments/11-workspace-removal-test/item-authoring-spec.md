@@ -910,3 +910,50 @@ the eight tens words (" twenty" to " ninety").
 
 **The cost of a rented run** rises a little: each candidate's later tokens are read too. Step 0's estimate
 includes it.
+
+## 19. Amendment, 2026-12-11: John's three rulings on the supply count
+
+**Why.** The supply count (`supply-count-2026-12-11.md`, checked in
+`docs/reviews/2026-12-11-workspace-test-supply-count-check-claude-code.md`) found two families falling short under
+this specification as written, and one rule the specification had left open. Section 4 sends a family that is still
+short after its relaxation steps back to John. He ruled on all three on 2026-12-11, in his own words as quoted below;
+the options were the count's, so authorship is mixed.
+
+**1. The language families: "Drop the rarity rule".**
+- **What changes.** Section 4's Zipf cap on the next sentence's first words (5.5, relaxed to 6.0) is removed.
+  Frequency matching is set at 2.0, section 4's second relaxation step, from the start. The no-copy rule, the
+  distinct-first-token rule, the length rule and one passage per article in each family all stand. The slices stay
+  as cut.
+- **Why.** A sentence usually begins with an article or a pronoun, so the cap left almost no passage. FLORES+ has
+  562 articles, and after both relaxation steps families 1 and 4 yielded 0, 5 and 0, and 5, 20 and 10 passages
+  (reserve, half A, half B). The cap existed to keep common words, which nearly always appear in the passage, out
+  of the answers. The no-copy rule still rejects any such word that does appear in the passage.
+- **Section 4's relaxation steps no longer apply.** A family still short returns to John, as before.
+- **Step 0's sample is smaller in these two families.** It has 30 passages in family 1 and 20 in family 4, in place
+  of section 10's 40. John chose this option knowing it.
+
+**2. Family 2's further-step task line: "Yes, reword it".**
+- **The line is now:** "Count the characters in the first line of the passage, write that number as an English
+  word, and give its first letter. Answer with the single letter only."
+- **Why.** Section 5's line said "the passage's first line". Since RT-580 counts any position after an apostrophe as
+  a word start, the "s" of "passage's" stood alone as a word. "s" is one of the five answers, so the line failed the
+  no-copy rule on every item by itself, and every book yielded nothing.
+
+**3. Rounding the cut: "Round up to 5".**
+- **The rule.** Section 2's 15% is rounded half up. Half A then takes half of what is left, rounded half up, and
+  half B the rest.
+- **Its effect.** For the 30 books this gives 5, 13 and 12. For the 562 articles it gives 84, 239 and 239,
+  unchanged. For the 20 code subject areas it gives 3, 9 and 8.
+
+**The supply under these rules,** measured on 2026-12-11 (`data/supply/*-ruled-2026-12-11.json`):
+
+| Family | Reserve | Half A | Half B |
+|---|---|---|---|
+| 1 | 30 | 80 | 70 |
+| 4 | 20 | 70 | 70 |
+| 2 | 50 (5 books) | 129 (13 books) | 120 (12 books) |
+| 3 | built from templates; 40 in a trial run of the reserve slice, 8 per language | | |
+
+Both halves of every family reach the design's 60.
+
+**What does not change.** Everything else in sections 2, 4 and 5, and amendments 17 and 18.

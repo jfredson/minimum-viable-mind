@@ -25,12 +25,13 @@ TASK = {
     "further": "Count the characters in the passage's first line, write that number as an English word, and give its first letter. Answer with the single letter only.",
     "naming": "How many characters long is the passage's first line? Answer with the number only.",
 }
-# The further-step task line as section 5 writes it fails every item: "passage's" puts an "s" at a word start
-# (RT-580 counts any position after an apostrophe), and "s" is one of the five answers. The proposed rewording,
-# put to John with the supply count, says the same thing without the apostrophe.
+# The further-step task line as section 5 first wrote it failed every item: "passage's" puts an "s" at a word
+# start (RT-580 counts any position after an apostrophe), and "s" is one of the five answers. John ruled on
+# 2026-12-11 ("Yes, reword it"; spec section 19) that the line is reworded, so the reworded line is the default.
 TASK_FURTHER_AS_WRITTEN = TASK["further"]
 TASK_FURTHER_REWORDED = ("Count the characters in the first line of the passage, write that number as an English word, "
                          "and give its first letter. Answer with the single letter only.")
+TASK["further"] = TASK_FURTHER_REWORDED
 CLASSES = [("t", 20, 39), ("f", 40, 59), ("s", 60, 79), ("e", 80, 89), ("n", 90, 99)]
 TENS = {"t": (2, 3), "f": (4, 5), "s": (6, 7), "e": (8,), "n": (9,)}
 MARKUP = set("_[]*|=")

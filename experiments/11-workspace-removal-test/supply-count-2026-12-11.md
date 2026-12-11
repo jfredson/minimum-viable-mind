@@ -142,7 +142,13 @@ stretches holding Gutenberg's markup for italics or footnotes are not used.
   script rounds half to the even number, giving 4 books (40 passages); rounding half up would give 5 (50
   passages). For the 562 articles the question does not arise (84.3 rounds to 84 either way).
 
-## What waits on John
+## John's rulings (2026-12-11)
+
+John ruled on all three questions below on 2026-12-11: "Drop the rarity rule" (option a), "Yes, reword it" and
+"Round up to 5". They are written into the item authoring specification as section 19, with the supply measured
+under them.
+
+## What waited on John
 
 Two rulings, both changes to fixed rules.
 

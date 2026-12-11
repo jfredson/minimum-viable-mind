@@ -8,16 +8,16 @@ Families 1 and 4 hold FLORES+ text, so their full items go to batteries-local/ (
 file holds, for each passage, the ids, the year line, the candidates, the right answers and a SHA-256 checksum of
 the full item (section 17).
 
-Two choices wait on John's rulings of the supply count (supply-count-2026-12-11.md), so each is a switch, and
-the default is the specification as written:
-  --language-rules spec | no-cap   the Zipf cap on the next sentence's first word (spec: 5.5, then section 4's
-                                   relaxations; no-cap: no cap, matching at 2.0)
-  --line-length-task as-written | reworded   family 2's further-step task line
+John ruled on the supply count's questions on 2026-12-11 (spec section 19): no Zipf cap in the language
+families, with matching at 2.0; family 2's further-step task line reworded; slices rounded half up. Those are the
+defaults. The first wording of section 4 and section 5 can still be run, for comparison only:
+  --language-rules ruled | as-first-written
+  --line-length-task reworded | as-first-written
 A run under a non-default switch says so in its summary.
 
 Run, for example:
   .venv/bin/python -I src/generate.py --slice reserve --seed 1 --out batteries
-  .venv/bin/python -I src/generate.py --slice reserve --seed 1 --out /tmp/try --language-rules no-cap --line-length-task reworded
+  .venv/bin/python -I src/generate.py --slice reserve --seed 1 --out /tmp/try --language-rules as-first-written
 """
 import argparse, collections, hashlib, json, os, random, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -46,8 +46,7 @@ def twin(task, cands, right, forced=""):
 
 # ---------------- families 1 and 4 ----------------
 def language_family(fam, sl, seed, count, flores, rules, report):
-    zipf_cap, match = (99.0, 2.0) if rules == "no-cap" else (fam14.ZIPF_CAP, fam14.MATCH)
-    steps = [(zipf_cap, match)] if rules == "no-cap" else [(5.5, 1.5), (6.0, 1.5), (6.0, 2.0)]
+    steps = [(fam14.ZIPF_CAP, fam14.MATCH)] if rules == "ruled" else [(5.5, 1.5), (6.0, 1.5), (6.0, 2.0)]
     for zc, m in steps:   # section 4's relaxations, in order, only while the family is short
         F = fam14.Family(fam, flores, zc, m)
         keys = wrt.cut(F.articles(), seed=0)[sl]
@@ -134,7 +133,7 @@ def anomaly_items(sl, seed, n, flores):
 
 # ---------------- family 2 ----------------
 def line_length(sl, seed, count, task_choice, rounding_note, report):
-    fam2.TASK["further"] = fam2.TASK_FURTHER_REWORDED if task_choice == "reworded" else fam2.TASK_FURTHER_AS_WRITTEN
+    fam2.TASK["further"] = fam2.TASK_FURTHER_AS_WRITTEN if task_choice == "as-first-written" else fam2.TASK_FURTHER_REWORDED
     books, _ = fam2.books()
     mine = wrt.cut(books, seed=0)[sl]
     per_book, rej, fits_dropped = {}, collections.Counter(), collections.Counter()
@@ -241,8 +240,8 @@ def main():
     ap.add_argument("--out", required=True, help="folder for the committed files, e.g. batteries")
     ap.add_argument("--local", default=os.path.join(wrt.EXP, "batteries-local"), help="folder for families 1 and 4's full items (ignored by git)")
     ap.add_argument("--count", type=int, default=None, help="passages per family; 40 for the reserve slice (section 10)")
-    ap.add_argument("--language-rules", choices=["spec", "no-cap"], default="spec")
-    ap.add_argument("--line-length-task", choices=["as-written", "reworded"], default="as-written")
+    ap.add_argument("--language-rules", choices=["ruled", "as-first-written"], default="ruled")
+    ap.add_argument("--line-length-task", choices=["reworded", "as-first-written"], default="reworded")
     ap.add_argument("--families", default="1,2,3,4,control")
     a = ap.parse_args()
     count = a.count or (STEP0_COUNT if a.slice == "reserve" else None)
@@ -253,7 +252,7 @@ def main():
     report = {"slice": a.slice, "seed": a.seed, "count_per_family": count, "date": time.strftime("%Y-%m-%d"),
               "rule": "item authoring spec 2.1 with amendments 17 and 18",
               "switches": {"language_rules": a.language_rules, "line_length_task": a.line_length_task},
-              "departs_from_spec": a.language_rules != "spec" or a.line_length_task != "as-written"}
+              "departs_from_spec": a.language_rules != "ruled" or a.line_length_task != "reworded"}
     out = os.path.join(a.out, a.slice)
     loc = os.path.join(a.local, a.slice)
     flores = fam14.load_flores() if ("1" in fams or "4" in fams) else None
@@ -270,7 +269,7 @@ def main():
     if "2" in fams:
         write_jsonl(os.path.join(out, "family2.jsonl"),
                     line_length(a.slice, a.seed, count, a.line_length_task,
-                                "Python's round(): 15% of 30 books is 4.5, rounded to 4 (half to even); the rounding rule is put to John", report))
+                                "half up (section 19): 15% of 30 books is 4.5, so 5 books", report))
     if "3" in fams:
         write_jsonl(os.path.join(out, "family3.jsonl"), code(a.slice, a.seed, count, report))
     if "control" in fams:

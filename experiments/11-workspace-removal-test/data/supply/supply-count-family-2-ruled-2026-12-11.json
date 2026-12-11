@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-11",
+ "books_for_items": 30,
+ "padding_books": [
+  "39999",
+  "48275"
+ ],
+ "slices": {
+  "reserve": [
+   "13911",
+   "27240",
+   "45631",
+   "43959",
+   "16797"
+  ],
+  "A": [
+   "10112",
+   "19814",
+   "70180",
+   "76216",
+   "39911",
+   "49881",
+   "69750",
+   "5416",
+   "13235",
+   "46328",
+   "16606",
+   "6469",
+   "1863"
+  ],
+  "B": [
+   "33472",
+   "59400",
+   "22871",
+   "75745",
+   "40938",
+   "41475",
+   "22254",
+   "10399",
+   "39298",
+   "66899",
+   "37372",
+   "70889"
+  ]
+ },
+ "need": {
+  "reserve": 40,
+  "A": 60,
+  "B": 60
+ },
+ "runs": {
+  "reworded, rounded half up (ruled 2026-12-11)": {
+   "reserve": {
+    "books": 5,
+    "passages_by_book": {
+     "13911": 10,
+     "27240": 10,
+     "45631": 10,
+     "43959": 10,
+     "16797": 10
+    },
+    "total": 50,
+    "need": 40,
+    "short": false,
+    "rejections": {
+     "paragraph": 67,
+     "first line exactly W": 101,
+     "five lines and a reply": 153,
+     "routine break point": 66,
+     "no digit": 10,
+     "stand-in words (routine)": 1,
+     "no-copy": 47,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "A": {
+    "books": 13,
+    "passages_by_book": {
+     "10112": 9,
+     "19814": 10,
+     "70180": 10,
+     "76216": 10,
+     "39911": 10,
+     "49881": 10,
+     "69750": 10,
+     "5416": 10,
+     "13235": 10,
+     "46328": 10,
+     "16606": 10,
+     "6469": 10,
+     "1863": 10
+    },
+    "total": 129,
+    "need": 60,
+    "short": false,
+    "rejections": {
+     "paragraph": 292,
+     "first line exactly W": 301,
+     "five lines and a reply": 438,
+     "routine break point": 191,
+     "no digit": 24,
+     "stand-in words (routine)": 15,
+     "no-copy": 105,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "B": {
+    "books": 12,
+    "passages_by_book": {
+     "33472": 10,
+     "59400": 10,
+     "22871": 10,
+     "75745": 10,
+     "40938": 10,
+     "41475": 10,
+     "22254": 10,
+     "10399": 10,
+     "39298": 10,
+     "66899": 10,
+     "37372": 10,
+     "70889": 10
+    },
+    "total": 120,
+    "need": 60,
+    "short": false,
+    "rejections": {
+     "paragraph": 303,
+     "first line exactly W": 231,
+     "five lines and a reply": 297,
+     "routine break point": 176,
+     "no digit": 31,
+     "stand-in words (routine)": 10,
+     "no-copy": 114,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   }
+  }
+ }
+}

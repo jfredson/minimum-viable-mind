@@ -14,8 +14,11 @@ TASK = {
     "further": "Name a famous author who wrote in the language of the passage. Answer with the single word only.",
     "naming": "What language is the passage written in? Answer with the single word only.",
 }
-ZIPF_CAP = 5.5        # section 4; relaxation 1 raises it to 6.0
-MATCH = 1.5           # section 4; relaxation 2 widens it to 2.0
+# Section 4 as first written: a Zipf cap of 5.5 (relaxation 1: 6.0) and matching within 1.5 (relaxation 2: 2.0).
+# John ruled on 2026-12-11 ("Drop the rarity rule"; spec section 19): no cap, matching within 2.0.
+ZIPF_CAP_AS_WRITTEN, MATCH_AS_WRITTEN = 5.5, 1.5
+ZIPF_CAP = 99.0       # no cap: no word has a Zipf frequency near 99
+MATCH = 2.0
 BODY_MIN, BODY_MAX = 40, 110
 APOSTROPHES = "'’ʼ`´"
 
