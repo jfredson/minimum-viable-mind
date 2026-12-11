@@ -243,8 +243,8 @@ preprint_doi = "10.31234/osf.io/xpy8h"
 published = "2019-01-07"
 published_source = "OSF API record of the preprint (date_published 2019-01-07T23:40); the file is named 'BrownLauLedoux_Jan 3 2019.text.boxes.figs.pdf'. The journal version is dated 2019-07-30 online in Europe PMC (print 2019-09-01)."
 opened = "2026-11-21, the PsyArXiv preprint PDF (22 pages), read in full. The journal text was NOT opened: the publisher's free copy (cell.com, listed by OpenAlex as open access) and the PhilArchive copy both answered with a 'Just a moment...' robot check, which was not bypassed."
-read = "full text of the preprint, including the glossary and the four boxes; the journal's abstract only, from Europe PMC"
-differences_seen = "Title changed from 'The Misunderstood Higher-Order Approach to Consciousness' (preprint) to 'Understanding the Higher-Order Approach to Consciousness' (journal). The journal abstract is reworded and adds two sentences the preprint abstract lacks ('We show that, while higher-order states are cognitively assembled, the requirements are in fact considerably less than often presumed.' and 'We also clarify that most proponents of HOT do not stipulate consciousness as equivalent to metacognition or confidence.'). Whether the body text quoted in the records changed is unknown: see verify entry v-hot-journal-text."
+read = "full text of the preprint, including the glossary and the four boxes; the journal text in full on 2026-12-10, from a PDF John saved from cell.com, read only to compare it with the quotations. Every quotation in these records comes from the preprint."
+differences_seen = "Title changed from 'The Misunderstood Higher-Order Approach to Consciousness' (preprint) to 'Understanding the Higher-Order Approach to Consciousness' (journal). The journal abstract is reworded and adds two sentences the preprint abstract lacks ('We show that, while higher-order states are cognitively assembled, the requirements are in fact considerably less than often presumed.' and 'We also clarify that most proponents of HOT do not stipulate consciousness as equivalent to metacognition or confidence.'). On 2026-12-10 the journal text was read in full from a PDF John saved from cell.com: the body is reworded too, and none of the 12 quotations in these records appears in it word for word. The nearest journal sentence to each is mapped in docs/2026-12-10-hot-journal-text-map.md. On 2026-12-11 John ruled that the records keep quoting the preprint, which is public and dated earlier, and say so (verify entry v-hot-journal-text)."
 note = "The family statement John ruled for the core claims (2026-11-21). By three of the family's proponents: Richard Brown (philosopher, the HOROR version), Hakwan Lau, Joseph LeDoux."
 
 [[source]]
@@ -642,6 +642,18 @@ opened = "2026-11-21, every one of the 20 records with its abstract; the screen 
 #   albantakis-2023  integrated information theory: Europe PMC full-text XML (PMC10581496),
 #                    searched and read in the 'Conclusions' and intrinsicality passages
 #   lamme-2018       recurrent processing theory: PubMed Central HTML (PMC6074090), read in full
+
+[[source]]
+id = "oregan-1992"
+citation = "O'Regan JK. Solving the 'real' mysteries of visual perception: the world as an outside memory. Canadian Journal of Psychology 46(3):461-488, 1992"
+url = "https://web.archive.org/web/20110721222628/http://nivea.psycho.univ-paris5.fr/CanJ/OReganCanJ1992RealMysteries.pdf"
+open_copy = "the author's own copy, formerly posted on his laboratory's site (nivea.psycho.univ-paris5.fr), read from the Internet Archive's Wayback Machine capture of 2011-07-21; a scan of the printed article with no text layer"
+doi = "10.1037/h0084327"
+published = "1992-09"
+published_source = "Crossref record for doi 10.1037/h0084327 (issued 1992-09; volume 46, issue 3, pages 461-488); the scan's first page prints 'Canadian Journal of Psychology, 1992, 46:3, 461-488'"
+opened = "2026-12-11, full text (pages 461-488), read from the page images"
+read = "full text. Read to date the sensorimotor predictions; archive.org copies allowed by John's ruling of 2026-12-11."
+note = "By the sensorimotor theory's first proponent, nine years before oregan-noe-2001, which cites it. Of the five sensorimotor predictions it states only the missed-objects one (sm-inattentional) as a prediction, on p. 473. It explains change blindness after the fact (p. 476: 'it becomes apparent that the results are just what is to be expected') and calls Kohler's inverting-spectacles findings 'compatible' (p. 482); it says nothing of active control, sensory substitution or the no-single-brain-state idea."
 
 [[source]]
 id = "oregan-noe-2001"

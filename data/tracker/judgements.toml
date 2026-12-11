@@ -3032,7 +3032,7 @@ passages = [
   { source = "hense-2026", text = "All participants engaged in a foreground visual distractor task, while task-irrelevant line configurations appeared in the background." },
   { source = "hense-2026", text = "an uninformed group received no information about the face stimulus, a low-level group was informed about additional bright lines appearing in the background, and a high-level group was informed that these lines constitute a face." },
 ]
-dates = { statement = "2001-10 (oregan-noe-2001)", study_first_appeared = "2026-10-15 (hense-2026, publication; an SSRN submitted version of unknown date)", data_collected = "not stated; before 2026-04-12 (received date)" }
+dates = { statement = "1992-09 (oregan-1992; read as 2001-10, oregan-noe-2001, on 2026-11-21, which gives the same order)", study_first_appeared = "2026-10-15 (hense-2026, publication; an SSRN submitted version of unknown date)", data_collected = "not stated; before 2026-04-12 (received date)" }
 [[judgement.reading]]
 reader = "claude"
 model = "claude-opus-5-5"

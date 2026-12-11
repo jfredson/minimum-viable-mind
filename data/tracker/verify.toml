@@ -109,7 +109,9 @@ progress_2026_12_10 = "Opened 2026-12-10: the Current Biology version (doi 10.10
 
 [[entry]]
 id = "v-hot-journal-text"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Closed under John's ruling of 2026-12-11 ('Keep preprint, say so'). The records keep quoting the authors' PsyArXiv preprint (2019-01-07), which is public and is the earlier dated statement of the theory. The source record now says the journal text was read on 2026-12-10, that it is reworded, and that none of the 12 quotations appears in it word for word, and it points to the sentence-by-sentence map (docs/2026-12-10-hot-journal-text-map.md). No core claim was chosen again and no judgement was read again, so no score moves."
 records = ["hot-c1", "hot-c2", "hot-c3", "hot-c4", "hot-c5", "hot-unconscious-global", "hot-awareness-performance", "brown-lau-ledoux-2019"]
 statement = "The five core claims and the 2019 passages are quoted from the authors' PsyArXiv preprint (2019-01-07), not from the Trends in Cognitive Sciences text that was chosen as the source."
 rests_on = "The preprint, opened in full. The journal text was not opened: cell.com (which OpenAlex lists as a free copy) and PhilArchive both answered with a robot check, not bypassed. Visible differences: the title changed, and the journal abstract is reworded with two added sentences."
@@ -331,7 +333,9 @@ to_clear = "John signs in to SAGE (Perception) in the browser pane, or a library
 
 [[entry]]
 id = "v-sm-earlier-statements"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "John ruled on 2026-12-11 ('Yes, use them') that archive.org copies may be used. O'Regan 1992 was read in full from the copy O'Regan himself posted on his laboratory's site, as saved by the Wayback Machine (new source record oregan-1992). Its p. 473 derives the missed-objects prediction from the theory, so sm-inattentional is now dated 1992-09, with the 2001 statement kept as a second one. The three other pages the earlier agent reported were checked against the scan: p. 476 explains change blindness after the fact and p. 482 calls Kohler's findings 'compatible', so neither moves a date. None of the earlier papers states sm-active-control, sm-substitution or sm-inversion as a prediction, so those stay dated 2001-10. No score moves: the only study judged against sm-inattentional (hense-2026) appeared in 2026, after both dates."
 records = ["sm-change-blindness", "sm-inattentional", "sm-active-control", "sm-substitution", "sm-inversion"]
 statement = "These predictions are dated from oregan-noe-2001, the earliest proponents' publication opened; some were stated earlier by O'Regan and colleagues."
 rests_on = "The 2001 paper's own citations: O'Regan 1992 ('the world as an outside memory', Canadian Journal of Psychology), Rensink, O'Regan and Clark 1997, O'Regan, Rensink and Clark 1999, and Noë and O'Regan 2000. None was opened."
