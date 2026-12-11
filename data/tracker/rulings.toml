@@ -864,3 +864,11 @@ settles = "outcome"
 verdict = "superseded"
 reason = "The study is taken out of the sample on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen (docs/2026-12-10-damasio-second-screen.md) found that it measures something other than what dam-insula's test names: rats' learned avoidance, where the test names a person judged by self-report and observers. Its judgements no longer count."
 open_part = ""
+
+[[ruling]]
+judgement = "out-bong-2025-ast-domain"
+rule = "E"
+settles = "outcome"
+verdict = "mixed"
+reason = "Readers split mixed (Claude) and for (Gemini). Rule E (John, 2026-11-20, 'Yes, as you lean'): 'When the two readers of an outcome split between mixed and for or against, the outcome is recorded as mixed.' Applied on John's word of 2026-12-10, 'Yes, mixed and push'."
+open_part = ""

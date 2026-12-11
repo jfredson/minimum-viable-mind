@@ -73,7 +73,7 @@
     "worked_out_on": "2026-12-10",
     "last_reading": "2026-12-08",
     "waiting_studies": 1,
-    "version": "e3dd7b2",
+    "version": "132e995",
     "script": "scripts/tracker_scores.py --mode settled, through scripts/export_tracker.py"
   }
 }
