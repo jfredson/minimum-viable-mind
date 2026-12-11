@@ -579,8 +579,10 @@ core_claim = "seth-c1"
 questions = ["machines", "features"]
 statement = "Consciousness is found only in living systems: a system that is not alive, however capable, is not conscious."
 stated_by = "proponent"
-first_stated = { source = "seth-2025", date = "2025-04-21", passage = "There are good reasons to think that consciousness may not be possible at all in conventional AI systems, and there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", location = "section 7.0 'Conclusions', second paragraph" }
-first_public_note = "The PsyArXiv preprint (version 1) was created 2024-06-30; the passage was checked only in the file now attached to that version, dated December 2024 (sources.toml, seth-2025)."
+first_stated = { source = "seth-2024-v1", date = "2024-06-30", passage = "And there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", location = "section 6.0 'Conclusions', second paragraph, p. 34", note = "'non-' ends a line in the PDF and 'vitalistic' begins the next; the accepted manuscript prints 'non-vitalistic'." }
+also_stated = [
+  { source = "seth-2025", passage = "There are good reasons to think that consciousness may not be possible at all in conventional AI systems, and there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", note = "The accepted manuscript's wording, section 7.0 'Conclusions', second paragraph. The June 2024 version has the same clause about living systems in a separate sentence." },
+]
 test_for = "An agreed test for consciousness, applied to living and non-living systems, finds it only in living ones."
 test_against = "An agreed test for consciousness finds it in a system that is not alive (for example a non-living machine)."
 separates_from = [
@@ -596,7 +598,10 @@ core_claim = "seth-c5"
 questions = ["machines"]
 statement = "Conventional AI will not become conscious by getting more capable or by running the right computations; consciousness will not arrive as a side effect of intelligence."
 stated_by = "proponent"
-first_stated = { source = "seth-2025", date = "2025-04-21", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", location = "section 7.0 'Conclusions', second paragraph" }
+first_stated = { source = "seth-2024-v1", date = "2024-06-30", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", location = "section 6.0 'Conclusions', second paragraph, p. 34" }
+also_stated = [
+  { source = "seth-2025", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", note = "The same sentence, word for word, in the accepted manuscript, section 7.0 'Conclusions', second paragraph." },
+]
 test_for = "An agreed test for consciousness finds none in conventional AI systems, however capable they become."
 test_against = "An agreed test for consciousness finds it in a conventional (non-living, digital) AI system."
 separates_from = [

@@ -413,9 +413,20 @@ open_copy = "https://osf.io/download/e5b3h/ (PsyArXiv preprint tz6an, version 2,
 doi = "10.1017/S0140525X25000032"
 published = "2025-04-21"
 published_source = "the Cambridge Core page ('Published online by Cambridge University Press: 21 April 2025') and the Europe PMC record (PubMed 40257177, first publication 2025-04-21)"
-earlier_version = "PsyArXiv preprint tz6an version 1, created on OSF 2024-06-30 (OSF API). The file now attached to version 1 ('Seth_submitted_preprint_v2.pdf', its header 'submitted for review, 08/12/2024') was downloaded and searched for the quoted passages: five of the six core-claim passages are in it word for word; the 'each and every conscious experience' sentence (seth-c3) is not, so it entered between December 2024 and acceptance."
+earlier_version = "PsyArXiv preprint tz6an version 1, created on OSF 2024-06-30 (OSF API). The file now attached to version 1 ('Seth_submitted_preprint_v2.pdf', its header 'submitted for review, 08/12/2024') was downloaded and searched for the quoted passages: five of the six core-claim passages are in it word for word; the 'each and every conscious experience' sentence (seth-c3) is not, so it entered between December 2024 and acceptance. On 2026-12-11 the June 2024 file itself was found in the OSF file history (revision 1) and read: see seth-2024-v1."
 opened = "2026-11-21. The journal version on Cambridge Core shows the abstract only ('Get access'); it was not opened past that and no sign-in was tried. The accepted manuscript (PsyArXiv version 2) was read in full, sections 1 to 7."
 read = "full text of the accepted manuscript. Every quotation in these records comes from it, not from the copyedited journal text (verify list: v-seth-journal-text)."
+
+[[source]]
+id = "seth-2024-v1"
+citation = "Seth AK. Conscious artificial intelligence and biological naturalism. PsyArXiv preprint tz6an, version 1, headed 'This version: June 2024'"
+url = "https://osf.io/download/f8zrp/?revision=1"
+open_copy = "https://osf.io/download/f8zrp/?revision=1 (OSF file history: revision 1 of the file attached to preprint version 1, 'Seth_CONSCIOUSAI_2024_06_30.pdf', uploaded 2024-06-30; revision 2, uploaded 2024-12-10, is the December 2024 submission that the preprint page now shows)"
+published = "2024-06-30"
+published_source = "the OSF API: preprint tz6an version 1 created 2024-06-30T08:22; its file's revision 1 uploaded 2024-06-30T08:22"
+opened = "2026-12-11, full text (43 pages), read from revision 1 of the OSF file"
+read = "full text. Read to date the two predictions about machines (seth-living-only, seth-ai-not-by-computation); the core claims still quote the accepted manuscript (seth-2025)."
+note = "The earliest public version of seth-2025. Its section numbers run one lower than the accepted manuscript's: the conclusions are section 6.0 here and 7.0 there."
 
 [[source]]
 id = "seth-2012"
