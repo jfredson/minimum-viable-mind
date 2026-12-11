@@ -113,6 +113,7 @@ records = ["hot-c1", "hot-c2", "hot-c3", "hot-c4", "hot-c5", "hot-unconscious-gl
 statement = "The five core claims and the 2019 passages are quoted from the authors' PsyArXiv preprint (2019-01-07), not from the Trends in Cognitive Sciences text that was chosen as the source."
 rests_on = "The preprint, opened in full. The journal text was not opened: cell.com (which OpenAlex lists as a free copy) and PhilArchive both answered with a robot check, not bypassed. Visible differences: the title changed, and the journal abstract is reworded with two added sentences."
 to_clear = "John signs in at cell.com (or opens the journal's free PDF in his own browser); a session checks each quoted passage against the journal text and records any change in wording, location or section name. If a quoted sentence is missing from the journal text, that claim is re-chosen from the journal by the same method."
+progress_2026_12_10 = "Opened 2026-12-10: the Trends in Cognitive Sciences version, a PDF John saved from cell.com. It is reworded from the PsyArXiv preprint the records quote. 0 of the 12 quotations appear word for word. The nearest journal sentences keep much of the meaning: for hot-c1, 'such first-order states can occur nonconsciously and are insufficient for phenomenally conscious experiences to occur'; for hot-c2, 'if an organism is in no way aware of itself as being in a certain first-order state, then it is not phenomenally conscious of the content of that state'. Some passages have no journal counterpart, for example hot-c3's 'what is absolutely essential is higher-order awareness'. The sentence used by the Dellert and Bandara judgements survives with new reference numbers ('However, it is a mistake to generalize from these null findings ... [37,84,85]'). Whether to re-quote the core claims from the journal and read the affected judgements again waits on John's ruling. A sentence-by-sentence map is in docs/2026-12-10-hot-journal-text-map.md."
 
 [[entry]]
 id = "v-lau-rosenthal-2011"
@@ -265,7 +266,9 @@ to_clear = "Read the full paper when it can be opened. If its body keeps the att
 
 [[entry]]
 id = "v-wilterson-2020"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Read in full on 2026-12-10 from the publisher's PDF, which John saved. It is judged against ast-control (com-wilterson-2020-ast-control, out-wilterson-2020-ast-control). The measurement that out-wilterson-tpj-ast-control leans on is confirmed: with the cue masked and unreported, it still drew exogenous attention (ΔRTX = 7.43 ms, p = 0.016), while the endogenous effect was not significant (p = 0.199). Its two learning experiments (5 and 6) test whether a learned shift of attention generalises to untrained locations. They do not remove or disable a model of attention, so they do not measure what ast-schema-control's test names, and no judgement is made on them for that prediction."
 records = ["wilterson-2020"]
 statement = "Wilterson and colleagues 2020 (Progress in Neurobiology, six behavioural experiments) is in the sample but unread beyond its abstract."
 rests_on = "ScienceDirect gave no article text to an automated fetch (one plain fetch, one 403); not worked around. Europe PMC lists it as open access."
@@ -347,7 +350,9 @@ to_clear = "Read the full text if the screen is reopened; it moves no score eith
 
 [[entry]]
 id = "v-orch-2014-copy"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Checked 2026-12-10 against the publisher's own PDF (Physics of Life Reviews 11:39-78, 2014), which John saved from ScienceDirect in his own browser. All 19 passages quoted from hameroff-penrose-2014 in the records were found in it; one differs only in how the PDF renders the reduced Planck constant (ħ). The article history reads 'Received 23 July 2013; accepted 5 August 2013 Available online 20 August 2013', as recorded."
 records = ["orch-c1", "orch-c2", "orch-c3", "orch-c4", "orch-c5", "orch-c6", "orch-anaesthetic-mt", "com-khan-orch-anaesthetic-mt", "com-li-orch-anaesthetic-mt"]
 statement = "The core claims and the 2014 passages are quoted from Hameroff and Penrose 2014 as the publisher typeset it."
 rests_on = "A copy of the publisher's PDF on a third-party file host (coroflot.com), read in full. The publisher's own open-access page (CC BY-NC-ND 4.0) refused automated access (HTTP 403) and was not bypassed."
@@ -355,9 +360,12 @@ to_clear = "Open https://doi.org/10.1016/j.plrev.2013.08.002 in a normal browser
 
 [[entry]]
 id = "v-orch-1998-ocr"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Closed under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'): a check whose source is behind a subscription that cannot be reached is closed by narrowing the statement to what was opened. On 2026-12-10 John found that the Royal Society page sells this paper (no free download). The statement now says where the quotations come from."
 records = ["orch-mt-coherence", "orch-mt-entangle", "orch-synaptic-cyto", "orch-mt-vibration", "orch-dp-collapse", "orch-mass-time", "orch-coherence-time"]
-statement = "The first-stated passages from Hameroff 1998 read as quoted."
+statement = "The first-stated passages from Hameroff 1998 are quoted from a scan of the journal pages (JSTOR) posted on a university course page, read through its text layer, with words split by the scan rejoined; they were not compared with the Royal Society's own copy, which is sold."
+statement_before_2026_12_10 = "The first-stated passages from Hameroff 1998 read as quoted."
 rests_on = "A JSTOR scan of the 1998 paper posted on a university course page, read through its OCR text layer, which splits words with '?' marks; the quotations rejoin them. The Royal Society's page answered 403 and was not bypassed."
 to_clear = "Check Appendix B (predictions 1, 5, 8, 9, 17, 18) and the 'range from 10 to 500 ms' sentence (journal p. 1872) against the Royal Society's page, https://doi.org/10.1098/rsta.1998.0254."
 
@@ -480,7 +488,9 @@ to_clear = "Open https://doi.org/10.1101/2021.03.24.436881 and read the first-po
 
 [[entry]]
 id = "v-bong-2025"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Read in full on 2026-12-10 from the publisher's PDF, which John saved. It is judged against ast-domain (com-bong-2025-ast-domain, out-bong-2025-ast-domain)."
 records = ["bong-2025"]
 statement = "Bong and colleagues 2025 (NeuroImage, attending to one's heartbeat versus noticing it) holds a place among attention schema theory's five studies but is unread beyond its abstract."
 rests_on = "Open access (CC BY-NC) on ScienceDirect, but ScienceDirect answered 'HTTP 403 Forbidden' to an automated fetch and Elsevier's article service gave only the record's details without a key; not worked around."
@@ -576,15 +586,20 @@ to_clear = "John's sign-in to Neuropharmacology (Elsevier ScienceDirect), or an 
 
 [[entry]]
 id = "v-orch-copies-new-judgements"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Checked 2026-12-10 for the 2014 passages: the abstract passage and the section 5.2 sentences ('2.5 Fermi length for carbon nuclei' and 'a large uncertainty about how smeared out these nuclei must be considered to be') were found in the publisher's own PDF of Hameroff and Penrose 2014, which John saved. For the 1998 passages (Appendix B, predictions 9 and 18), the check is closed the same way as v-orch-1998-ocr: the statement now says they come from the posted scan, because the Royal Society's copy is sold."
 records = ["com-babcock-orch-mt-coherence", "com-xenonnt-orch-dp-collapse", "out-xenonnt-orch-dp-collapse"]
-statement = "The 1998 and 2014 passages quoted in these judgements read as quoted, including the 2014 review's '2.5 Fermi length for carbon nuclei' sentence (section 5.2) and its 'large uncertainty about how smeared out these nuclei must be considered to be'."
+statement = "The 2014 passages quoted in these judgements are checked against the publisher's PDF; the 1998 passages (Appendix B, predictions 9 and 18) are quoted from a scan of the journal pages posted on a university course page, not compared with the Royal Society's own copy, which is sold."
+statement_before_2026_12_10 = "The 1998 and 2014 passages quoted in these judgements read as quoted, including the 2014 review's '2.5 Fermi length for carbon nuclei' sentence (section 5.2) and its 'large uncertainty about how smeared out these nuclei must be considered to be'."
 rests_on = "The same third-party copies as v-orch-1998-ocr (a JSTOR scan on a university course page) and v-orch-2014-copy (an upload of the publisher's PDF on coroflot.com), opened again 2026-11-21 and the quotations checked by script against their text layers."
 to_clear = "Check the passages against https://doi.org/10.1098/rsta.1998.0254 (Appendix B, predictions 9 and 18) and https://doi.org/10.1016/j.plrev.2013.08.002 (the abstract and section 5.2) in a normal browser, together with v-orch-1998-ocr and v-orch-2014-copy."
 
 [[entry]]
 id = "v-orch-xenonnt-aps"
-status = "open"
+status = "closed"
+closed_on = "2026-12-10"
+closed_why = "Checked 2026-12-10 against the publisher's open-access PDF (doi 10.1103/2jm3-4976), which John saved from the American Physical Society in his own browser. The Diósi-Penrose limit reads 'R0 > 4.9 × 10−10 m (4.5 × 10−10 m) at 90% CL (95% CL)', as recorded. The abstract sentence ('New world-leading limits on the free parameters of the Markovian continuous spontaneous localization and Diósi-Penrose models are set, improving previous best constraints by two orders of magnitude and a factor of five, respectively.') and the cutoff sentence ('acts as a spatial cutoff parameter to avoid a divergence in the collapse rate for point-like particles') are there, differing only by hyphens the PDF breaks across lines. The data-taking dates quoted are there too."
 records = ["xenonnt-2026", "out-xenonnt-orch-dp-collapse"]
 statement = "The journal version of the XENONnT paper reports the same Diósi-Penrose limit (a smearing length above 4.9 × 10^-10 m at 90% confidence) as the arXiv v2 text read."
 rests_on = "arXiv v2 (2026-03-24), read as HTML. The publisher's open-access PDF was downloaded, but only four quoted sentences could be matched in its text layer; the limit itself is set as mathematics and was not compared."

@@ -3567,3 +3567,101 @@ unsure = true
 unsure_why = "This study looks at only one side of the prediction. It does not measure how often awareness happens without attention, and it does not check whether attention and awareness agree for clear stimuli. So it supports the prediction only weakly. I would lean towards mixed if the background pattern was in fact clearly visible and went unnoticed only because attention was elsewhere, because then it would not be a near-threshold stimulus. The 13 of 54 people who saw the V before the main test were excluded, and if they counted as awareness of an unattended item, that would also push the verdict towards mixed."
 blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
 
+# ===================================================== added 2026-12-10, John's word
+# John (2026-12-10, "What do you need me to do exactly?", then the saved PDFs): Wilterson and
+# colleagues 2020 and Bong and colleagues 2025, saved by John from ScienceDirect, read in full.
+# First readings by fresh agents given only the packet; second readings wait on John's go.
+
+[[judgement]]
+id = "com-wilterson-2020-ast-control"
+kind = "commitment"
+prediction = "ast-control"
+study = "wilterson-2020"
+passages = [
+  { source = "graziano-webb-2015", text = "If awareness is an internal model of attention and is used to help control attention, then without awareness, attention should still be possible but it should suffer deficits in control." },
+]
+dates = { statement = "2015-04-23 (graziano-webb-2015)", study_first_appeared = "2020-06-01 (publication online; received 2019-12-16; no preprint found; not registered)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "before"
+reason = "Graziano and Webb's paper of 2015-04-23 says that, under the theory, attention should still work without awareness but should have deficits in control. The Wilterson study first appeared on 2020-06-01, about five years later, and tests that prediction. It checks whether people can deliberately sustain, suppress or redirect attention to a cue they are not aware of. The 'if' at the start of the 2015 sentence is the theory's own core claim, so it does not weaken the commitment, and the earlier statement comes from the theory's own proponents."
+unsure = true
+unsure_why = "The 2015 passage speaks only of 'deficits in control' in general. It does not name sustaining, suppressing or shifting attention away, which are the specific kinds of control the study measures. I read those as reasonable ways of measuring the general claim, not as new commitments, but the material gives only one sentence of the earlier record. A stricter reader could ask for the specific forms of control to have been named in advance."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out-wilterson-2020-ast-control"
+kind = "outcome"
+prediction = "ast-control"
+study = "wilterson-2020"
+passages = [
+  { source = "wilterson-2020", text = "When participants were not aware that the cue predicted the target, both exogenous and endogenous attention effects remained." },
+  { source = "wilterson-2020", text = "In contrast, when participants were not visually aware of the cue itself, the exogenous attention effect remained and the endogenous effect was impaired." },
+  { source = "wilterson-2020", text = "These results suggest that the mask successfully reduced awareness of the cue and in most subjects eliminated it." },
+  { source = "wilterson-2020", text = "Fig. 4B shows that even though subjects were not aware of the cue, it still drew exogenous attention, since ΔRTX was significantly greater than 0 (ΔRTX =7.43 ms, SEM = 2.90, two-tailed t-test, df = 26, t = 2.57, p = 0.016; for accuracy data, ΔAX = 0.82 % correct, SEM = 0.76, two-tailed t-test, df = 26, t = 1.08, p = 0.289)." },
+  { source = "wilterson-2020", text = "Subjects did not, however, show a statistically significant endogenous attention effect." },
+  { source = "wilterson-2020", text = "Thus, as predicted, in the absence of awareness of the cue, the exogenous effect survived and the endogenous attention effect was impaired." },
+  { source = "wilterson-2020", text = "The results suggest that with extended trials, the endogenous control system for attention may be able to eventually learn to use cue-target contingencies to direct attention to the target, even when subjects are unaware of the cue and unaware of the spatial rule that they are learning." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "for"
+reason = "When the cue was masked so people could not see it, the cue still pulled attention automatically (a small but significant reaction-time effect), but the deliberate, learned use of the cue to direct attention was not significant. This matches the test for the prediction: attention is still drawn to an item the person cannot report, while deliberate control of attention with respect to it is impaired, as it is not when people are aware of the cue. The authors' own conclusion, quoted in the passages, is that the deliberate effect was impaired as predicted."
+unsure = true
+unsure_why = "Three things could weaken this. First, the deliberate effect was shown only as not statistically significant, and the passages give no direct statistical comparison with the aware condition, so an absent effect may reflect low statistical power rather than real impairment. Second, the last passage suggests that with more trials the deliberate system may learn to use the cue even without awareness, and if a later experiment in the paper found full deliberate control after training, the result would lean toward mixed. Third, the deliberate effect measured here is learned use of a predictive cue, which is narrower than the prediction's sustaining, suppressing or shifting attention."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "com-bong-2025-ast-domain"
+kind = "commitment"
+prediction = "ast-domain"
+study = "bong-2025"
+passages = [
+  { source = "graziano-webb-2015", text = "If awareness is a model of attention, then this model should pertain to the same domains of information to which attention pertains." },
+]
+dates = { statement = "2015-04-23 (graziano-webb-2015)", study_first_appeared = "2025-11-22 (publication online; received 2025-09-17; no preprint found; not registered)" }
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "before"
+reason = "The 2015 paper by the theory's own authors says that awareness, as a model of attention, should cover the same kinds of information that attention covers, and that it applies to any type of information the brain can attend to. That paper appeared on 2015-04-23. The study appeared on 2025-11-22, more than ten years later, and was not registered and had no preprint. The proponents therefore committed to the prediction long before anyone could have known the study's result. Heartbeat signals from inside the body are a kind of information that attention can select, so the general claim covers the study's material."
+unsure = true
+unsure_why = "The timing is clear. What is less clear is how closely the study tests this prediction. From its title, the study compares the brain's response when people notice their heartbeat with its response when they attend to it, and finds that the two differ. It may not test whether awareness reaches every kind of information that attention reaches. The quoted passage also names no internal kinds of information such as bodily signals; that coverage comes only from the general wording 'any type of information'."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+
+
+[[judgement]]
+id = "out-bong-2025-ast-domain"
+kind = "outcome"
+prediction = "ast-domain"
+study = "bong-2025"
+passages = [
+  { source = "bong-2025", text = "While HERs are modulated during interoception tasks, distinguishing the unique contributions of conscious cardiac awareness (the subjective recognition of a heartbeat) from interoceptive attention (the state of focusing on one’s heartbeat) remains challenging." },
+  { source = "bong-2025", text = "To dissociate these processes, we developed a novel task where participants (N = 29) reported the timing of perceived heartbeats using a clock hand, followed by objective feedback." },
+  { source = "bong-2025", text = "Conversely, R-peaks whose PPG systolic peaks the participant did not click were labeled heartbeat-unaware and were retained only if the entire surrounding R-to-R interval was free of self-reported heartbeat awareness." },
+  { source = "bong-2025", text = "Specifically, conscious cardiac awareness was associated with earlier HER modulation localized to the dorsomedial prefrontal cortex, increased beta synchronization between key nodes of the interoceptive network, and a higher prevalence of microstates involving temporal/opercular regions." },
+  { source = "bong-2025", text = "Conversely, interoceptive attention modulated HERs at later latencies, localized to the somatosensory cortex and insula, and preferentially engaged microstates associated with the visual and frontoparietal network." },
+  { source = "bong-2025", text = "Consistent with our hypothesis, conscious cardiac awareness activated neural mechanisms that were spatiotemporally distinct from those recruited by interoceptive attention per se." },
+  { source = "bong-2025", text = "Therefore, the heartbeat-aware utilized in this study is more appropriately interpreted as ’reported awareness under feedback’ rather than as a purely subjective experience." },
+]
+[[judgement.reading]]
+reader = "claude"
+model = "claude-opus-5-5"
+date = "2026-12-10"
+order = "first"
+verdict = "mixed"
+reason = "The study shows that people who attend to their heartbeat can sometimes report being aware of it. Heartbeats are a kind of inside information that attention selects and that people can report, so this fits the prediction for that one domain. But the study was built to separate awareness from attention within a single domain, not to test whether awareness reaches every domain attention reaches. Its main finding, that awareness and attention leave different brain signatures, neither confirms nor goes against the claim about how far awareness reaches. The authors also say their awareness measure is closer to 'reported awareness under feedback' than to pure experience, which weakens even the partial fit."
+unsure = true
+unsure_why = "If the record counts one domain where attended content can be reported as aware (here, the heartbeat) as enough for the prediction, I would answer 'for'. If the full paper showed that attended heartbeats could never be reported, I would answer 'against'."
+blind_note = "A fresh agent given only the packet, told not to open any other file or the web, with no earlier reading."
+

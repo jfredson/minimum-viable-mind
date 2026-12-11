@@ -1,0 +1,46 @@
+# Gemini's blind second readings of Wilterson 2020 and Bong 2025 (run ast-saved-2026-12-10, John's "Yes, up to $1").
+# Gemini twice used its whole output allowance on com-bong-2025-ast-domain (20,000 and then 12,000 tokens)
+# with no answer; both empty responses are kept as second-reading/com-bong-2025-ast-domain.max-tokens*.json,
+# and that judgement has one reading only.
+
+[[reading]]
+judgement = "com-wilterson-2020-ast-control"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "before"
+reason = "In April 2015, the theory's proponents explicitly predicted that without awareness, attention should still occur but suffer deficits in control. The behavioral study testing how awareness of a cue affects automatic versus deliberate control of attention did not appear until June 2020 (submitted December 2019). Although 'deficits in control' is stated in general terms in the provided 2015 passage, it directly commits the theory to impaired attention control without awareness while attention itself remains intact."
+unsure = false
+unsure_why = ""
+response_id = "H3Iba_LJN-vOm9cP4f2niQw"
+cost_usd = 0.017176
+run = "ast-saved-2026-12-10"
+
+[[reading]]
+judgement = "out-wilterson-2020-ast-control"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "for"
+reason = "When masking prevented participants from being visually aware of a cue, the cue still drew automatic (exogenous) attention, while controlled (endogenous) attention was impaired and no longer statistically significant. By contrast, when participants were visually aware of the cue, both automatic and controlled attention effects remained intact. Although the passages note that over extended trials the endogenous system may eventually learn cue-target contingencies without awareness of the cue or rule, attention control without awareness still showed the predicted deficit rather than performing as well as with awareness."
+unsure = false
+unsure_why = ""
+response_id = "cHIba7HbAemS0PEPzqrKqQg"
+cost_usd = 0.043872
+run = "ast-saved-2026-12-10"
+
+[[reading]]
+judgement = "out-bong-2025-ast-domain"
+reader = "gemini"
+model = "gemini-4-carbon"
+date = "2026-12-10"
+order = "second"
+verdict = "for"
+reason = "The prediction is evaluated at the level of kinds of content, asking whether any type of information selected by attention can also be reported as something one is aware of. Here, internal cardiac signals were both modulated by interoceptive attention and reported by participants as perceived heartbeats with distinct heartbeat-evoked brain activity. Although many individual heartbeats went unnoticed and awareness recruited earlier, separate neural mechanisms than interoceptive attention, heartbeats as a kind of content were neither never-reportable nor never-selected by attention."
+unsure = true
+unsure_why = "The authors caution that their 'heartbeat-aware' measure reflects 'reported awareness under feedback' rather than a purely subjective experience, and the given passages do not describe how interoceptive attention was manipulated; evidence of purely subjective cardiac awareness without feedback shaping would remove this doubt."
+response_id = "KXIba7LAA969jdoPu9TQuQQ"
+cost_usd = 0.139584
+run = "ast-saved-2026-12-10"

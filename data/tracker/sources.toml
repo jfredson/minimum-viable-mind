@@ -599,7 +599,7 @@ url = "https://doi.org/10.1016/j.pneurobio.2020.101844"
 doi = "10.1016/j.pneurobio.2020.101844"
 published = "2020-06-01"
 published_source = "Europe PMC record PMID 32497564 (first publication 2020-06-01, electronic)"
-opened = "NOT OPENED beyond the abstract in the Europe PMC record. Europe PMC lists an open-access link, but ScienceDirect returned a page with no article text to a plain fetch and 'HTTP 403 Forbidden' to a second fetch; neither was retried or worked around. No copy in PubMed Central and no preprint found."
+opened = "2026-12-10, the publisher's own PDF read in full, saved by John from ScienceDirect in his own browser after ScienceDirect refused automated access."
 found_through = "europepmc-ast-search"
 
 [[source]]
@@ -690,6 +690,7 @@ opened = "2026-11-21, the journal's typeset PDF (40 pages, pp. 39-78), read in f
 read = "full text: abstract, sections 1-7 and the reference list; section 5.7 (the twenty predictions and their status) and section 7 (Conclusion) read closely"
 copy_used = "https://s3images.coroflot.com/user_files/individual_files/original_pdf_221275_jjst57lkzdpy6umbysp5mwhtr.pdf (a third-party upload of the publisher's PDF, found by web search). The publisher's open-access copy (CC BY-NC-ND 4.0 per Crossref and Unpaywall) refused automated access (HTTP 403) from both a plain fetch and the built-in browser; nothing was bypassed. The Open Philanthropy copy also answered 403."
 note = "The core-claim source, chosen by the master session under John's rule 'the proponents' most recent full statement of the same theory'. On the verify list until the quotations are checked against the publisher's page (v-orch-2014-copy)."
+checked_against_publisher = "2026-12-10: checked against the publisher's own PDF, saved by John from ScienceDirect; all 19 quotations match."
 
 [[source]]
 id = "hameroff-1998"
@@ -982,7 +983,7 @@ url = "https://doi.org/10.1016/j.neuroimage.2025.121606"
 doi = "10.1016/j.neuroimage.2025.121606"
 published = "2025-11-22"
 published_source = "Europe PMC (first publication 2025-11-22, electronic); Crossref gives the licence as CC BY-NC 4.0 from 2025-11-20. No preprint found (Europe PMC preprint search, 2026-11-21)."
-opened = "NOT OPENED beyond the abstract in the Europe PMC record. The article is open access (CC BY-NC) on ScienceDirect, but ScienceDirect answered 'HTTP 403 Forbidden' to an automated fetch, and Elsevier's article service returned only the record's details, not the text, without a key; neither was worked around. No copy in PubMed Central."
+opened = "2026-12-10, the publisher's own PDF read in full, saved by John from ScienceDirect in his own browser after ScienceDirect refused automated access."
 found_through = "europepmc-ast-searches-2026-11-21"
 
 [[source]]
@@ -1089,6 +1090,7 @@ opened = "2026-11-21, full text of arXiv v2 (2026-03-24, after journal acceptanc
 read = "main text read (abstract, introduction, detector and data, results for both collapse models, summary); the supplemental material searched for the Diósi-Penrose emission rate; the reference list checked for the earlier searches it names"
 found_through = "epmc-orch-prediction-searches-2026-11-21"
 note = "The detector data (first science run, collected 2021-07-06 to 2021-11-10) were first published for other searches in 2022 (the paper's reference 12: XENON Collaboration, 'Search for New Physics in Electronic Recoil Data from XENONnT', Physical Review Letters 129:161805). This study is a new analysis of those data."
+checked_against_publisher = "2026-12-10: checked against the publisher's open-access PDF, saved by John; the limit and the quoted sentences match."
 
 [[source]]
 id = "jia-2026"
