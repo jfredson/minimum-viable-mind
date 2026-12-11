@@ -1,0 +1,31 @@
+{
+  "packet_id": "out-lo-ast-covary",
+  "run": "lo-2026-12-10b",
+  "model_requested": "gemini-4-carbon",
+  "model_version": "gemini-4-carbon",
+  "response_id": "vWkba9ngMNC3m9cP4sLngQ4",
+  "finish_reason": "STOP",
+  "answer_text": "{\"verdict\": \"mixed\", \"reason\": \"The study finds attention without reported awareness—an attended color modulated perceptual grouping of a masked background pattern that 41 of 54 participants did not notice—which supports the prediction that attention without awareness occurs with masked stimuli. However, participants reached 100% accuracy and high confidence (2.94 out of 3) when reporting the pattern on the third inquiry trial, suggesting the stimulus was clearly visible rather than near the detection threshold. A common dissociation on a clearly visible stimulus cuts against the criterion that attention and awareness come apart mainly near threshold, though task attention was directed to an irrelevant task before the inquiry trials.\", \"unsure\": true, \"unsure_why\": \"Knowing the target presentation duration and whether the three inquiry trials used the exact same display parameters and task demands as the main trials would clarify whether the masked stimulus was near the detection threshold (which would shift the verdict to 'for') or clearly visible.\"}",
+  "usage": {
+    "promptTokenCount": 2761,
+    "candidatesTokenCount": 201,
+    "totalTokenCount": 10568,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2761
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 201
+      }
+    ],
+    "thoughtsTokenCount": 7606,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.167184,
+  "seconds": 92.4,
+  "called_on": "2026-12-10 19:12:25 PST"
+}

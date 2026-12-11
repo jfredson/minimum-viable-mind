@@ -80,7 +80,7 @@ camps = []
 found_through = "contrast"
 opened = true
 expectation_note = "The authors say in advance what they expected: 'Based on previous studies in other sensory modalities, we expected awareness-related activity in auditory but not fronto-parietal brain areas.' An expectation is not one of the four protections, so it does not change the weight; it is recorded for the readers."
-protections.registered = { value = false, reason = "No registration mentioned in the preprint (text searched for 'preregist', none).", source = "dellert-2025" }
+protections.registered = { value = false, reason = "No registration mentioned in the preprint (text searched for 'preregist', none); the Current Biology version, searched 2026-12-10, mentions only data and code deposited on OSF.", source = "dellert-2025" }
 protections.outside_camp = { value = true, reason = "No author is an author of the proponents' statements used here for either theory.", source = "dellert-2025" }
 protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "dellert-2025" }
 protections.replicated = { value = false, reason = "No replication found.", source = "dellert-2025" }
@@ -138,6 +138,12 @@ protections.registered = { value = false, reason = "Not opened.", source = "sh-p
 protections.outside_camp = { value = true, reason = "Run long before the account existed.", source = "sh-positions" }
 protections.rival_agreed = { value = false, reason = "Not opened.", source = "sh-positions" }
 protections.replicated = { value = false, reason = "Not opened.", source = "sh-positions" }
+papers = [
+  { citation = "Sommer MA, Wurtz RH. A pathway in primate brain for internal monitoring of movements. Science 296(5572):1480-1482, 2002", url = "https://pubmed.ncbi.nlm.nih.gov/12029137/", doi = "10.1126/science.1069590" },
+  { citation = "Sommer MA, Wurtz RH. What the brain stem tells the frontal cortex. II. Role of the SC-MD-FEF pathway in corollary discharge. Journal of Neurophysiology 91(3):1403-1423, 2004", url = "https://pubmed.ncbi.nlm.nih.gov/14573557/", doi = "10.1152/jn.00740.2003" },
+  { citation = "Cavanaugh J, Berman RA, Joiner WM, Wurtz RH. Saccadic corollary discharge underlies stable visual perception. Journal of Neuroscience 36(1):31-42, 2016", url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4701964/", doi = "10.1523/JNEUROSCI.2054-15.2016" },
+]
+papers_checked = "2026-12-10: each paper's record opened through Europe PMC; the links are the ones the Working Positions page uses (sentient-horizons, site/src/content/stances/the-split.md and a-map-not-a-line.md, origin/master), except Cavanaugh 2016, where the free PubMed Central copy is linked."
 
 [[study]]
 id = "cole-sedgwick-1992"
@@ -154,6 +160,10 @@ protections.registered = { value = false, reason = "Not opened.", source = "sh-p
 protections.outside_camp = { value = true, reason = "Run long before the account existed.", source = "sh-positions" }
 protections.rival_agreed = { value = false, reason = "Not opened.", source = "sh-positions" }
 protections.replicated = { value = false, reason = "Not opened.", source = "sh-positions" }
+papers = [
+  { citation = "Cole JD, Sedgwick EM. The perceptions of force and of movement in a man without large myelinated sensory afferents below the neck. Journal of Physiology 449:503-515, 1992", url = "https://pubmed.ncbi.nlm.nih.gov/1522522/", doi = "10.1113/jphysiol.1992.sp019099" },
+]
+papers_checked = "2026-12-10: each paper's record opened through Europe PMC; the links are the ones the Working Positions page uses (sentient-horizons, site/src/content/stances/the-split.md and a-map-not-a-line.md, origin/master), except Cavanaugh 2016, where the free PubMed Central copy is linked."
 
 [[study]]
 id = "scoville-milner-1957"
@@ -170,6 +180,10 @@ protections.registered = { value = false, reason = "Not opened.", source = "sh-p
 protections.outside_camp = { value = true, reason = "Run long before the account existed.", source = "sh-positions" }
 protections.rival_agreed = { value = false, reason = "Not opened.", source = "sh-positions" }
 protections.replicated = { value = false, reason = "Not opened.", source = "sh-positions" }
+papers = [
+  { citation = "Scoville WB, Milner B. Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery and Psychiatry 20(1):11-21, 1957", url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC497229/", doi = "10.1136/jnnp.20.1.11" },
+]
+papers_checked = "2026-12-10: each paper's record opened through Europe PMC; the links are the ones the Working Positions page uses (sentient-horizons, site/src/content/stances/the-split.md and a-map-not-a-line.md, origin/master), except Cavanaugh 2016, where the free PubMed Central copy is linked."
 
 # ======================================================================
 # Stage 3, Higher-order theories: drafted 2026-11-21 (first reading, one reader).
@@ -859,13 +873,12 @@ group = "Lo (sole author, Shih-Yu Lo)"
 camps = []
 camps_reason = "The sole author is not an author of a proponents' statement used in these records."
 found_through = "europepmc-ast-searches-2026-11-21"
-opened = false
+opened = true
 bears_on = ["ast-covary"]
-not_counted_reason = "Not opened: only the abstract was read (Europe PMC, 'Subscription required'). OpenAlex lists a free copy at the publisher, but that address answered with a robot check, which was not bypassed. No judgement is made on it. John could open it in a normal browser at link.springer.com (free, by OpenAlex's record; otherwise a library sign-in); it would be read against ast-covary: attention acting on a pattern people report not seeing."
-protections.registered = { value = false, reason = "Not opened.", source = "lo-2018" }
+protections.registered = { value = false, reason = "No registration is mentioned in the article (read in full 2026-12-10).", source = "lo-2018" }
 protections.outside_camp = { value = true, reason = "Not run by the theory's proponents (author list in the Europe PMC record).", source = "lo-2018" }
-protections.rival_agreed = { value = false, reason = "Not opened.", source = "lo-2018" }
-protections.replicated = { value = false, reason = "Not opened.", source = "lo-2018" }
+protections.rival_agreed = { value = false, reason = "No rival camps agreed in advance what would count for or against each side.", source = "lo-2018" }
+protections.replicated = { value = false, reason = "No later repeat by another group found.", source = "lo-2018" }
 
 # ======================================================================
 # Per-prediction search (John, 2026-11-21, "Yes, cap $10"), The sensorimotor theory: drafted 2026-11-21.
@@ -1025,12 +1038,13 @@ group = "Similowski group (last author), Paris"
 camps = []
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = false
-bears_on = ["dam-feeling-required"]
-not_counted_reason = "The full text is behind a subscription and no open copy exists, so the study is recorded but not read, and it carries no judgement (verify entry v-dam-bret-2026-fulltext). From the abstract: thirteen adults with congenital central hypoventilation syndrome, whose sensing of carbon dioxide in the blood is abolished or nearly abolished, reported unpleasant breathing at rest (nine of thirteen, against none of eighteen healthy people) and still felt more discomfort when carbon dioxide rose."
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-feeling-required"]
 protections.registered = { value = false, reason = "No registration named in the abstract; the full text was not opened.", source = "bret-2026" }
 protections.outside_camp = { value = true, reason = "No author is an author of a Damasio statement used in these records (author list from Europe PMC).", source = "bret-2026" }
 protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "bret-2026" }
 protections.replicated = { value = false, reason = "Not assessed; the study was not opened.", source = "bret-2026" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures patients missing one sensing channel (carbon dioxide) who still feel their breathing as unpleasant, where dam-feeling-required's test needs feelings of the body's state absent by validated measures, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."
 
 [[study]]
 id = "mukherjee-2024"
@@ -1042,11 +1056,13 @@ group = "Loney group (last author), University at Buffalo"
 camps = []
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = true
-bears_on = ["dam-insula"]
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-insula"]
 protections.registered = { value = false, reason = "No registration mentioned (full text searched).", source = "mukherjee-2024" }
 protections.outside_camp = { value = true, reason = "No author is an author of a Damasio statement used in these records.", source = "mukherjee-2024" }
 protections.rival_agreed = { value = false, reason = "No rival camp agreed criteria in advance.", source = "mukherjee-2024" }
 protections.replicated = { value = false, reason = "No replication of this alcohol result by another group was found. The paper cites other groups finding the same pattern for morphine and cocaine, which is a related result, not a replication of this one.", source = "mukherjee-2024" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures rats' learned avoidance of a taste and a place, where dam-insula's test names a person with both insulae lost, judged by self-report and by observers' ratings, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."
 
 [[study]]
 id = "yacawych-2026"
@@ -1075,9 +1091,10 @@ camps = ["damasio"]
 camps_reason = "Antonio Damasio is an author, and he is an author of the proponents' statements used in these records (damasio-2023, damasio-2024, singer-damasio-2025, damasio-tranel-2013)."
 found_through = "europepmc-prediction-search-2026-11-21"
 opened = false
-bears_on = ["dam-nss"]
-not_counted_reason = "Neither the journal version (Elsevier subscription) nor the bioRxiv full text (a robot block) could be opened, so the study carries no judgement (verify entry v-dam-carvalho-2019-fulltext). From the abstract it shows signalling between neighbouring body-sensing nerve cell bodies outside synapses in rats, in the nerve ganglion beside the spinal cord and in the vagus nerve's own ganglion, and that blocking one receptor changes it. Note for whoever reads it: the prediction it would bear on (dam-nss) was first stated by the proponents in 2025, six years after this paper, and this is the proponents' own lab, so on the dating rules it would be read as 'not before' even once opened."
+bears_on = []
+bore_on_until_2026_12_10 = ["dam-nss"]
 protections.registered = { value = false, reason = "Not opened.", source = "carvalho-2019" }
 protections.outside_camp = { value = false, reason = "Run with a proponent of the theory as an author (see camps_reason).", source = "carvalho-2019" }
 protections.rival_agreed = { value = false, reason = "Not opened.", source = "carvalho-2019" }
 protections.replicated = { value = false, reason = "Not opened.", source = "carvalho-2019" }
+not_counted_reason = "Taken out on John's ruling of 2026-12-10 ('Yes, all three'). A blind second screen of the search found that it measures signalling between nerve cell bodies in the dorsal root ganglion, beside the spinal cord, where dam-nss's test names signalling between body-sensing fibres of the vagus nerve, so under step 2 of the search method it does not qualify. The first screener's own standard ('the thing the study measures has to be the thing the prediction's test names, not a neighbour of it') points the same way. See docs/2026-12-10-damasio-second-screen.md."
