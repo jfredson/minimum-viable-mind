@@ -53,9 +53,13 @@ to_clear = "Open the 1998 paper and quote it directly."
 
 [[entry]]
 id = "v-tononi-koch-2016"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Closed under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'), as he chose on 2026-12-11 for the paywalled papers ('I'll try to get them'; whatever cannot be reached closes by narrowing). John signed in to nature.com in the browser pane on 2026-12-11, and the article page still offered only 'Buy or subscribe': his subscription does not cover Nature Reviews Neuroscience. The statement is narrowed to what was opened. The two predictions rest on the Cogitate registration (2019-01-16), which counts without these papers under the ruling of 2026-11-20. Koch, Massimini, Boly and Tononi 2016 was read in full (progress note) and states the hot zone as a research finding, not as a prediction of the theory. Tononi, Boly, Massimini and Koch 2016 was not read. No study in the tracker falls between 2016 and 2019 for these predictions (Bandara's data predate 2016), so no score moves. Reopen this check if the paper becomes readable."
+statement_before_2026_12_11 = "Tononi, Boly, Massimini and Koch 2016 and Koch, Massimini, Boly and Tononi 2016 (Nature Reviews Neuroscience) may state the posterior hot zone, and sustained activity, as predictions of integrated information theory before 2019."
+progress_2026_12_11 = "Koch, Massimini, Boly and Tononi 2016 (doi 10.1038/nrn.2016.22, published online 2016-04-20) was read in full from the copy the authors posted on Zenodo (record 439357, listed by OpenAlex). It states the posterior hot zone as a finding of the search for the brain activity that goes with experience, not as a prediction of integrated information theory: 'the anatomical neural correlates of consciousness are primarily localized to a posterior cortical hot zone that includes sensory areas, rather than to a fronto-parietal network involved in task monitoring and reporting' (abstract). It says nothing about activity lasting as long as the stimulus. Tononi, Boly, Massimini and Koch 2016 (doi 10.1038/nrn.2016.44) is closed access (OpenAlex: no open copy) and the Nature page showed its paywall in the browser pane on 2026-12-11."
 records = ["iit-posterior", "iit-sustained", "com-cogitate-iit-posterior", "com-cogitate-iit-sustained"]
-statement = "Tononi, Boly, Massimini and Koch 2016 and Koch, Massimini, Boly and Tononi 2016 (Nature Reviews Neuroscience) may state the posterior hot zone, and sustained activity, as predictions of integrated information theory before 2019."
+statement = "The posterior hot zone and sustained activity are dated as predictions of integrated information theory from the Cogitate registration (2019-01-16). Koch, Massimini, Boly and Tononi 2016 was read and states the hot zone as a research finding, not as a prediction of the theory. Tononi, Boly, Massimini and Koch 2016, which may state both earlier, was not read (paywalled)."
 rests_on = "Not opened (paywalled). Cited by the Cogitate registration and protocol as the basis of these predictions."
 to_clear = "John signs in to Nature in the browser pane; a session reads both. Since the ruling of 2026-11-20 the Cogitate study counts without them; they matter now only for earlier-dated studies, none of which in the pilot would change (Bandara's data predate 2016 too)."
 
@@ -108,7 +112,9 @@ progress_2026_12_10 = "Opened 2026-12-10: the Current Biology version (doi 10.10
 
 [[entry]]
 id = "v-hot-journal-text"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Closed under John's ruling of 2026-12-11 ('Keep preprint, say so'). The records keep quoting the authors' PsyArXiv preprint (2019-01-07), which is public and is the earlier dated statement of the theory. The source record now says the journal text was read on 2026-12-10, that it is reworded, and that none of the 12 quotations appears in it word for word, and it points to the sentence-by-sentence map (docs/2026-12-10-hot-journal-text-map.md). No core claim was chosen again and no judgement was read again, so no score moves."
 records = ["hot-c1", "hot-c2", "hot-c3", "hot-c4", "hot-c5", "hot-unconscious-global", "hot-awareness-performance", "brown-lau-ledoux-2019"]
 statement = "The five core claims and the 2019 passages are quoted from the authors' PsyArXiv preprint (2019-01-07), not from the Trends in Cognitive Sciences text that was chosen as the source."
 rests_on = "The preprint, opened in full. The journal text was not opened: cell.com (which OpenAlex lists as a free copy) and PhilArchive both answered with a robot check, not bypassed. Visible differences: the title changed, and the journal abstract is reworded with two added sentences."
@@ -147,9 +153,12 @@ progress_2026_12_10 = "See v-dellert-journal's progress note of 2026-12-10: the 
 
 [[entry]]
 id = "v-mei-original-data"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Closed under John's ruling of 2026-12-10 ('Yes to both proposals, go ahead'): a check whose source cannot be reached is closed by narrowing the statement to what was opened, and the record says so. Reopen it if the source becomes readable. Every route to the full text was tried on 2026-12-11 and none could be read: the Nature Human Behaviour version needs a sign-in, and the bioRxiv copy and the University of the Basque Country repository copy (hdl.handle.net/10810/56860, listed by OpenAlex) both answer with a robot check, not bypassed. The narrowed statement is what was read: the data first appeared no later than the journal version (2022-02-03, OpenAlex), and the 2021-01-14 preprint's abstract describes the same within-subject, high-precision fMRI approach. The verdict does not depend on which of the two it was: both dates are after the 2019-01-07 statement, so com-mei-hot-unconscious-global reads 'before' either way."
+statement_before_2026_12_11 = "The data Mei and Soto reanalyse first appeared in the Mei, Santana and Soto preprint of 2021-01-14."
 records = ["mei-soto-2025", "com-mei-hot-unconscious-global"]
-statement = "The data Mei and Soto reanalyse first appeared in the Mei, Santana and Soto preprint of 2021-01-14."
+statement = "The data Mei and Soto reanalyse first appeared no later than the journal version of the original study (Nature Human Behaviour, 2022-02-03), and probably in its preprint of 2021-01-14, whose abstract describes the same within-subject, high-precision fMRI approach. The full text of neither was read."
 rests_on = "Europe PMC's records of that preprint and its journal version (dates and titles only), and Mei and Soto's own statement that they reanalysed 'data from a high-precision fMRI study' they cite as Mei et al. (2022b). The original paper was not opened, so it is not confirmed that the 2021 preprint already contained these data."
 to_clear = "Open the 2021 preprint (bioRxiv 10.1101/2021.01.12.426428) and confirm it reports the same seven-person dataset. The verdict changes only if the data first appeared before 2019-01-07, which the dates make unlikely."
 
@@ -243,7 +252,9 @@ to_clear = "Read the date on the Frontiers article page. An earlier date would n
 
 [[entry]]
 id = "v-seth-preprint-v1"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "Opened: the June 2024 file is still held as revision 1 of the file attached to PsyArXiv tz6an version 1 (OSF file history), headed 'This version: June 2024'. Both passages are in its section 6.0 'Conclusions', second paragraph, p. 34: seth-ai-not-by-computation's word for word; seth-living-only's clause about living systems in a separate sentence ('And there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.'). Both predictions are now dated 2024-06-30 from the new source record seth-2024-v1, with the accepted manuscript kept as a second statement. No score moves: the two predictions carry testability judgements only, and no counted study tests either."
 records = ["seth-living-only", "seth-ai-not-by-computation"]
 statement = "Seth's living-body view was first posted publicly on 2024-06-30."
 rests_on = "The OSF API's creation date for PsyArXiv tz6an version 1. The file now attached to that version is the December 2024 submission, so the June 2024 text was not seen."
@@ -325,7 +336,9 @@ to_clear = "John signs in to SAGE (Perception) in the browser pane, or a library
 
 [[entry]]
 id = "v-sm-earlier-statements"
-status = "open"
+status = "closed"
+closed_on = "2026-12-11"
+closed_why = "John ruled on 2026-12-11 ('Yes, use them') that archive.org copies may be used. O'Regan 1992 was read in full from the copy O'Regan himself posted on his laboratory's site, as saved by the Wayback Machine (new source record oregan-1992). Its p. 473 derives the missed-objects prediction from the theory, so sm-inattentional is now dated 1992-09, with the 2001 statement kept as a second one. The three other pages the earlier agent reported were checked against the scan: p. 476 explains change blindness after the fact and p. 482 calls Kohler's findings 'compatible', so neither moves a date. None of the earlier papers states sm-active-control, sm-substitution or sm-inversion as a prediction, so those stay dated 2001-10. No score moves: the only study judged against sm-inattentional (hense-2026) appeared in 2026, after both dates."
 records = ["sm-change-blindness", "sm-inattentional", "sm-active-control", "sm-substitution", "sm-inversion"]
 statement = "These predictions are dated from oregan-noe-2001, the earliest proponents' publication opened; some were stated earlier by O'Regan and colleagues."
 rests_on = "The 2001 paper's own citations: O'Regan 1992 ('the world as an outside memory', Canadian Journal of Psychology), Rensink, O'Regan and Clark 1997, O'Regan, Rensink and Clark 1999, and Noë and O'Regan 2000. None was opened."

@@ -579,8 +579,10 @@ core_claim = "seth-c1"
 questions = ["machines", "features"]
 statement = "Consciousness is found only in living systems: a system that is not alive, however capable, is not conscious."
 stated_by = "proponent"
-first_stated = { source = "seth-2025", date = "2025-04-21", passage = "There are good reasons to think that consciousness may not be possible at all in conventional AI systems, and there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", location = "section 7.0 'Conclusions', second paragraph" }
-first_public_note = "The PsyArXiv preprint (version 1) was created 2024-06-30; the passage was checked only in the file now attached to that version, dated December 2024 (sources.toml, seth-2025)."
+first_stated = { source = "seth-2024-v1", date = "2024-06-30", passage = "And there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", location = "section 6.0 'Conclusions', second paragraph, p. 34", note = "'non-' ends a line in the PDF and 'vitalistic' begins the next; the accepted manuscript prints 'non-vitalistic'." }
+also_stated = [
+  { source = "seth-2025", passage = "There are good reasons to think that consciousness may not be possible at all in conventional AI systems, and there are at least some good (non-vitalistic) reasons to suppose that consciousness may be a property of, and perhaps only of, living systems.", note = "The accepted manuscript's wording, section 7.0 'Conclusions', second paragraph. The June 2024 version has the same clause about living systems in a separate sentence." },
+]
 test_for = "An agreed test for consciousness, applied to living and non-living systems, finds it only in living ones."
 test_against = "An agreed test for consciousness finds it in a system that is not alive (for example a non-living machine)."
 separates_from = [
@@ -596,7 +598,10 @@ core_claim = "seth-c5"
 questions = ["machines"]
 statement = "Conventional AI will not become conscious by getting more capable or by running the right computations; consciousness will not arrive as a side effect of intelligence."
 stated_by = "proponent"
-first_stated = { source = "seth-2025", date = "2025-04-21", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", location = "section 7.0 'Conclusions', second paragraph" }
+first_stated = { source = "seth-2024-v1", date = "2024-06-30", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", location = "section 6.0 'Conclusions', second paragraph, p. 34" }
+also_stated = [
+  { source = "seth-2025", passage = "Consciousness will not just come along for the ride as AI gets smarter, despite the pull of our anthropocentric and anthropomorphic biases.", note = "The same sentence, word for word, in the accepted manuscript, section 7.0 'Conclusions', second paragraph." },
+]
 test_for = "An agreed test for consciousness finds none in conventional AI systems, however capable they become."
 test_against = "An agreed test for consciousness finds it in a conventional (non-living, digital) AI system."
 separates_from = [
@@ -923,8 +928,10 @@ theory = "sensorimotor"
 core_claim = "sm-c4"
 statement = "Something plainly visible, which a person may even be looking at or steering by, can go unseen when it is not being used in their thinking and planning: an unexpected object goes unnoticed by someone busy with another task."
 stated_by = "proponent"
-first_stated = { source = "oregan-noe-2001", date = "2001-10", passage = "Your behavior is regulated by the appropriate sensorimotor contingencies, but you remain visually unaware of the associated aspects of the scene.", location = "section 2.6, the driving example" }
+first_stated = { source = "oregan-1992", date = "1992-09", passage = "Note that the idea that perceiving amounts to using the retina as a tool to interrogate this outside store leads to two kinds of predictions. Since “seeing” involves both interrogation of the visual field, and also apprehension or integration or comprehension within the current mental framework, one would predict that a person would fail to see something either (a) if he or she does not interrogate or wonder about the appropriate aspect of the visual field or (b) if he or she is unable to integrate the obtained sensations into his or her mental framework.", location = "p. 473", note = "'wonder' carries the source's footnote marker 4. The view is O'Regan's 'world as an outside memory', which oregan-noe-2001 builds on and cites (O'Regan 1992)." }
 also_stated = [
+  { source = "oregan-1992", passage = "In particular, even if you are directing your eyes directly at something, unless (a) you are (at least unconsciously) wondering about it, and (b) you are able to apprehend it, you will not have the impression of “seeing” it.", note = "p. 473, the sentence after the prediction." },
+  { source = "oregan-noe-2001", passage = "Your behavior is regulated by the appropriate sensorimotor contingencies, but you remain visually unaware of the associated aspects of the scene.", note = "Section 2.6, the driving example. The first statement used until 2026-12-11." },
   { source = "oregan-noe-2001", passage = "First, the empirical data on change blindness (see sect. 5.10 above) and inattentional blindness (see Noë & O’Regan 2000) demonstrate that you do not have all the details of what is seen in consciousness at once." },
 ]
 test_for = "In designs where people do a demanding task and an unexpected, clearly visible object appears where they are looking, a sizeable share of them (by the study's own measure) say afterwards that they did not notice it."
