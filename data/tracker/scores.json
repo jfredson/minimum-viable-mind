@@ -7,14 +7,16 @@
   "judgement_status": {
     "agreed": 124,
     "ruled": 44,
-    "one-reader": 1,
+    "one-reader": 3,
     "disagreed": 0,
     "open-for-john": 0,
     "unread": 0,
     "superseded": 8
   },
   "unsettled": [
-    "com-bong-2025-ast-domain"
+    "com-bong-2025-ast-domain",
+    "com-raoul-seth-low-interoception-more-illusion",
+    "out-raoul-seth-low-interoception-more-illusion"
   ],
   "theories": {
     "gwt": {
@@ -254,6 +256,7 @@
       "name": "Anil Seth's living-body view",
       "judgement_status": {
         "agreed": 15,
+        "one-reader": 2,
         "ruled": 3
       },
       "one_reader_only": false,
@@ -1493,5 +1496,5 @@
       "why": "The first wording of ranking rule 2 did not say whether the prediction must separate the theory from a rival. John ruled on 2026-11-20 ('Yes, must separate') that it must; the main result follows the ruling. This is the superseded literal reading, kept for comparison."
     }
   },
-  "open_verify_entries": 3
+  "open_verify_entries": 2
 }

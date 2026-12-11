@@ -929,7 +929,8 @@ doi = "10.1016/j.cortex.2025.09.001"
 open_copy = "https://hal.science/hal-05284068 (HAL, submitted version, deposited 2025-09-26 per the HAL API)"
 published = "2025-09-10"
 published_source = "Europe PMC record 40997355 (first publication 2025-09-10); OpenAlex gives the same date. No preprint found in Europe PMC (title search, 2026-11-21)."
-opened = "NOT OPENED. The ScienceDirect page returned a generic page with no article text, and the HAL document link returned a 'Making sure you're not a bot!' check (2026-11-21); neither was got past. Only the abstract, through Europe PMC, was read."
+opened = "2026-12-11, full text (56 pages), the HAL copy (Raoul_2025-Cortex_HAL.pdf, CC BY 4.0), which John opened in the browser pane and saved; the 2026-11-21 attempts met a robot check."
+read = "full text, the authors' accepted version deposited on HAL; the page numbers quoted are those of that copy's line-numbered manuscript."
 found_through = "searches-2026-11-21-seth"
 
 [[source]]
