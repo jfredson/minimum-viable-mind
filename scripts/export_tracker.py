@@ -449,6 +449,10 @@ def main(argv=None) -> int:
         th_out[tid] = {
             "id": tid, "name": v["name"], "plain": rec["plain"], "proponents": rec.get("proponents", []),
             "own": "by_exception" in rec,
+            # A dated note that the theory's published wording has changed since its core claims were
+            # fixed (the claims themselves change only at the yearly review). Added 2026-12-11.
+            "wording_note": rec.get("wording_note"), "wording_note_on": rec.get("wording_note_on"),
+            "wording_note_on_long": long_date(rec.get("wording_note_on")),
             "first_scored": first_scored, "first_scored_long": long_date(first_scored),
             "claims_from": src(rec["core_claims_from"]), "fixed_on": rec["fixed_on"], "fixed_on_long": long_date(rec["fixed_on"]),
             "testability": r0(v["testability"]), "support": r0(v["support"]), "left_to_test": r0(v["left_to_test"]),
