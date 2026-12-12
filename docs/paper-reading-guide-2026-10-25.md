@@ -1,5 +1,7 @@
 # Your read of the paper: what changed since version 0.2, and how to mark it
 
+*Dated note, 2026-12-11: replaced by `drafts/paper-read-2026-12-11/README.md`. The reading copy named below was in Downloads and is gone; the new copy is in the repository, beside a list of where the paper has fallen behind the record. The paper itself has not changed since this guide was written.*
+
 *For John, 2026-10-25. This is step 1 of the paper's readiness checklist
 (`docs/paper-readiness-checklist-2026-10-18.md`): you read the paper end to end
 and mark every sentence you would not defend aloud to an expert. Beside this
