@@ -1338,3 +1338,18 @@ step, is closed with the claim checked; ruling 4's wording ("the result was
 ambiguous") now reaches every place its row names. The count is now: closed
 with the claim checked 4 (RT-289, RT-284, RT-292, RT-302); closed with the
 argument accepted 17; closed on John's reading 1 (RT-283); open 0.*
+
+*Dated note, 2026-12-11 (Pacific): the roadmap task "Close RT-302" was still
+open in TimeAssembler although the row closed on 2026-10-25, so it was finished
+in plain words. The site-data sentences carrying ruling 4's wording (goal G2,
+stage 1, question Q1, findings F1 and F21 in `data/project.toml`), which the
+plain-words pass of the same day left alone, were reworded for a lay reader
+with ruling 4's form kept ("the result was ambiguous"; the record does not show
+that the check could never have pointed to a centre). One label was corrected
+against the findings file
+(`experiments/01-self-indexing-removal-test/removal-test-findings.md`): F1 had
+put the drop of 0.219 on "the self-indexing battery, the set of test tasks on
+the model keeping track of itself", but that drop is on the tasks with no
+reference to the self (T_self_irrelevant), and the +0.156 is that drop minus the
+same drop under the control removal. No figure changed. The count above is
+unchanged.*
