@@ -13,6 +13,9 @@ say() { echo "$(date -u +%H:%M:%SZ) $*"; }
 while :; do
   NOW=$(date +%s)
   FIN=$($SSH "cat /root/wrt/finished.txt 2>/dev/null" 2>/dev/null)
+  # a run that has died writes nothing: treat a log unchanged for 45 minutes as finished
+  STALE=$($SSH 'f=/root/wrt/run.log; [ -f $f ] && [ $(( $(date +%s) - $(stat -c %Y $f) )) -gt 2700 ] && echo stale' 2>/dev/null)
+  [ -n "$STALE" ] && FIN="run.log unchanged for 45 minutes"
   if [ -n "$FIN" ] || [ "$NOW" -ge "$FETCH_AT" ]; then
     say "fetching (${FIN:-the ceiling is near})"
     $SSH "cd /root/wrt && [ -f sums.txt ] || find out out-quick -type f -exec sha256sum {} + > sums.txt 2>/dev/null; true"
@@ -29,7 +32,16 @@ for attempt in 1 2 3; do
   sleep 20
 done
 for i in $(seq 1 10); do
-  if "$RUNPODCTL" pod list -o json 2>/dev/null | python3 -c 'import sys,json; d=json.load(sys.stdin); sys.exit(0 if all(p.get("id")!=sys.argv[1] for p in d) else 1)' "$POD"; then
+  # confirmed only by a list that reads as a list and leaves the pod out (an error answer is never "gone")
+  if "$RUNPODCTL" pod list --all -o json 2>/dev/null | python3 -c '
+import sys, json
+try:
+    d = json.JSONDecoder(strict=False).decode(sys.stdin.read())
+except Exception:
+    sys.exit(1)
+if not isinstance(d, list) or not all(isinstance(p, dict) for p in d):
+    sys.exit(1)
+sys.exit(0 if all(p.get("id") != sys.argv[1] for p in d) else 1)' "$POD"; then
     echo "machine $POD deleted by step0_watch.sh at $(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$STATE/machine_gone_$POD"
     say "pod $POD is gone"
     "$RUNPODCTL" me -o json 2>/dev/null | python3 -c 'import sys,json; print(json.load(sys.stdin).get("clientBalance"))' > "$STATE/balance_after.txt" 2>/dev/null

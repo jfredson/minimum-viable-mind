@@ -162,3 +162,40 @@ one working session for the program and one for its check.
 2. **Change the ceiling.** For example $10, to keep the spend tighter. At that level a slow first try could stop the
    run before Gemma's half is done.
 3. **Wait.** The free work stands as it is. The project pauses on 2027-01-04.
+
+## Addendum, 2026-12-11: the step 0 program, its check, and two readings fixed before the run
+
+*Added after John's go ("Yes, up to $15", to "Approve step 0 at up to $15, once its program is written and
+checked?"), once the program existed.*
+
+**The program.**
+- `src/step0_collect.py` runs on the card; `src/step0_analyse.py` reads the pass rules on the Mac.
+- `src/step0_launch.sh` creates the pod, and `src/step0_watch.sh` fetches the results and deletes it.
+
+**Its tests** were run on the Mac, at no cost:
+- **Nine checks of the core operations** pass on tiny random stand-ins of both models (`src/test_step0.py`). They cover the removal and its sparing of the ten likeliest words, the lens ranking, both comparisons, the bank, whole-answer scoring and the identity check.
+- **The whole collection** runs end to end on the stand-ins.
+- **Twelve checks of the launcher's money safeguards** pass against a stand-in for RunPod's tool (`src/test_step0_launch.sh`):
+  - it refuses without a go row;
+  - it stops at a rate above $3.23;
+  - it arms the deadline at 5.5 hours and $15;
+  - it deletes the pod if SSH never comes up, or if the creation output can't be read.
+
+**Its independent check** (`docs/reviews/2026-12-11-workspace-test-step0-program-check-claude-code.md`) found
+three faults that would have blocked the launch, and nine smaller ones. All are fixed. None changes the price or the
+design.
+
+**Two readings, fixed here before any result exists.**
+1. **The lens-quality check's "target word" (specification section 11).** It is read as each prompt's
+   *intermediates*, the words the lens is meant to show part-way through the model. For the association, typo and
+   poetry sets that is a single word. For the multilingual set it is four words, and a prompt's score at a layer is
+   the share of them in the top 10. The multilingual set's separate "target" field only marks where the reading is
+   taken, as the reference repository's own README says. A reading on that field is computed from the saved hits
+   and reported beside it, deciding nothing.
+2. **The local-cue check's "ratio of mean margins" (design section 5).** It is read as the share of the room that
+   the local-cue prompt recovers above the floor: (mean local-cue margin minus mean floor) divided by the mean room.
+   The family fails at 0.5 or more. The plain ratio of the mean local-cue margin to the mean room is reported beside
+   it, deciding nothing.
+
+**One thing for John during the run:** keep this Mac on power with its lid open. The deadline and the watcher run on
+it. A closed lid sends it to sleep, and RunPod's own stop would then be the only one left.

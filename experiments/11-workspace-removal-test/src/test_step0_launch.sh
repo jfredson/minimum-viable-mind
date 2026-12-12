@@ -4,6 +4,7 @@
 # never offers SSH, so every launch ends at the "no SSH" deletion, after the deadline is armed.
 #   1. no go row in the spending record: refused before any call that could create a machine;
 #   2. a rate 30% above the priced one: the pod is deleted at once and the launch stops;
+#   4. an unreadable creation output: the pod is found by its run name and deleted;
 #   3. the priced rate: the machine deadline is armed at creation + min(5.5 h, $15 / rate), RunPod's terminate-after
 #      is passed, and with no SSH the pod is deleted.
 set -uo pipefail
@@ -17,10 +18,10 @@ cat > "$T/runpodctl" <<'STUB'
 echo "$*" >> "$STUB_LOG"
 case "$1 $2" in
   "me -o") echo '{"clientBalance": 45.0}';;
-  "pod create") echo "{\"id\": \"fakepod0001\", \"costPerHr\": $STUB_RATE}";;
+  "pod create") if [ -n "${STUB_GARBLED:-}" ]; then echo "something went wrong, no JSON here"; else echo "{\"id\": \"fakepod0001\", \"costPerHr\": $STUB_RATE}"; fi;;
   "pod get") echo '{"id": "fakepod0001", "ssh": {}}';;
   "pod delete") echo "deleted";;
-  "pod list") echo '[]';;
+  "pod list") if [ -n "${STUB_GARBLED:-}" ]; then echo "[{\"id\": \"fakepod0001\", \"name\": \"$RUN\"}]"; else echo '[]'; fi;;
 esac
 STUB
 chmod +x "$T/runpodctl"
@@ -57,6 +58,11 @@ else
   bad "3. no deadline.env"
 fi
 grep -q "pod delete fakepod0001" "$T/calls.log" && ok "3. with no SSH the pod was deleted" || bad "3. not deleted"
+# 4
+: > "$T/calls.log"
+STUB_GARBLED=1 RUN=test-run-4 STUB_RATE=2.69 SPENDING_RECORD="$T/go.md" STATE="$T/s4" "$HERE/step0_launch.sh" > "$T/out4" 2>&1; rc=$?
+[ $rc -ne 0 ] && ok "4. an unreadable create output stops the launch" || bad "4. exit $rc"
+grep -q "pod delete fakepod0001" "$T/calls.log" && ok "4. the pod, found by its name, was deleted" || bad "4. not deleted: $(tail -3 "$T/out4")"
 # stop the armed stand-in deadline
 [ -f "$T/s3/deadline.pid" ] && kill "$(cat "$T/s3/deadline.pid")" 2>/dev/null; pkill -f "$T/s3/deadline.env" 2>/dev/null
 echo "$pass passed, $failn failed. Nothing was rented."

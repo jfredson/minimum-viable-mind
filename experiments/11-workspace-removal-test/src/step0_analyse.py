@@ -49,12 +49,22 @@ def analyse_model(M, name):
     # the lens-quality check (spec section 11): ratio rule (chat and chat at item length at least 80% of plain) and the
     # floor rule (plain at least 50%), on the four sets pooled with equal weight
     if lq:
+        # the rates as collected: a prompt's score at a layer is the share of its intermediates in the top 10. Also
+        # recomputed from the saved hits with the item's "target" field where it has one (the multilingual set), as
+        # a second reading of section 11's "target word"; it is reported and decides nothing (see the runbook).
+        alt = {}
+        for d in lq.get("detail", []):
+            hs = [h["target"] if h["target"] is not None else (sum(h["intermediates"]) / len(h["intermediates"])) for h in d["hits"]]
+            alt.setdefault((d["set"], d["reading"]), []).append(sum(hs) / len(hs))
+        alt_pooled = {r: sum(st.mean(alt[(s, r)]) for s in ("multilingual", "association", "typo", "poetry") if (s, r) in alt) / 4
+                      for r in ("plain", "chat", "chat_item_length")} if alt else None
         p = lq["pooled"]
         ratio_chat = p["chat"] / p["plain"] if p["plain"] else 0.0
         ratio_len = p["chat_item_length"] / p["plain"] if p["plain"] else 0.0
         R["lens_quality"] = {"pooled": p, "ratio_chat": ratio_chat, "ratio_item_length": ratio_len,
                              "ratio_rule": ratio_chat >= 0.8 and ratio_len >= 0.8, "floor_rule": p["plain"] >= 0.5,
-                             "by_set": {s: lq[s] for s in ("multilingual", "association", "typo", "poetry")}}
+                             "by_set": {s: lq[s] for s in ("multilingual", "association", "typo", "poetry")},
+                             "second_reading_target_field": alt_pooled}
         R["lens_quality"]["pass"] = R["lens_quality"]["ratio_rule"] and R["lens_quality"]["floor_rule"]
     # the ceiling (design section 4) and the gap between one-at-a-time and the span
     if pr:
@@ -146,7 +156,10 @@ def analyse_model(M, name):
             lc = [p["routine"]["local_cue"] for p in use if p["routine"]["local_cue"] is not None]
             fl = [p["routine"]["floor"] for p in use]
             rec = (st.mean(lc) - st.mean(fl)) / room if lc and room else None
-            F["local_cue"] = {"recovered_share_of_room": rec, "pass": rec is not None and rec < 0.5}
+            alt_rec = st.mean(lc) / room if lc and room else None
+            # the rule's reading, pinned in the runbook before the run: the share of the room the local-cue prompt
+            # recovers above the floor. The plain ratio of the local-cue margin to the room is reported beside it.
+            F["local_cue"] = {"recovered_share_of_room": rec, "plain_ratio_to_room": alt_rec, "pass": rec is not None and rec < 0.5}
         # the per-family lens check (spec section 11)
         lf = lensfam.get(fam, [])
         if lf:
@@ -226,8 +239,11 @@ def main():
         "over_the_ceiling (not testable)": [m for m in res if not res[m].get("ceiling", {}).get("pass", False)],
         "identity_failed": [m for m in res if not res[m].get("identity_pass", False)],
     }
+    # design section 9, step 2's stops; and section 4: a model over the ceiling is not testable and the design returns
+    # to John; a failed identity check means the hooks are wrong, so nothing measured can be read
     returns_to_john = bool(stops["reach_check_failed"] or stops["lens_quality_failed"] or stops["control_failed_on_both"]
-                           or stops["fewer_than_three_families"])
+                           or stops["fewer_than_three_families"] or stops["over_the_ceiling (not testable)"]
+                           or stops["identity_failed"])
     out = {"models": res, "families_remaining": remaining, "stops": stops, "returns_to_john": returns_to_john}
     json.dump(out, open(os.path.join(a.out, "analysis.json"), "w"), indent=1, default=str)
     for m, R in res.items():

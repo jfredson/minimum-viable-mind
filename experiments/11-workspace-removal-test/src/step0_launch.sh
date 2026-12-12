@@ -71,11 +71,38 @@ fi
 
 # ---- 2. create one machine, with RunPod's own stop as the second one -----------------------------------------
 say "creating one pod"
+CREATED=$(date +%s)                     # read before the create call, so the deadline can only come early
 "$RUNPODCTL" pod create --name "$RUN" --gpu-id "$GPU_ID" --cloud-type SECURE --image "$IMAGE" \
-  --container-disk-in-gb 80 --terminate-after "$TERM_AT" --ssh -o json > "$STATE/create.json" 2>&1
-POD=$(python3 -c 'import sys,json; d=json.load(open(sys.argv[1])); print(d.get("id",""))' "$STATE/create.json" 2>/dev/null)
-CREATED=$(date +%s)
-[ -n "$POD" ] || { say "create failed: $(head -c 300 "$STATE/create.json")"; exit 1; }
+  --container-disk-in-gb 80 --terminate-after "$TERM_AT" --ssh -o json > "$STATE/create.json" 2> "$STATE/create.err"
+# a lenient read: the first JSON object in the output, else any "id" field
+POD=$(python3 - "$STATE/create.json" <<'PY' 2>/dev/null
+import json, re, sys
+t = open(sys.argv[1]).read()
+try:
+    print(json.JSONDecoder(strict=False).raw_decode(t[t.index("{"):])[0].get("id", ""))
+except Exception:
+    m = re.search(r'"id"\s*:\s*"([a-z0-9]+)"', t)
+    print(m.group(1) if m else "")
+PY
+)
+if [ -z "$POD" ]; then
+  # the pod may exist even though its id could not be read: look for it by its name, and delete it if found
+  sleep 20
+  POD=$("$RUNPODCTL" pod list --all -o json 2>/dev/null | python3 -c '
+import json, sys
+try:
+    d = json.JSONDecoder(strict=False).decode(sys.stdin.read())
+    print(next((p["id"] for p in d if p.get("name") == sys.argv[1]), ""))
+except Exception:
+    print("")' "$RUN")
+  if [ -n "$POD" ]; then
+    say "the create output could not be read, but pod $POD exists under this run's name: deleting it"
+    "$RUNPODCTL" pod delete "$POD" >> "$STATE/delete.txt" 2>&1
+  fi
+  say "create failed: $(head -c 300 "$STATE/create.json") $(head -c 300 "$STATE/create.err")"
+  say "CHECK THE VENDOR'S POD LIST BY HAND: a pod named $RUN must not be running"
+  exit 1
+fi
 echo "$POD" > "$STATE/pod.txt"
 say "pod $POD created"
 
@@ -108,7 +135,7 @@ POLL_S=30
 RUNPODCTL=$RUNPODCTL
 GONE_RECORD=$STATE/machine_gone_$POD
 EOF
-nohup caffeinate -i sh "$DEADLINE_SH" "$STATE/deadline.env" > "$STATE/deadline.log" 2>&1 &
+nohup caffeinate -dimsu sh "$DEADLINE_SH" "$STATE/deadline.env" > "$STATE/deadline.log" 2>&1 &
 echo $! > "$STATE/deadline.pid"
 say "machine deadline armed: deletes at $(date -u -r $DELETE_AT +%H:%M:%SZ) (rate \$$RATE, life $((LIFE / 60)) min)"
 
@@ -132,7 +159,15 @@ if [ -z "$SSH_CMD" ]; then
 fi
 SSH="$SSH_CMD -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=20 -o ServerAliveInterval=30 -o ServerAliveCountMax=4 -o BatchMode=yes"
 echo "$SSH" > "$STATE/ssh.txt"
-for i in $(seq 1 20); do $SSH true 2>/dev/null && break; sleep 15; done
+abort() {
+  say "$1: deleting the pod"
+  "$RUNPODCTL" pod delete "$POD" >> "$STATE/delete.txt" 2>&1
+  echo "$1" > "$STATE/stopped.txt"
+  exit 1
+}
+SSH_OK=0
+for i in $(seq 1 20); do if $SSH true 2>/dev/null; then SSH_OK=1; break; fi; sleep 15; done
+[ "$SSH_OK" = "1" ] || abort "ssh never answered"
 say "ssh up"
 
 # the code, the sample (families 1 and 4's full items included; they are deleted with the pod), the lens sets, and
@@ -148,16 +183,34 @@ pip install -q "transformers==5.14.1" "accelerate" "pyarrow" "huggingface_hub" >
 pip freeze > packages.txt
 export HF_TOKEN="$(cat /root/.hf_token)"
 echo "---quick---" >> run.log
-python -I src/step0_collect.py --out out-quick --quick --padding padding >> run.log 2>&1 && \
-  { echo "---full---" >> run.log; python -I src/step0_collect.py --out out --padding padding >> run.log 2>&1; }
+python -I src/step0_collect.py --out out-quick --quick --padding padding >> run.log 2>&1 || { echo "exit quick-failed" > finished.txt; exit 0; }
+# the budget check: from the quick try's time per question, project the full run's scoring for both models; stop
+# before the full run if it would not fit in the time left under the ceiling (4 hours after setup, less a margin)
+python - <<'PY' >> run.log 2>&1 || { echo "exit over-budget" > finished.txt; exit 0; }
+import json, sys
+full_twins = 474 + 50          # the variance sample's twins and half A's control items
+proj = 0
+for m in ("qwen", "gemma"):
+    d = json.load(open(f"out-quick/{m}/items.done.json"))
+    per = d["seconds"] / max(1, d["twins"])
+    proj += per * full_twins
+print(f"budget check: projected scoring time for both models {proj / 60:.0f} minutes")
+sys.exit(0 if proj < 2.5 * 3600 else 1)
+PY
+echo "---full---" >> run.log
+python -I src/step0_collect.py --out out --padding padding >> run.log 2>&1
 echo "exit $?" > finished.txt
 find out out-quick -type f -exec sha256sum {} + > sums.txt 2>/dev/null
 EOF
+$SSH "test -f /root/wrt/src/step0_collect.py && test -s /root/wrt/batteries-local/step0-sample/family1.jsonl && test -s /root/wrt/padding/pg39999.txt && test -s /root/.hf_token && test -s /root/wrt/run.sh" \
+  || abort "the copy to the pod did not arrive whole"
 $SSH "chmod +x /root/wrt/run.sh; cd /root/wrt && nohup ./run.sh > /dev/null 2>&1 &"
+sleep 20
+$SSH "pgrep -f '[r]un.sh' > /dev/null || test -f /root/wrt/finished.txt" || abort "the run did not start on the pod"
 say "run started on the pod"
 
 # ---- 6. the watcher ----------------------------------------------------------------------------------------
-nohup caffeinate -i bash "$HERE/step0_watch.sh" "$STATE" "$FETCH_AT" > "$STATE/watch.log" 2>&1 &
+nohup caffeinate -dimsu bash "$HERE/step0_watch.sh" "$STATE" "$FETCH_AT" > "$STATE/watch.log" 2>&1 &
 echo $! > "$STATE/watch.pid"
 say "watcher started: fetches when the run ends, or at $(date -u -r $FETCH_AT +%H:%M:%SZ) at the latest, then deletes the pod"
 say "state folder: $STATE"

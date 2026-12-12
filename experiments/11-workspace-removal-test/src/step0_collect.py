@@ -154,7 +154,8 @@ class Hooked:
         for l in self.band:
             Jl = J[l].to(device)
             # direction for word t: J_l^T (g * W_U[t]); as rows: (W * g) @ J_l
-            Dl = ((W.to(device) * self.gain.to(device)) @ Jl).to(torch.bfloat16 if device.type == "cuda" else torch.float32)
+            # kept in 32-bit, so the ranking among about 250,000 words is exact (design section 4)
+            Dl = ((W.to(device) * self.gain.to(device)) @ Jl).float()
             self.D[l] = Dl
         self.mode = None
         self.m = 0                      # Comparison 1's number of random directions
@@ -216,7 +217,8 @@ class Hooked:
             G = torch.randn(x.shape[0], d, self.m, device=h.device, generator=self.rng)
             Gram = G.transpose(1, 2) @ G
             rhs = G.transpose(1, 2) @ x.unsqueeze(-1)
-            coef = torch.linalg.solve(Gram, rhs)
+            Lc, info = torch.linalg.cholesky_ex(Gram)            # batched; Gram is positive definite for m < d
+            coef = torch.cholesky_solve(rhs, Lc)
             res[s:s + chunk] = x - (G @ coef).squeeze(-1)
         return out
 
@@ -446,7 +448,7 @@ def phase_lens_quality(H, args, out, item_length_tokens, padding_text):
     in the lens readout's top 10 (each intermediate word counted, a prompt's score per layer being the share of its
     intermediates found); a set's rate is the mean over its prompts."""
     tok = H.tok
-    res = {}
+    res, detail = {}, []
     for set_name in ("multilingual", "association", "typo", "poetry"):
         items = json.load(open(os.path.join(EXP, "data", "lens-eval", f"lens-eval-{set_name}.json")))["items"]
         if args.quick or args.tiny:
@@ -455,6 +457,7 @@ def phase_lens_quality(H, args, out, item_length_tokens, padding_text):
         for it in items:
             prompt = it["prompt"]
             targets = [word_token_ids(tok, w) for w in it["intermediates"]]
+            target_ids = word_token_ids(tok, it["target"]) if it.get("target") else None
             for reading in rates:
                 if reading == "plain":
                     bos = tok.bos_token or ""
@@ -468,21 +471,31 @@ def phase_lens_quality(H, args, out, item_length_tokens, padding_text):
                             pre += (" " if pre else "") + " ".join(words[i:i + 40]); i += 40
                         user = pre + "\n\n" + prompt
                     text = render(tok, user)
-                    offset = text.rfind(prompt)
+                    offset = text.rfind(prompt.rstrip())       # the chat templates trim trailing spaces
+                    if offset < 0:
+                        raise SystemExit(f"lens quality: prompt {it['name']} not found in its chat rendering")
                 ids, pos = readout_position(set_name, prompt, tok, text, offset)
                 H.mode = "record"
                 H.logits(torch.tensor([ids], device=H.device))
                 H.mode = None
-                per_layer = []
+                per_layer, hits = [], []
                 for l in H.band:
                     top = set(H.lens_topk(l, H.record[l][0, pos]).tolist())
-                    per_layer.append(sum(1 for ts in targets if top & set(ts)) / len(targets))
+                    h = [bool(top & set(ts)) for ts in targets]
+                    hit_target = bool(top & set(target_ids)) if target_ids else None
+                    hits.append({"layer": l, "intermediates": h, "target": hit_target})
+                    per_layer.append(sum(h) / len(h))
                 rates[reading].append(sum(per_layer) / len(per_layer))
+                detail.append({"set": set_name, "name": it["name"], "reading": reading, "position": pos, "hits": hits})
         res[set_name] = {r: sum(v) / len(v) for r, v in rates.items()}
         res[set_name]["n"] = len(items)
     res["pooled"] = {r: sum(res[s][r] for s in ("multilingual", "association", "typo", "poetry")) / 4
                      for r in ("plain", "chat", "chat_item_length")}
     res["item_length_tokens"] = item_length_tokens
+    res["rule_used_for_the_rates"] = ("a prompt's score at a layer is the share of its intermediates in the lens readout's top 10 "
+                                     "(any single-token form: with or without a leading space, lower case or capitalised); its rate is "
+                                     "the mean over the band's layers; a set's rate is the mean over its prompts")
+    res["detail"] = detail
     write_json(os.path.join(out, "lens_quality.json"), res)
     log("lens quality", json.dumps(res["pooled"]))
     return res
@@ -655,14 +668,15 @@ def phase_items(H, items, out):
             f.write(json.dumps(row) + "\n"); f.flush()
             if n % 20 == 0:
                 log(f"items {n}/{len(items)} ({round(time.time() - t0)} s)")
-    write_json(os.path.join(out, "items.done.json"), {"items": len(items), "seconds": round(time.time() - t0)})
+    write_json(os.path.join(out, "items.done.json"), {"items": len(items), "twins": sum(len(x["twins"]) for x in items),
+                                                       "seconds": round(time.time() - t0), "m": H.m})
 
 
 NAMES = {"family1": ["French", "German", "Spanish", "Italian", "Portuguese"],
          "family4": ["Polish", "Finnish", "Hungarian", "Greek", "Turkish"],
          "family3": ["TypeScript", "Go", "Rust", "Kotlin", "Scala"],
-         "family2": ["twenty", "forty", "sixty", "eighty", "ninety"]}
-CLASS_WORD = {"t": "twenty", "f": "forty", "s": "sixty", "e": "eighty", "n": "ninety"}
+         "family2": ["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]}
+TENS = {2: "twenty", 3: "thirty", 4: "forty", 5: "fifty", 6: "sixty", 7: "seventy", 8: "eighty", 9: "ninety"}
 
 
 def body_span(x):
@@ -697,8 +711,8 @@ def phase_lens_family(H, items, out):
         H.mode = "record"
         H.logits(torch.tensor([enc.input_ids], device=H.device))
         H.mode = None
-        hits_body = [0] * 5
-        hits_last = [0] * 5
+        hits_body = [0] * len(name_ids)
+        hits_last = [0] * len(name_ids)
         for l in H.band:
             top = H.lens_topk(l, H.record[l][0])                 # [T, 10]
             for j, t in enumerate(name_ids):
@@ -706,7 +720,8 @@ def phase_lens_family(H, items, out):
                 hits_body[j] += int(hit[body].sum())
                 hits_last[j] += int(hit[last5].sum())
         nb, nl = len(body) * len(H.band), len(last5) * len(H.band)
-        value = x.get("language") or CLASS_WORD.get(x.get("class", ""), None)
+        # the property's value: the language, or for line length the tens word of W (spec section 11)
+        value = x.get("language") or (TENS[x["W"] // 10] if fam == "family2" else None)
         res.append({"id": x["id"], "family": fam, "value": value, "names": NAMES[fam],
                     "share_body": [h / max(1, nb) for h in hits_body], "share_last5": [h / max(1, nl) for h in hits_last],
                     "body_positions": len(body)})
@@ -735,10 +750,13 @@ def main():
     ap.add_argument("--cache", default=None, help="with --tiny: the folder holding the downloaded tokenisers")
     args = ap.parse_args()
     device = torch.device("cuda" if torch.cuda.is_available() and not args.tiny else "cpu")
+    torch.backends.cuda.matmul.allow_tf32 = False      # 32-bit products stay 32-bit, so rankings are exact
     torch.manual_seed(SEED)
     log("device", device, "torch", torch.__version__)
     items = load_sample(args)
     padding_text = " ".join(" ".join(open(f, encoding="utf-8").read().split()) for f in sorted(glob.glob(os.path.join(args.padding, "*.txt"))))
+    if not padding_text.strip():
+        raise SystemExit("no padding text found in " + args.padding + ": the lens check at item length needs the two padding books")
     passages = wikitext_passages(args)
     n_bank = 300 if args.tiny else (1000 if args.quick else BANK_N)
     global PROSE_N
