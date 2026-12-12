@@ -60,9 +60,9 @@ export const LABEL: Record<string, string> = {
   'folded': 'Folded into the build', 'waiting': 'Waiting', 'descoped': 'Set aside', 'conditional': 'If needed',
   'open': 'Open', 'answered': 'Answered', 'answered-in-part': 'Answered in part', 'parked': 'Parked',
   'on-the-table': 'On the table', 'authorised': 'Authorised', 'deferred': 'Deferred', 'rejected': 'Rejected', 'done': 'Done',
-  'registered': 'Registered result', 'diagnostic': 'Diagnostic', 'ruled': 'Ruled for the record', 'process': 'Process',
+  'registered': 'Registered result', 'diagnostic': 'Check along the way', 'ruled': 'Decided for the record', 'process': 'How the work runs',
   'pending': 'Pending', 'blocked': 'Blocked',
-  'result': 'Result', 'null': 'Null', 'ruling': 'Ruling', 'spend': 'Spend', 'build': 'Build',
+  'result': 'Result', 'null': 'Negative result', 'ruling': 'Ruling', 'spend': 'Spend', 'build': 'Build',
   // data/roadmap.toml (src/lib/roadmap.ts): weekends, their goals, extensions.
   'planned': 'Planned', 'active': 'This weekend', 'partial': 'Partly done', 'blackout': 'Blackout', 'slack': 'Slack',
   'carried': 'Carried', 'dropped': 'Dropped', 'not_needed': 'Not needed',

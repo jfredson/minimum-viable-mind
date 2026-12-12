@@ -36,17 +36,17 @@
   "spend": {
     "spent": 230.94,
     "cap": 450,
-    "line": "MVM-0a registered design envelope (Amendment A2): rented machines from 2026-08-07",
+    "line": "MVM-0a's registered spending limit (set by Amendment A2): rented machines from 2026-08-07",
     "as_of": "2026-12-11",
     "words": "about $447 to $466 spent in total across every vendor from 2026-07-12 to 2026-12-11, by the spending record, with a few early API calls untraced; every new spend approved before it was made, except the storage charge on the rented machines (about $22 since 2026-09-17, about $0.31 a day now), which was approved afterwards on 2026-12-11",
     "lines": [
       {
-        "name": "Amendment A3 hard stop",
+        "name": "Amendment A3's spending cap, a hard stop",
         "spent": 46.75,
         "cap": 100
       },
       {
-        "name": "MVM-0a registered design envelope (Amendment A2): rented machines from 2026-08-07",
+        "name": "MVM-0a's registered spending limit (set by Amendment A2): rented machines from 2026-08-07",
         "spent": 230.94,
         "cap": 450
       }
@@ -73,7 +73,7 @@
     "worked_out_on": "2026-12-11",
     "last_reading": "2026-12-08",
     "waiting_studies": 1,
-    "version": "b4dc883",
+    "version": "2e88ab1",
     "script": "scripts/tracker_scores.py --mode settled, through scripts/export_tracker.py"
   }
 }

@@ -6,11 +6,11 @@ import { prose } from '../lib/prose';
 const sp = data.spend;
 ---
 
-<Base title="Spend · Minimum Viable Mind" description="Registered compute caps and where the spend stands against each.">
+<Base title="Spend · Minimum Viable Mind" description="The spending caps fixed in advance for the project's computing, and where spending stands against each.">
   <section class="hero">
     <p class="eyebrow">Spend · as of {fmtDate(sp.as_of)}</p>
-    <h1>Caps are protocol, not budget</h1>
-    <p class="lede">Once a registration lands, exceeding its cap is a protocol violation, not an overspend: work stops and any continuation is a registered amendment. Every rented-machine run gets a ledger row with its estimated cost before it starts and its actual cost after.</p>
+    <h1>Spending caps are rules, not budgets</h1>
+    <p class="lede">Each test's plan is registered, which means written down and fixed before the test runs, and the plan includes a spending cap. Going over the cap breaks the plan, not just the budget: work stops, and carrying on needs a registered change to the plan (an amendment). Every run on a rented machine gets a row in the compute ledger, the project's running cost record, with its estimated cost before it starts and its actual cost after.</p>
   </section>
 
   <section class="section">
@@ -19,7 +19,7 @@ const sp = data.spend;
         <article class="spend-card">
           <p class="kicker" style="margin-top:0">{l.name}</p>
           <div class="spend-num"><span class="stat">{usd(l.spent)}</span><span class="stat-of"> of {usd(l.cap)}</span></div>
-          <Meter value={l.fraction * 100} caption={`${Math.round(l.fraction * 100)}% used · ${usd(l.remaining)} of headroom`} />
+          <Meter value={l.fraction * 100} caption={`${Math.round(l.fraction * 100)}% used · ${usd(l.remaining)} left`} />
           <p class="spend-note"><Fragment set:html={prose(l.note)} /></p>
         </article>
       ))}
@@ -28,10 +28,10 @@ const sp = data.spend;
         <div class="spend-num"><span class="stat">{usd(sp.account_balance)}</span></div>
         <p class="spend-note"><Fragment set:html={prose(sp.account_note)} /></p>
         {sp.idle_billing_lost !== undefined && (
-          <p class="spend-note"><strong>{usd(sp.idle_billing_lost)}</strong> lost to idle billing so far. <Fragment set:html={prose(sp.idle_billing_note)} /></p>
+          <p class="spend-note"><strong>{usd(sp.idle_billing_lost)}</strong> lost so far to rented machines billing while idle. <Fragment set:html={prose(sp.idle_billing_note)} /></p>
         )}
       </article>
     </div>
-    <p class="dim" style="margin-top:20px">Source of truth: <Fragment set:html={prose('experiments/06-mvm-0a-constructed-self-index/compute-ledger.md')} />, reconciled against RunPod's own billing at each phase boundary.</p>
+    <p class="dim" style="margin-top:20px">The figures come from <Fragment set:html={prose('experiments/06-mvm-0a-constructed-self-index/compute-ledger.md')} />, checked against RunPod's own billing at the end of each phase of the work.</p>
   </section>
 </Base>
