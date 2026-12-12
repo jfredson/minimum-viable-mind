@@ -114,3 +114,11 @@ allow-listed tool-name sentences were left untouched by instruction and are not 
 The allow-listed spend sentences, the total-across-every-vendor sentence on 2026-10-18, and
 dated betting words (bet, wager) where they already stood. No timeline sentence contains
 "ambiguous" or RT-302.
+
+## Settled 2026-12-11
+
+John chose the planning session's wording for the two open readings ("Use your wording for both and merge 251"). The third reading was confirmed from the record.
+
+- **Option D** is defined on the site's own list of options: "Option D: grammar redesign with a scaffolded intermediate query". The spend note now says "Option D, a redesign of the task's grammar, would draw $27–39 of it".
+- **5090-secure pricing** is the reading given above, confirmed by `docs/2026-10-09-reruns-10m-run-record.md`: "All three were RTX 5090s, secure cloud". No change.
+- **2026-08-19:** the source is the review bundle of 2026-09-20, Thread 4, "the register lesion" (`docs/reviews/2026-09-20-program-review/bundle-2-record.md`). Its pre-stated branch says the problem is "total rather than partial" if the pilot's binding survives the lesion, and it did: no observed binding anywhere in the 30M data depended on the register. The title now reads "so the register was never doing the job the test was built to measure, not even in the one run that looked like a success (the record calls this a total construct problem)".
