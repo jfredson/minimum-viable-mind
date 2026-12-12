@@ -7,6 +7,8 @@ keeps everything after the rule as it stands. The PDF goes through pandoc
 
 Usage: python3 scripts/build_reading_copy.py OUT_DIR [DATE]
 Written 2026-10-25 for step 1 of docs/paper-readiness-checklist-2026-10-18.md.
+Changed 2026-12-11: the HTML is kept beside the Markdown and the PDF, with its
+style sheet built in, so it opens on its own in a browser.
 """
 import pathlib
 import subprocess
@@ -38,27 +40,26 @@ def clean_text(src: str, label: str) -> str:
 
 
 def main() -> None:
-    out = pathlib.Path(sys.argv[1]).expanduser()
+    out = pathlib.Path(sys.argv[1]).expanduser().resolve()
     date = sys.argv[2] if len(sys.argv) > 2 else "undated"
     commit = subprocess.run(["git", "-C", str(REPO), "rev-parse", "--short", "HEAD"],
                             capture_output=True, text=True, check=True).stdout.strip()
     label = f"Reading copy, {date}: draft version 0.3 as on main at commit {commit}, editorial notes removed."
     out.mkdir(parents=True, exist_ok=True)
-    md = out / f"mvm-paper-reading-copy-{date}.md"
+    md = out / f"paper-reading-copy-{date}.md"
     md.write_text(clean_text(PAPER.read_text(), label))
-    html = out / f"mvm-paper-reading-copy-{date}.html"
+    html = out / f"paper-reading-copy-{date}.html"
     css = out / "reading-copy.css"
     css.write_text(CSS)
     subprocess.run(["pandoc", str(md), "-f", "markdown-smart", "-s", "-o", str(html),
                     "--metadata", "pagetitle=Minimum Viable Mind paper, reading copy",
-                    "--css", css.name], check=True)
-    pdf = out / f"mvm-paper-reading-copy-{date}.pdf"
+                    "--css", str(css), "--embed-resources"], check=True)
+    pdf = out / f"paper-reading-copy-{date}.pdf"
     subprocess.run([CHROME, "--headless", "--disable-gpu", "--no-pdf-header-footer",
                     f"--print-to-pdf={pdf}", html.as_uri()], check=True,
                    capture_output=True)
-    html.unlink()
     css.unlink()
-    print(md, pdf, sep="\n")
+    print(md, html, pdf, sep="\n")
 
 
 if __name__ == "__main__":
