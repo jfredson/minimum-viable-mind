@@ -1351,5 +1351,9 @@ against the findings file
 put the drop of 0.219 on "the self-indexing battery, the set of test tasks on
 the model keeping track of itself", but that drop is on the tasks with no
 reference to the self (T_self_irrelevant), and the +0.156 is that drop minus the
-same drop under the control removal. No figure changed. The count above is
-unchanged.*
+same drop under the control removal. Question Q1's "founding wager" became
+"founding assumption", under the rule against betting language. No figure
+changed; `data/headline.json` changed only the version stamp of its tracker
+section. Checked by a reader who did not make the change
+(`docs/reviews/2026-12-11-rt302-plain-words-check.md`), whose two blocking
+points were fixed. The count above is unchanged.*
