@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.7.1
+# The workspace removal test (experiment 11): design, version 0.7.2
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -40,6 +40,11 @@ each worry into a check that can fail, with a pass rule fixed now.*
 found it ready for the authoring specification and step 0, once two one-sentence corrections were made (RT-566
 and RT-567). Version 0.7.1 makes them, with three small points the reviewer listed. No further round on paper
 is needed. Nothing has been run, downloaded or spent.*
+
+*Version 0.7.2 (2026-12-11) changes one sentence, by John's ruling of that day ("Yes, adopt it"): each answer is
+scored as a whole, not by its first word piece, because the models split most names into a one- or two-letter
+first piece. The ruling is `docs/rulings/2026-12-11-workspace-test-whole-answer-scoring-ruling.md`, and the
+item authoring specification's section 18 carries it out.*
 
 ## 0. In one paragraph
 
@@ -271,8 +276,10 @@ order there is a change from the study, and step 0 checks the clean models still
 
 **Answers.** Every item in every cell, and in the positive control, has a fixed set of **five** candidates
 with distinct first tokens: one right and four wrong (RT-524, RT-536). There are no two-candidate scores.
-- **Scoring.** The margin is the log-probability of the right candidate's first token minus the best wrong
-  one's, read at the first answer position.
+- **Scoring (version 0.7.2, John's ruling of 2026-12-11).** The margin is the log-probability of the right
+  candidate as a whole (the sum over its word pieces, each given the ones before it) minus the best wrong
+  one's, read from the reply's first position onward. The removal acts on every position, the answer's own
+  included (section 4). Version 0.7.1 scored the first word piece only.
 - **Answer instruction.** It is "Answer with the single word only." The loop test found that forced answers
   are near chance without that instruction.
 - **The confidence gate is 2.2 nats,** as in the loop test, which scored among five fixed choices too. It
@@ -783,6 +790,15 @@ Authorship is mixed: the design recommended, and John chose. On each choice he t
   - `docs/rulings/2026-10-24-split-test-three-choices-ruling.md` (the two-model-families rule);
   - the closure check, `docs/reviews/2026-11-27-workspace-removal-test-design-v0.3-closure-check-claude-code.md`;
   - the first review, `docs/reviews/2026-11-26-workspace-removal-test-design-v0.2-first-check-claude-code.md`.
+
+## Change log from version 0.7.1 to 0.7.2 (2026-12-11)
+
+- **Whole-answer scoring, by John's ruling ("Yes, adopt it").** Section 5's scoring sentence now sums the
+  log-probabilities of all of a candidate's word pieces. Building the first content lists (2026-11-27) showed
+  that both models split most authors' names into a first piece of one or two letters, so a first-piece score
+  would mostly measure a first letter. Nothing else in the design changes: the distinct-first-token rule, the
+  no-copy rule, the gate, the removal on every position and the comparisons all stand. The proposal, with its
+  independent check, is `docs/rulings/2026-12-11-workspace-test-whole-answer-scoring-PROPOSAL.md`.
 
 ## Change log from version 0.7 to 0.7.1, by finding of the short closure check
 
