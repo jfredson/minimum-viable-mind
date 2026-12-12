@@ -55,8 +55,13 @@ these happens:
   - no FLORES+ text in any committed file (all 20,051 sentence openings searched for);
   - the 70 full items for families 1 and 4 match their checksums;
   - every answer passes the copy rule, the different-first-piece rule and the reply-boundary check.
-- **Gemma's licence is accepted.** This account can read the gated `google/gemma-3-4b-it` repository, checked on
-  2026-12-11. The roadmap task can close; John has nothing to do here.
+- **Gemma's licence is accepted.** John said so on 2026-12-11: "I accepted the Gemma licence". Confirmed the same
+  day at 17:40 Pacific, with a check that cost nothing and downloaded nothing:
+  - Hugging Face's access check on the gated `google/gemma-3-4b-it` repository answered that this account's token
+    has access;
+  - a request for one weight file's details (not the file itself) returned its size, 4.96 GB.
+
+  The token was not printed. John has nothing more to do here.
 - **Both models and both lenses are reachable.**
   - The two models: 9.3 GB (Qwen) and 8.6 GB (Gemma).
   - The two lens files, named in design section 3, in `neuronpedia/jacobian-lens`: 0.41 GB and 0.43 GB.
