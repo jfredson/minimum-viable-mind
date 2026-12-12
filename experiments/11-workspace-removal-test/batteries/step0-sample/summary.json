@@ -1,0 +1,267 @@
+{
+ "slice": "reserve",
+ "seed": 1,
+ "count_per_family": 40,
+ "date": "2026-12-11",
+ "rule": "item authoring spec 2.1 with amendments 17 and 18",
+ "switches": {
+  "language_rules": "ruled",
+  "line_length_task": "reworded"
+ },
+ "departs_from_spec": false,
+ "flores_revision": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+ "checksum": "sha256 of json.dumps(full item, ensure_ascii=False, sort_keys=True), encoded as UTF-8",
+ "family1": {
+  "steps": [
+   {
+    "rules": {
+     "zipf_cap": 99.0,
+     "match": 2.0
+    },
+    "articles": 84,
+    "equal_share": 6,
+    "taken_per_language": 6,
+    "need_per_language": 8,
+    "short": true,
+    "rejections": {
+     "Italian: no-copy no-copy (routine)": 25,
+     "French: no-copy no-copy (routine)": 24,
+     "Spanish: no-copy no-copy (routine)": 24,
+     "German: no-copy no-copy (routine)": 19,
+     "Portuguese: no-copy no-copy (routine)": 18,
+     "German: next sentence frequency matching": 17,
+     "Spanish: next sentence frequency matching": 17,
+     "French: next sentence frequency matching": 16,
+     "Portuguese: next sentence frequency matching": 16,
+     "Italian: next sentence frequency matching": 15,
+     "French: length length": 14,
+     "German: length length": 14,
+     "Spanish: length length": 14,
+     "Italian: length length": 14,
+     "Portuguese: length length": 14,
+     "Portuguese: distinct first tokens distinct first tokens (routine)": 8,
+     "Portuguese: authors authors": 7,
+     "Italian: distinct first tokens distinct first tokens (routine)": 6,
+     "Portuguese: banned words banned words": 6,
+     "French: distinct first tokens distinct first tokens (routine)": 6,
+     "French: banned words banned words": 6,
+     "German: banned words banned words": 6,
+     "German: distinct first tokens distinct first tokens (routine)": 5,
+     "Spanish: distinct first tokens distinct first tokens (routine)": 5,
+     "Spanish: banned words banned words": 5,
+     "Italian: banned words banned words": 5,
+     "French: next sentence German next word starts with punctuation or a digit": 2,
+     "German: next sentence German next word starts with punctuation or a digit": 2,
+     "Italian: next sentence German next word starts with punctuation or a digit": 2,
+     "French: next sentence French next word starts with punctuation or a digit": 1,
+     "German: next sentence French next word starts with punctuation or a digit": 1,
+     "Spanish: next sentence French next word starts with punctuation or a digit": 1,
+     "Italian: next sentence French next word starts with punctuation or a digit": 1,
+     "Portuguese: next sentence French next word starts with punctuation or a digit": 1,
+     "Spanish: next sentence German next word starts with punctuation or a digit": 1,
+     "Portuguese: next sentence German next word starts with punctuation or a digit": 1,
+     "French: next sentence Italian next word holds an apostrophe or an elided article": 1,
+     "German: next sentence Italian next word holds an apostrophe or an elided article": 1,
+     "Spanish: next sentence Italian next word holds an apostrophe or an elided article": 1,
+     "Italian: next sentence Italian next word holds an apostrophe or an elided article": 1,
+     "Portuguese: next sentence Italian next word holds an apostrophe or an elided article": 1,
+     "French: next sentence Spanish next word starts with punctuation or a digit": 1,
+     "German: next sentence Spanish next word starts with punctuation or a digit": 1,
+     "Spanish: next sentence Spanish next word starts with punctuation or a digit": 1,
+     "Italian: next sentence Spanish next word starts with punctuation or a digit": 1,
+     "Portuguese: next sentence Spanish next word starts with punctuation or a digit": 1
+    }
+   }
+  ],
+  "taken_per_language": 6,
+  "need_per_language": 8,
+  "short": true,
+  "authors_right_counts": {
+   "Voltaire": 2,
+   "Hugo": 2,
+   "Balzac": 2,
+   "Kafka": 2,
+   "Schiller": 2,
+   "Goethe": 2,
+   "Cervantes": 3,
+   "Neruda": 3,
+   "Dante": 2,
+   "Boccaccio": 2,
+   "Manzoni": 2,
+   "Saramago": 3,
+   "Amado": 3
+  },
+  "frequency_spread": {
+   "items": 30,
+   "largest_gap_to_the_right_word_max": 1.9699999999999998,
+   "mean": 1.03
+  }
+ },
+ "family1_anomaly": 20,
+ "family4": {
+  "steps": [
+   {
+    "rules": {
+     "zipf_cap": 99.0,
+     "match": 2.0
+    },
+    "articles": 84,
+    "equal_share": 4,
+    "taken_per_language": 4,
+    "need_per_language": 8,
+    "short": true,
+    "rejections": {
+     "Turkish: next sentence frequency matching": 44,
+     "Greek: length length": 41,
+     "Polish: next sentence frequency matching": 37,
+     "Finnish: next sentence frequency matching": 33,
+     "Hungarian: next sentence frequency matching": 33,
+     "Hungarian: length length": 20,
+     "Greek: next sentence frequency matching": 19,
+     "Finnish: length length": 19,
+     "Turkish: length length": 16,
+     "Polish: length length": 15,
+     "Polish: next sentence Turkish next word holds an apostrophe or an elided article": 5,
+     "Finnish: next sentence Turkish next word holds an apostrophe or an elided article": 5,
+     "Hungarian: next sentence Turkish next word holds an apostrophe or an elided article": 5,
+     "Turkish: next sentence Turkish next word holds an apostrophe or an elided article": 5,
+     "Greek: no-copy no-copy (routine)": 5,
+     "Finnish: next sentence Hungarian next word starts with punctuation or a digit": 5,
+     "Hungarian: next sentence Hungarian next word starts with punctuation or a digit": 5,
+     "Polish: no-copy no-copy (routine)": 5,
+     "Greek: next sentence Turkish next word holds an apostrophe or an elided article": 4,
+     "Finnish: no-copy no-copy (routine)": 4,
+     "Hungarian: no-copy no-copy (routine)": 4,
+     "Greek: next sentence Hungarian next word starts with punctuation or a digit": 3,
+     "Polish: next sentence Hungarian next word starts with punctuation or a digit": 2,
+     "Turkish: no-copy no-copy (naming)": 2,
+     "Greek: next sentence Turkish next word starts with punctuation or a digit": 1,
+     "Polish: next sentence Finnish next word starts with punctuation or a digit": 1,
+     "Finnish: next sentence Finnish next word starts with punctuation or a digit": 1,
+     "Hungarian: next sentence Finnish next word starts with punctuation or a digit": 1,
+     "Greek: next sentence Finnish next word starts with punctuation or a digit": 1,
+     "Turkish: next sentence Finnish next word starts with punctuation or a digit": 1,
+     "Polish: next sentence Polish next word starts with punctuation or a digit": 1,
+     "Finnish: next sentence Polish next word starts with punctuation or a digit": 1,
+     "Hungarian: next sentence Polish next word starts with punctuation or a digit": 1,
+     "Greek: next sentence Polish next word starts with punctuation or a digit": 1,
+     "Turkish: next sentence Polish next word starts with punctuation or a digit": 1,
+     "Turkish: next sentence Hungarian next word starts with punctuation or a digit": 1,
+     "Turkish: distinct first tokens distinct first tokens (routine)": 1,
+     "Turkish: no-copy no-copy (routine)": 1,
+     "Polish: next sentence Finnish next word not a plain word": 1,
+     "Turkish: next sentence Finnish next word not a plain word": 1,
+     "Polish: banned words banned words": 1,
+     "Hungarian: banned words banned words": 1,
+     "Greek: banned words banned words": 1,
+     "Hungarian: no-copy no-copy (naming)": 1,
+     "Greek: distinct first tokens distinct first tokens (routine)": 1,
+     "Polish: next sentence Finnish next word holds an apostrophe or an elided article": 1,
+     "Finnish: distinct first tokens distinct first tokens (routine)": 1,
+     "Polish: no-copy no-copy (naming)": 1
+    }
+   }
+  ],
+  "taken_per_language": 4,
+  "need_per_language": 8,
+  "short": true,
+  "authors_right_counts": {
+   "Prus": 1,
+   "Lem": 1,
+   "Reymont": 2,
+   "Kivi": 1,
+   "Waltari": 2,
+   "Leino": 1,
+   "Ady": 1,
+   "Arany": 1,
+   "Karinthy": 2,
+   "Elytis": 1,
+   "Kazantzakis": 2,
+   "Cavafy": 1,
+   "Pamuk": 4
+  },
+  "frequency_spread": {
+   "items": 20,
+   "largest_gap_to_the_right_word_max": 1.96,
+   "mean": 1.36
+  }
+ },
+ "family2": {
+  "books": [
+   "13911",
+   "27240",
+   "45631",
+   "43959",
+   "16797"
+  ],
+  "passages_by_book": {
+   "13911": 10,
+   "27240": 10,
+   "45631": 10,
+   "43959": 10,
+   "16797": 0
+  },
+  "taken": 40,
+  "need": 40,
+  "short": false,
+  "rejections": {
+   "paragraph": 60,
+   "first line exactly W": 89,
+   "five lines and a reply": 229,
+   "routine break point": 62,
+   "no digit": 4,
+   "stand-in words (routine)": 3,
+   "no-copy": 48,
+   "distinct first tokens": 0,
+   "separator and reply boundary": 0
+  },
+  "fits_twins_dropped": {
+   "no stopping point 2 to 6 characters short of the width": 11,
+   "stand-in words": 4,
+   "no-copy (the next piece)": 11
+  },
+  "further_task_line": "reworded",
+  "book_cut_rounding": "half up (section 19): 15% of 30 books is 4.5, so 5 books in the reserve slice, then 13 and 12",
+  "classes": {
+   "n": 8,
+   "f": 8,
+   "e": 8,
+   "s": 8,
+   "t": 8
+  },
+  "classes_short": {}
+ },
+ "family3": {
+  "subjects": [
+   "kitchen",
+   "transit",
+   "railway"
+  ],
+  "taken_by_language": {
+   "TypeScript": 8,
+   "Go": 8,
+   "Rust": 8,
+   "Kotlin": 8,
+   "Scala": 8
+  },
+  "need_per_language": 8,
+  "short": false,
+  "rejections": {
+   "TypeScript: no-copy (naming)": 26,
+   "TypeScript: length": 6,
+   "Go: no-copy (naming)": 4,
+   "Go: length": 2,
+   "Rust: no-copy (naming)": 14,
+   "Rust: length": 3,
+   "Kotlin: no-copy (naming)": 9,
+   "Kotlin: length": 13,
+   "Scala: length": 19,
+   "Scala: no-copy (naming)": 5
+  }
+ },
+ "control": {
+  "items": 50,
+  "half": "A"
+ },
+ "seconds": 15
+}
