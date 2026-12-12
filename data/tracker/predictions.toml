@@ -185,7 +185,10 @@ theory = "iit"
 core_claim = "iit-c1"
 statement = "Integrated information is high in conscious states (waking, dreaming) and low in unconscious ones (dreamless sleep, anaesthesia)."
 stated_by = "proponent"
-first_stated = { source = "albantakis-2023", date = "2023-10-17", passage = "A fundamental prediction is that Φ should be high in conscious states, such as wakefulness and dreaming, and low in unconscious states, such as dreamless sleep and anesthesia.", location = "section 'Conclusions'" }
+first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "studies using PCI have confirmed the prediction of IIT that the loss and recovery of consciousness is associated with the breakdown and recovery of the capacity for information integration. This relationship holds true across different states of sleep and anaesthesia", location = "p. 459, Predictions" }
+also_stated = [
+  { source = "albantakis-2023", passage = "A fundamental prediction is that Φ should be high in conscious states, such as wakefulness and dreaming, and low in unconscious states, such as dreamless sleep and anesthesia.", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+]
 test_for = "Measures of integrated information, or validated proxies for it, are high in waking and dreaming and low in dreamless sleep and anaesthesia."
 test_against = "Such measures are as high in dreamless sleep or anaesthesia as in waking."
 separates_from = []
@@ -200,7 +203,10 @@ theory = "iit"
 core_claim = "iit-c3"
 statement = "Parts of the main complex can carry conscious content while mostly quiet, but not once they are disabled."
 stated_by = "proponent"
-first_stated = { source = "albantakis-2023", date = "2023-10-17", passage = "Another prediction that follows from first principles is that constituents of the main complex can support conscious contents even if they are mostly inactive, but not if they are inactivated", location = "section 'Conclusions'" }
+first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "A counterintuitive consequence of this prediction is that a brain area could contribute to an experience even if it is inactive but not if its connections or neurons are inactivated.", location = "p. 459, Predictions" }
+also_stated = [
+  { source = "albantakis-2023", passage = "Another prediction that follows from first principles is that constituents of the main complex can support conscious contents even if they are mostly inactive, but not if they are inactivated", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+]
 test_for = "Disabling quiet (but not silenced) neurons of the main complex changes experience, while their quietness alone does not."
 test_against = "Disabling neurons that were already quiet leaves experience unchanged."
 separates_from = [
@@ -214,7 +220,10 @@ theory = "iit"
 core_claim = "iit-c5"
 statement = "Completely disabling the parts of the main complex that carry some kind of content leaves the person unaware that anything is missing."
 stated_by = "proponent"
-first_stated = { source = "albantakis-2023", date = "2023-10-17", passage = "Yet another prediction is that the complete inactivation of constituents of the main complex should lead to absolute agnosia (unawareness that anything is missing).", location = "section 'Conclusions'" }
+first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "if cortical areas responding to colour are inactivated (FIG. 3c), experiences will not only lack colour, but patients would not even understand what is lacking (as reported in cases of achromatopsia with anosognosia)", location = "p. 455, Can the PSC change?" }
+also_stated = [
+  { source = "albantakis-2023", passage = "Yet another prediction is that the complete inactivation of constituents of the main complex should lead to absolute agnosia (unawareness that anything is missing).", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+]
 test_for = "Complete loss of the relevant posterior region is followed by unawareness of the loss."
 test_against = "Complete loss of the region is followed by awareness that something is missing."
 separates_from = []
@@ -226,7 +235,10 @@ theory = "iit"
 core_claim = "iit-c2"
 statement = "Changing the strength of connections inside the substrate of experience changes experience even if activity does not change."
 stated_by = "proponent"
-first_stated = { source = "albantakis-2023", date = "2023-10-17", passage = "A related prediction is that changes in the strength of connections within the neural substrate of consciousness should be associated with changes in experience, even if neural activity does not change", location = "section 'Conclusions'" }
+first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "More generally, IIT predicts that changes in the efficacy of the connections among elements of the PSC should lead to changes in experience even when these changes are not accompanied by changes in activity.", location = "p. 459, Predictions" }
+also_stated = [
+  { source = "albantakis-2023", passage = "A related prediction is that changes in the strength of connections within the neural substrate of consciousness should be associated with changes in experience, even if neural activity does not change", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+]
 test_for = "A manipulation that changes connection strength in posterior cortex with activity held constant changes reported experience."
 test_against = "Such a manipulation leaves experience unchanged."
 separates_from = [
@@ -241,7 +253,10 @@ core_claim = "iit-c4"
 questions = ["machines"]
 statement = "A machine built from feed-forward hardware has no experience, however human its behaviour."
 stated_by = "proponent"
-first_stated = { source = "albantakis-2023", date = "2023-10-17", passage = "Accordingly, artificial systems powered by super-intelligent computer programs, but implemented by feed-forward hardware or encompassing critical bottlenecks, would experience nothing (or nearly nothing) because they have the wrong kind of physical architecture, even though they may be behaviorally indistinguishable from human beings", location = "section 'Conclusions'" }
+first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "Conversely, digital computers running complex programs based on a von Neumann architecture would not be conscious, even though they may perform highly intelligent functions and simulate human cognition.", location = "p. 460, Conclusions" }
+also_stated = [
+  { source = "albantakis-2023", passage = "Accordingly, artificial systems powered by super-intelligent computer programs, but implemented by feed-forward hardware or encompassing critical bottlenecks, would experience nothing (or nearly nothing) because they have the wrong kind of physical architecture, even though they may be behaviorally indistinguishable from human beings", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+]
 test_for = "None stated: the paper names no observation that would show such a machine has, or lacks, experience."
 test_against = "None stated."
 separates_from = [
