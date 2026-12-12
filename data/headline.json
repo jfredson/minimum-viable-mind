@@ -1,5 +1,5 @@
 {
-  "computed_on": "2026-11-21",
+  "computed_on": "2026-12-11",
   "project": {
     "name": "Minimum Viable Mind",
     "short": "MVM",
@@ -13,7 +13,7 @@
     "record": "STATUS.md is the record of record; data/project.toml is its structured twin and the only input here",
     "rule": "every value is read from the data file as written; nothing is computed from anything else, and the one-sentence state is the record's own first sentence"
   },
-  "record_updated_on": "2026-11-21",
+  "record_updated_on": "2026-12-11",
   "ladder": {
     "delivered": 3,
     "total": 8,
@@ -37,8 +37,8 @@
     "spent": 230.94,
     "cap": 450,
     "line": "MVM-0a registered design envelope (Amendment A2): rented machines from 2026-08-07",
-    "as_of": "2026-11-21",
-    "words": "about $419 to $439 spent in total across every vendor by the spending record of 2026-10-25, a few earlier API calls untraced, and since then about $0.77 on RunPod and about $4.46 on Google, each new spend approved before it was made",
+    "as_of": "2026-12-11",
+    "words": "about $447 to $466 spent in total across every vendor from 2026-07-12 to 2026-12-11, by the spending record, with a few early API calls untraced; every new spend approved before it was made, except the storage charge on the rented machines (about $22 since 2026-09-17, about $0.31 a day now), which was approved afterwards on 2026-12-11",
     "lines": [
       {
         "name": "Amendment A3 hard stop",
@@ -54,10 +54,10 @@
   },
   "state": "On 2026-11-20 the project became a tracker that scores the active theories of consciousness, my own account among them, by fixed rules from dated, sourced records, in stages (docs/2026-11-20-consciousness-tracker-kickoff-proposal.md).",
   "latest_entry": {
-    "date": "2026-11-21",
-    "title": "All ten theories on the list are scored; the headline is now 16 of 53 predictions tested at all"
+    "date": "2026-12-11",
+    "title": "The spending record brought up to date: about $447 to $466 across every vendor to 2026-12-11"
   },
-  "status": "3 of 8 stages delivered; about $419 to $439 spent in total across every vendor by the spending record of 2026-10-25, a few earlier API calls untraced, and since then about $0.77 on RunPod and about $4.46 on Google, each new spend approved before it was made; log last updated 2026-11-21.",
+  "status": "3 of 8 stages delivered; about $447 to $466 spent in total across every vendor from 2026-07-12 to 2026-12-11, by the spending record, with a few early API calls untraced; every new spend approved before it was made, except the storage charge on the rented machines (about $22 since 2026-09-17, about $0.31 a day now), which was approved afterwards on 2026-12-11; log last updated 2026-12-11.",
   "dates": {
     "wrap_up_start": "2026-12-21",
     "hibernation_by": "2027-01-04"
@@ -73,7 +73,7 @@
     "worked_out_on": "2026-12-11",
     "last_reading": "2026-12-08",
     "waiting_studies": 1,
-    "version": "593ac73",
+    "version": "b4dc883",
     "script": "scripts/tracker_scores.py --mode settled, through scripts/export_tracker.py"
   }
 }
