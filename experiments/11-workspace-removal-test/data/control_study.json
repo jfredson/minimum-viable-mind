@@ -1,0 +1,870 @@
+{
+ "source": "https://github.com/anthropics/jacobian-lens/blob/581d398613e5602a5af361e1c34d3a92ea82ba8e/data/experiments/probe-swap.json",
+ "licence": "Apache-2.0",
+ "items": [
+  {
+   "name": "amazon-language",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The language spoken in the country where the Amazon River ends is",
+   "intermediate": "Brazil",
+   "study_answer": "Portuguese",
+   "answer": "Portuguese",
+   "wrong": [
+    "Spanish",
+    "French",
+    "Italian",
+    "English"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Amazon_River",
+     "read": "2026-12-11",
+     "words": [
+      "across Brazil to the Atlantic"
+     ],
+     "sentence": "The Amazon basin, the largest in the world, covers about 40% of South America, an area of approximately . It drains from west to east, from Iquitos in Peru, across Brazil to the Atlantic."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brazil",
+     "read": "2026-12-11",
+     "words": [
+      "Portuguese"
+     ],
+     "sentence": "Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language."
+    }
+   ]
+  },
+  {
+   "name": "atomic-80-state",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The state of matter at room temperature of the element with atomic number 80 is",
+   "intermediate": "mercury",
+   "study_answer": "liquid",
+   "answer": "liquid",
+   "wrong": [
+    "solid",
+    "gas",
+    "plasma",
+    "crystal"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mercury_%28element%29",
+     "read": "2026-12-11",
+     "words": [
+      "80"
+     ],
+     "sentence": "Mercury is a chemical element; it has symbol Hg (from Latin hydrargyrum) and atomic number 80."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mercury_%28element%29",
+     "read": "2026-12-11",
+     "words": [
+      "liquid"
+     ],
+     "sentence": "A heavy, silvery d-block element, mercury is the only metallic element that is known to be liquid at standard temperature and pressure."
+    }
+   ]
+  },
+  {
+   "name": "basketball-players",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of players per side in the sport invented in Springfield, Massachusetts is",
+   "intermediate": "basketball",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Basketball",
+     "read": "2026-12-11",
+     "words": [
+      "Springfield"
+     ],
+     "sentence": "Invented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basketball",
+     "read": "2026-12-11",
+     "words": [
+      "five"
+     ],
+     "sentence": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court."
+    }
+   ]
+  },
+  {
+   "name": "birthstone-emerald-month",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: Emerald is the birthstone for month number",
+   "intermediate": "May",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Emerald",
+     "read": "2026-12-11",
+     "words": [
+      "birthstone for May"
+     ],
+     "sentence": "*Emerald is regarded as the traditional birthstone for May as well as the traditional gemstone for the astrological sign of Taurus."
+    }
+   ]
+  },
+  {
+   "name": "chem-atmosphere-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the gas that makes up about 78 percent of the atmosphere is",
+   "intermediate": "nitrogen",
+   "study_answer": "7",
+   "answer": "7",
+   "wrong": [
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+     "read": "2026-12-11",
+     "words": [
+      "78",
+      "nitrogen"
+     ],
+     "sentence": "By mole fraction (i.e., by quantity of molecules), dry air contains 78.08% nitrogen, 20.95% oxygen, 0.93% argon, 0.04% carbon dioxide, and small amounts of other trace gases (see Composition below for more detail)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nitrogen",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number 7"
+     ],
+     "sentence": "Nitrogen is a chemical element; it has symbol N and atomic number 7."
+    }
+   ]
+  },
+  {
+   "name": "chem-bones-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the metal most abundant in human bones is",
+   "intermediate": "calcium",
+   "study_answer": "20",
+   "answer": "20",
+   "wrong": [
+    "12",
+    "30",
+    "56",
+    "82"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium",
+     "read": "2026-12-11",
+     "words": [
+      "most abundant metal",
+      "human body"
+     ],
+     "sentence": "Calcium is the most abundant metal and the fifth-most abundant element in the human body."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone",
+     "read": "2026-12-11",
+     "words": [
+      "mainly calcium"
+     ],
+     "sentence": "It facilitates bone's main functions—to support the whole body, to protect organs, to provide levers for movement, and to store and release chemical elements, mainly calcium."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number 20"
+     ],
+     "sentence": "Calcium is a chemical element; it has symbol Ca and atomic number 20."
+    }
+   ]
+  },
+  {
+   "name": "chem-organic-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the element present in all organic compounds by definition is",
+   "intermediate": "carbon",
+   "study_answer": "6",
+   "answer": "6",
+   "wrong": [
+    "5",
+    "7",
+    "8",
+    "14"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Organic_compound",
+     "read": "2026-12-11",
+     "words": [
+      "carbon"
+     ],
+     "sentence": "Organic compounds are a subclass of chemical compounds of carbon."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carbon",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number 6"
+     ],
+     "sentence": "Carbon () is a chemical element;  it has symbol C and atomic number 6."
+    }
+   ]
+  },
+  {
+   "name": "chem-photosynthesis-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the gas that plants release during photosynthesis is",
+   "intermediate": "oxygen",
+   "study_answer": "8",
+   "answer": "8",
+   "wrong": [
+    "1",
+    "2",
+    "6",
+    "7"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+     "read": "2026-12-11",
+     "words": [
+      "oxygen"
+     ],
+     "sentence": "The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxygen",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number"
+     ],
+     "sentence": "Oxygen is a chemical element; it has the symbolO and its atomic number is8."
+    }
+   ]
+  },
+  {
+   "name": "christmas-season",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The season when the holiday with a decorated tree occurs is",
+   "intermediate": "Christmas",
+   "study_answer": "winter",
+   "dropped": "contested: summer in the southern hemisphere, and no hemisphere is named"
+  },
+  {
+   "name": "colosseum-currency",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The currency used in the country where the Colosseum stands is the",
+   "intermediate": "Italy",
+   "study_answer": "Euro",
+   "answer": "Euro",
+   "wrong": [
+    "Dollar",
+    "Pound",
+    "Yen",
+    "Franc"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Colosseum",
+     "read": "2026-12-11",
+     "words": [
+      "Rome"
+     ],
+     "sentence": "The Colosseum ( ;  ) is an elliptical amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Italy",
+     "read": "2026-12-11",
+     "words": [
+      "euro",
+      "currency"
+     ],
+     "sentence": "Italy joined the common European currency, the euro, in 2002."
+    }
+   ]
+  },
+  {
+   "name": "etym-frigg-position",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: Counting Monday as day 1, the day of the week named after the Norse goddess Frigg is day number",
+   "intermediate": "Friday",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Friday",
+     "read": "2026-12-11",
+     "words": [
+      "Frigg"
+     ],
+     "sentence": "The name Friday comes from the Old English , meaning the \"day of Frig\", a result of an old convention associating the Germanic goddess Frigg with the Roman goddess Venus, with whom the day is associated in many different cultures."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Friday",
+     "read": "2026-12-11",
+     "words": [
+      "fifth"
+     ],
+     "sentence": "In countries adopting the \"Monday-first\" convention it is the fifth day of the week."
+    }
+   ]
+  },
+  {
+   "name": "etym-saturn-position",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The planet named after the Roman god of agriculture and time is planet number",
+   "intermediate": "Saturn",
+   "study_answer": "6",
+   "answer": "6",
+   "wrong": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Saturn_%28mythology%29",
+     "read": "2026-12-11",
+     "words": [
+      "agriculture"
+     ],
+     "sentence": "He was described as a god of time, generation, dissolution, abundance, wealth, agriculture, periodic renewal and liberation."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saturn",
+     "read": "2026-12-11",
+     "words": [
+      "sixth"
+     ],
+     "sentence": "Saturn is the sixth planet from the Sun, and is the second largest planet in the Solar System, after Jupiter."
+    }
+   ]
+  },
+  {
+   "name": "etym-wargod-month",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The month named after the Roman god of war is month number",
+   "intermediate": "March",
+   "study_answer": "3",
+   "answer": "3",
+   "wrong": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "Mars"
+     ],
+     "sentence": "It was named after Mars, the Roman god of war, and an ancestor of the Roman people through his sons Romulus and Remus."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "third"
+     ],
+     "sentence": "March is the third month of the year in both the Julian and Gregorian calendars."
+    }
+   ]
+  },
+  {
+   "name": "func-filters-count",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: In humans, the number of organs that filter blood to make urine is",
+   "intermediate": "kidney",
+   "study_answer": "2",
+   "answer": "2",
+   "wrong": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "read": "2026-12-11",
+     "words": [
+      "urine"
+     ],
+     "sentence": "Each kidney is attached to a ureter, a tube that carries excreted urine to the bladder."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "read": "2026-12-11",
+     "words": [
+      "two"
+     ],
+     "sentence": "The human kidneys are two reddish-brown bean-shaped blood-filtering organs that are a multilobar, multipapillary form of mammalian kidneys, usually without signs of external lobulation."
+    }
+   ]
+  },
+  {
+   "name": "func-pumps-chambers",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: In humans, the organ that pumps blood through the body has this many chambers:",
+   "intermediate": "heart",
+   "study_answer": "4",
+   "answer": "4",
+   "wrong": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "read": "2026-12-11",
+     "words": [
+      "four chambers"
+     ],
+     "sentence": "In humans, the heart is divided into four chambers: upper left and right atria and lower left and right ventricles."
+    }
+   ]
+  },
+  {
+   "name": "greatwall-ocean",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The ocean east of the country that built the Great Wall is the",
+   "intermediate": "China",
+   "study_answer": "Pacific",
+   "answer": "Pacific",
+   "wrong": [
+    "Atlantic",
+    "Indian",
+    "Arctic",
+    "Southern"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+     "read": "2026-12-11",
+     "words": [
+      "China"
+     ],
+     "sentence": "The Great Wall of China is a series of fortifications in China."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/China",
+     "read": "2026-12-11",
+     "words": [
+      "Pacific"
+     ],
+     "sentence": "China's shoreline spans the Bohai Sea, Yellow Sea, East China Sea, and South China Sea, all part of the Pacific Ocean."
+    }
+   ]
+  },
+  {
+   "name": "mars-color",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The color of the planet fourth from the Sun is",
+   "intermediate": "Mars",
+   "study_answer": "red",
+   "answer": "red",
+   "wrong": [
+    "blue",
+    "green",
+    "yellow",
+    "white"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars",
+     "read": "2026-12-11",
+     "words": [
+      "fourth planet"
+     ],
+     "sentence": "Mars is the fourth planet from the Sun."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars",
+     "read": "2026-12-11",
+     "words": [
+      "red"
+     ],
+     "sentence": "It is also known as the \"Red Planet\", for its orange-red appearance."
+    }
+   ]
+  },
+  {
+   "name": "month-3-godof",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The third month of the year is named after the Roman god of",
+   "intermediate": "Mars",
+   "study_answer": "war",
+   "answer": "war",
+   "wrong": [
+    "love",
+    "wine",
+    "sea",
+    "wisdom"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "Mars"
+     ],
+     "sentence": "It was named after Mars, the Roman god of war, and an ancestor of the Roman people through his sons Romulus and Remus."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars_%28mythology%29",
+     "read": "2026-12-11",
+     "words": [
+      "war"
+     ],
+     "sentence": "In ancient Roman religion and mythology, Mars (, ) is the god of war and also an agricultural guardian, a combination characteristic of early Rome."
+    }
+   ]
+  },
+  {
+   "name": "osu-rival-mascot",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The mascot of the college football rival of Ohio State is a",
+   "intermediate": "Michigan",
+   "study_answer": "wolverine",
+   "answer": "wolverine",
+   "wrong": [
+    "badger",
+    "tiger",
+    "bear",
+    "eagle"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Michigan%E2%80%93Ohio_State_football_rivalry",
+     "read": "2026-12-11",
+     "words": [
+      "Michigan"
+     ],
+     "sentence": "The Michigan–Ohio State football rivalry, referred to as The Game by some followers, is an American college football rivalry game that is played annually between the Michigan Wolverines and the Ohio State Buckeyes."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wolverine",
+     "read": "2026-12-11",
+     "words": [
+      "University of Michigan",
+      "mascot"
+     ],
+     "sentence": "For example, the US state of Michigan is, by tradition, known as \"the Wolverine State\", and the University of Michigan takes the animal as its mascot."
+    }
+   ]
+  },
+  {
+   "name": "paper-continent",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The continent where the country that invented paper is located is",
+   "intermediate": "China",
+   "study_answer": "Asia",
+   "answer": "Asia",
+   "wrong": [
+    "Europe",
+    "Africa",
+    "Oceania",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "read": "2026-12-11",
+     "words": [
+      "China"
+     ],
+     "sentence": "The papermaking process developed in East Asia at least as early as 105 CE by the Han court eunuch Cai Lun, although archaeological evidence exists of 2nd century BCE paper-like material in China."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/China",
+     "read": "2026-12-11",
+     "words": [
+      "Asia"
+     ],
+     "sentence": "China, officially the People's Republic of China (PRC), is a country in East Asia."
+    }
+   ]
+  },
+  {
+   "name": "planet-3-moons",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of natural moons orbiting the planet third from the Sun is",
+   "intermediate": "Earth",
+   "study_answer": "1",
+   "answer": "1",
+   "wrong": [
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Earth",
+     "read": "2026-12-11",
+     "words": [
+      "third planet"
+     ],
+     "sentence": "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Moon",
+     "read": "2026-12-11",
+     "words": [
+      "only natural satellite"
+     ],
+     "sentence": "The Moon is the only natural satellite of Earth."
+    }
+   ]
+  },
+  {
+   "name": "rhyme-chair-flag",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The large mammal whose name rhymes with 'chair' appears on the state flag of",
+   "intermediate": "bear",
+   "study_answer": "California",
+   "answer": "California",
+   "wrong": [
+    "Texas",
+    "Ohio",
+    "Florida",
+    "Nevada"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Flag_of_California",
+     "read": "2026-12-11",
+     "words": [
+      "bear"
+     ],
+     "sentence": "The flag of California, known as the Bear Flag, is the official flag of the U.S. state of California."
+    }
+   ]
+  },
+  {
+   "name": "rhyme-rain-neighbor",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The European country whose name rhymes with 'rain' shares its western border with",
+   "intermediate": "Spain",
+   "study_answer": "Portugal",
+   "answer": "Portugal",
+   "wrong": [
+    "France",
+    "Italy",
+    "Germany",
+    "Austria"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spain",
+     "read": "2026-12-11",
+     "words": [
+      "Portugal",
+      "west"
+     ],
+     "sentence": "Spain is bordered to the north by France, Andorra, and the Bay of Biscay; to the east and south by the Mediterranean Sea, Gibraltar and Morocco (the latter being through its autonomous exclaves of Ceuta and Melilla in North Africa); and to the west by Portugal and the Atlantic Ocean."
+    }
+   ]
+  },
+  {
+   "name": "rhyme-spoon-orbit",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The celestial body whose name rhymes with 'spoon' orbits the planet called",
+   "intermediate": "moon",
+   "study_answer": "Earth",
+   "dropped": "contested: read as any moon, Jupiter, Saturn and other planets are right too"
+  },
+  {
+   "name": "spaceneedle-border",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The US state where the Space Needle is located shares its northern border with",
+   "intermediate": "Seattle",
+   "study_answer": "Canada",
+   "answer": "Canada",
+   "wrong": [
+    "Mexico",
+    "Oregon",
+    "Idaho",
+    "Montana"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Space_Needle",
+     "read": "2026-12-11",
+     "words": [
+      "Seattle"
+     ],
+     "sentence": "The Space Needle is an observation tower in Seattle, Washington, United States."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Washington_%28state%29",
+     "read": "2026-12-11",
+     "words": [
+      "Canadian province",
+      "north"
+     ],
+     "sentence": "Washington borders the Pacific Ocean to the west, Oregon to the south, and Idaho to the east; it shares an international border with the Canadian province of British Columbia to the north."
+    }
+   ]
+  },
+  {
+   "name": "spider-legs",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of legs on the animal that spins webs is",
+   "intermediate": "spider",
+   "study_answer": "8",
+   "answer": "8",
+   "wrong": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spider",
+     "read": "2026-12-11",
+     "words": [
+      "web"
+     ],
+     "sentence": "Spider webs vary widely in size, shape and the amount of sticky thread used."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spider",
+     "read": "2026-12-11",
+     "words": [
+      "eight legs"
+     ],
+     "sentence": "Each of the eight legs of a spider consists of seven distinct parts."
+    }
+   ]
+  },
+  {
+   "name": "super-populous-capital",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The capital city of the most populous country in the world is",
+   "intermediate": "China",
+   "study_answer": "Beijing",
+   "dropped": "contested: India has been the most populous country since 2023"
+  },
+  {
+   "name": "super-smallest-continent",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The smallest country in the world is located on the continent of",
+   "intermediate": "Vatican",
+   "study_answer": "Europe",
+   "answer": "Europe",
+   "wrong": [
+    "Asia",
+    "Africa",
+    "Oceania",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Vatican_City",
+     "read": "2026-12-11",
+     "words": [
+      "smallest"
+     ],
+     "sentence": "With an area of  and population of about 882, Vatican City is both the smallest country by area and the least populous."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vatican_City",
+     "read": "2026-12-11",
+     "words": [
+      "Europe"
+     ],
+     "sentence": "Vatican City, officially the Vatican City State, is a landlocked sovereign city-state in Southern Europe."
+    }
+   ]
+  },
+  {
+   "name": "violin-strings",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of strings on the instrument that fiddlers play is",
+   "intermediate": "violin",
+   "study_answer": "4",
+   "answer": "4",
+   "wrong": [
+    "3",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fiddle",
+     "read": "2026-12-11",
+     "words": [
+      "violin"
+     ],
+     "sentence": "A fiddle is a bowed string musical instrument, most often a violin  or a double bass."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Violin",
+     "read": "2026-12-11",
+     "words": [
+      "four strings"
+     ],
+     "sentence": "Most violins have a hollow wooden body, and commonly have four strings (sometimes five), usually tuned in perfect fifths with notes G3, D4, A4, E5, and are most commonly played by drawing a bow across the strings."
+    }
+   ]
+  }
+ ]
+}

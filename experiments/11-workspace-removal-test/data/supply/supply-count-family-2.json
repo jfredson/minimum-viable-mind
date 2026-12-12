@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-11",
+ "books_for_items": 30,
+ "padding_books": [
+  "39999",
+  "48275"
+ ],
+ "slices": {
+  "reserve": [
+   "13911",
+   "27240",
+   "45631",
+   "43959"
+  ],
+  "A": [
+   "16797",
+   "10112",
+   "19814",
+   "70180",
+   "76216",
+   "39911",
+   "49881",
+   "69750",
+   "5416",
+   "13235",
+   "46328",
+   "16606",
+   "6469"
+  ],
+  "B": [
+   "1863",
+   "33472",
+   "59400",
+   "22871",
+   "75745",
+   "40938",
+   "41475",
+   "22254",
+   "10399",
+   "39298",
+   "66899",
+   "37372",
+   "70889"
+  ]
+ },
+ "need": {
+  "reserve": 40,
+  "A": 60,
+  "B": 60
+ },
+ "runs": {
+  "as written": {
+   "reserve": {
+    "books": 4,
+    "passages_by_book": {
+     "13911": 0,
+     "27240": 0,
+     "45631": 0,
+     "43959": 0
+    },
+    "total": 0,
+    "need": 40,
+    "short": true,
+    "rejections": {
+     "paragraph": 340,
+     "first line exactly W": 570,
+     "five lines and a reply": 1287,
+     "routine break point": 579,
+     "no digit": 36,
+     "stand-in words (routine)": 28,
+     "no-copy": 748,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "A": {
+    "books": 13,
+    "passages_by_book": {
+     "16797": 0,
+     "10112": 0,
+     "19814": 0,
+     "70180": 0,
+     "76216": 0,
+     "39911": 0,
+     "49881": 0,
+     "69750": 0,
+     "5416": 0,
+     "13235": 0,
+     "46328": 0,
+     "16606": 0,
+     "6469": 0
+    },
+    "total": 0,
+    "need": 60,
+    "short": true,
+    "rejections": {
+     "paragraph": 1529,
+     "first line exactly W": 1837,
+     "five lines and a reply": 2979,
+     "routine break point": 1704,
+     "no digit": 210,
+     "stand-in words (routine)": 90,
+     "no-copy": 2080,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "B": {
+    "books": 13,
+    "passages_by_book": {
+     "1863": 0,
+     "33472": 0,
+     "59400": 0,
+     "22871": 0,
+     "75745": 0,
+     "40938": 0,
+     "41475": 0,
+     "22254": 0,
+     "10399": 0,
+     "39298": 0,
+     "66899": 0,
+     "37372": 0,
+     "70889": 0
+    },
+    "total": 0,
+    "need": 60,
+    "short": true,
+    "rejections": {
+     "paragraph": 2394,
+     "first line exactly W": 1922,
+     "five lines and a reply": 3514,
+     "routine break point": 1917,
+     "no digit": 211,
+     "stand-in words (routine)": 115,
+     "no-copy": 2250,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   }
+  },
+  "proposed rewording": {
+   "reserve": {
+    "books": 4,
+    "passages_by_book": {
+     "13911": 10,
+     "27240": 10,
+     "45631": 10,
+     "43959": 10
+    },
+    "total": 40,
+    "need": 40,
+    "short": false,
+    "rejections": {
+     "paragraph": 31,
+     "first line exactly W": 58,
+     "five lines and a reply": 144,
+     "routine break point": 65,
+     "no digit": 7,
+     "stand-in words (routine)": 3,
+     "no-copy": 40,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "A": {
+    "books": 13,
+    "passages_by_book": {
+     "16797": 10,
+     "10112": 10,
+     "19814": 10,
+     "70180": 10,
+     "76216": 10,
+     "39911": 10,
+     "49881": 10,
+     "69750": 10,
+     "5416": 10,
+     "13235": 10,
+     "46328": 10,
+     "16606": 10,
+     "6469": 10
+    },
+    "total": 130,
+    "need": 60,
+    "short": false,
+    "rejections": {
+     "paragraph": 322,
+     "first line exactly W": 352,
+     "five lines and a reply": 509,
+     "routine break point": 241,
+     "no digit": 38,
+     "stand-in words (routine)": 11,
+     "no-copy": 150,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   },
+   "B": {
+    "books": 13,
+    "passages_by_book": {
+     "1863": 10,
+     "33472": 10,
+     "59400": 10,
+     "22871": 10,
+     "75745": 10,
+     "40938": 10,
+     "41475": 10,
+     "22254": 10,
+     "10399": 10,
+     "39298": 10,
+     "66899": 10,
+     "37372": 10,
+     "70889": 10
+    },
+    "total": 130,
+    "need": 60,
+    "short": false,
+    "rejections": {
+     "paragraph": 318,
+     "first line exactly W": 225,
+     "five lines and a reply": 322,
+     "routine break point": 205,
+     "no digit": 29,
+     "stand-in words (routine)": 13,
+     "no-copy": 104,
+     "distinct first tokens": 0,
+     "separator and reply boundary": 0
+    }
+   }
+  }
+ }
+}

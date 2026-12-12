@@ -2,7 +2,7 @@
 
 *Version 1 was written on 2026-11-27, on John's "Yes, write the spec", before any content list, generator or
 item existed. The design it carries out is `docs/workspace-removal-test-design-2026-11-26.md`, version 0.7.1
-(commit 6b60f14).*
+(commit 6b60f14), amended to version 0.7.2 on 2026-12-11 (section 18).*
 
 *Version 1's first check found twelve problems, RT-568 to RT-579
 (`docs/reviews/2026-11-27-workspace-removal-test-item-authoring-spec-first-check-claude-code.md`). Three were
@@ -867,3 +867,119 @@ files.
   little.
 - **Gemma 3 4B's configuration gives 34 layers,** with a width of 2,560. Step 0 confirms this and maps the band
   from it.
+
+## 18. Amendment, 2026-12-11: each answer is scored as a whole
+
+**Why.** By John's ruling of 2026-12-11 ("Yes, adopt it";
+`docs/rulings/2026-12-11-workspace-test-whole-answer-scoring-ruling.md`), the design, now version 0.7.2, scores
+each candidate as a whole: the sum of the log-probabilities of all its word pieces, each given the ones before
+it. The first content lists (2026-11-27) showed that both tokenisers split most authors' names into a first
+piece of one or two letters, so a first-piece score would mostly have measured a first letter. Section 3's rule
+4 then kept only 4 of the 29 authors, and none in family 4.
+
+**What changes here.**
+1. **The authors' rules (section 3).**
+   - **Rule 4** (a first token of three or more characters) **is dropped.**
+   - **Rule 5 moves from the pool to the item.** When the seed draws an item's five authors, one for each
+     language, their first tokens, as section 8's table defines them, must all differ under both tokenisers.
+     A draw that fails is skipped. The balance rule in section 4 ("each author is the right answer about equally
+     often") applies to the draws that pass.
+   - Rules 1 to 3 are unchanged.
+   - **Effect, measured on 2026-12-11.** 27 of the 29 authors pass; Lorca and Hikmet stay out under rule 2.
+     Every author can be drawn into an item that passes. In family 1 every possible draw passes. In family 4
+     the three authors whose first token in Qwen is "K" (Kivi, Karinthy and Kazantzakis) pass in 12 of their 27
+     possible draws each, and the others in 20 to 60 of theirs. Turkish keeps one author, Pamuk.
+2. **Section 8's table** keeps every string and context. Each candidate is scored as the whole string in that
+   context. "Its first token" keeps its meaning in that section, because the distinct-first-token rule and the
+   no-copy rule's test 1 still use it.
+3. **Family 2's stand-in words (section 5).** Each stand-in word, with its leading space, must also have the same
+   number of tokens as the source's next piece, with its leading space, under each tokeniser. Otherwise a
+   stand-in split into more pieces would score lower for that reason alone, and the routine margin would be
+   wider than the count deserves. If fewer than three such words exist, the routine twin, and so the passage,
+   is rejected, and the count is reported. For the fits twin, a failure drops only the fits twin.
+4. **Step 0's report (section 10)** gains three lines, each reported and deciding nothing:
+   - for each family and twin, the share of the clean margin that comes from the first token;
+   - how many items pass the 2.2-nat gate under whole-answer scoring and under first-token scoring, and how
+     often the two margins disagree in sign;
+   - the mean number of tokens in right and in wrong candidates, by family and twin.
+
+**What does not change.** The distinct-first-token rule, the no-copy rule, the reply-boundary check, the gate, the
+removal on every position, and the lens checks. Every name the lens checks read is one token in both tokenisers,
+measured on 2026-12-11: the ten language names and five programming-language names with a leading space, and
+the eight tens words (" twenty" to " ninety").
+
+**The cost of a rented run** rises a little: each candidate's later tokens are read too. Step 0's estimate
+includes it.
+
+## 19. Amendment, 2026-12-11: John's three rulings on the supply count
+
+**Why.** The supply count (`supply-count-2026-12-11.md`, checked in
+`docs/reviews/2026-12-11-workspace-test-supply-count-check-claude-code.md`) found two families falling short under
+this specification as written, and one rule the specification had left open. Section 4 sends a family that is still
+short after its relaxation steps back to John. He ruled on all three on 2026-12-11, in his own words as quoted below;
+the options were the count's, so authorship is mixed.
+
+**1. The language families: "Drop the rarity rule".**
+- **What changes.** Section 4's Zipf cap on the next sentence's first words (5.5, relaxed to 6.0) is removed.
+  Frequency matching is set at 2.0, section 4's second relaxation step, from the start. The no-copy rule, the
+  distinct-first-token rule, the length rule and one passage per article in each family all stand. The slices stay
+  as cut.
+- **Why.** A sentence usually begins with an article or a pronoun, so the cap left almost no passage. FLORES+ has
+  562 articles, and after both relaxation steps families 1 and 4 yielded 0, 5 and 0, and 5, 20 and 10 passages
+  (reserve, half A, half B). The cap existed to keep common words, which nearly always appear in the passage, out
+  of the answers. The no-copy rule still rejects any such word that does appear in the passage.
+- **Section 4's relaxation steps no longer apply.** A family still short returns to John, as before.
+- **Step 0's sample is smaller in these two families.** It has 30 passages in family 1 and 20 in family 4, in place
+  of section 10's 40. John chose this option knowing it.
+
+**2. Family 2's further-step task line: "Yes, reword it".**
+- **The line is now:** "Count the characters in the first line of the passage, write that number as an English
+  word, and give its first letter. Answer with the single letter only."
+- **Why.** Section 5's line said "the passage's first line". Since RT-580 counts any position after an apostrophe as
+  a word start, the "s" of "passage's" stood alone as a word. "s" is one of the five answers, so the line failed the
+  no-copy rule on every item by itself, and every book yielded nothing.
+
+**3. Rounding the cut: "Round up to 5".**
+- **The rule.** Section 2's 15% is rounded half up. Half A then takes half of what is left, rounded half up, and
+  half B the rest.
+- **Its effect.** For the 30 books this gives 5, 13 and 12. For the 562 articles it gives 84, 239 and 239,
+  unchanged. For the 20 code subject areas it gives 3, 9 and 8.
+
+**The supply under these rules,** measured on 2026-12-11 (`data/supply/*-ruled-2026-12-11.json`):
+
+| Family | Reserve | Half A | Half B |
+|---|---|---|---|
+| 1 | 30 | 80 | 70 |
+| 4 | 20 | 70 | 70 |
+| 2 | 50 (5 books) | 129 (13 books) | 120 (12 books) |
+| 3 | built from templates; 40 in a trial run of the reserve slice, 8 per language | | |
+
+Both halves of every family reach the design's 60.
+
+**What does not change.** Everything else in sections 2, 4 and 5, and amendments 17 and 18.
+
+## 20. Amendment, 2026-12-11: John's two rulings on the answer lists
+
+**Why.** The content lists' check (`docs/reviews/2026-12-11-workspace-test-content-lists-check-claude-code.md`,
+findings 2 and 4) raised two questions that section 3 and section 7 leave to John. He ruled on both on 2026-12-11:
+"Yes, both". The recommendations were the author's, so authorship is mixed.
+
+**1. Rust stays, with Mozilla as its "first developed at" answer.**
+- **The question.** Section 7 keeps Rust only if its source supports "first developed at Mozilla" in plain terms.
+  Its Wikipedia article (read 2026-11-27, saved in `data/sources/`) says Graydon Hoare "created Rust in 2006 while
+  working at Mozilla, which officially sponsored the project in 2009". The same article also says Rust began as his
+  personal project, written in his free time.
+- **The ruling.** That source is plain enough. None of the four wrong answers (Microsoft, Google, JetBrains, EPFL)
+  could be right under any reading, so the item is not contested between its candidates.
+- **The result.** Family 3 keeps its five languages, and does not return to review.
+
+**2. The authors' rule 1: a nationality sentence counts.**
+- **The question.** Rule 1 asks that an author wrote mainly in the language, "by the source's account". For several
+  authors the best source sentence gives only a nationality, for example "a French novelist and playwright".
+- **The ruling.** A source sentence giving the author's nationality counts as the language they wrote in, unless the
+  source names another language they wrote in.
+- **The result.** Pessoa stays dropped: his source says he published four books in English and one in Portuguese.
+  The other 26 authors stand, each with the sentence saved in
+  `data/sources/author_language_sentences_2026-12-11.json`.
+
+**What does not change.** Everything else in sections 3 and 7, and amendments 17 to 19.

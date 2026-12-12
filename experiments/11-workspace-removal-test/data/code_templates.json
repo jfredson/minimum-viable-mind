@@ -1,0 +1,1107 @@
+{
+ "written": "2026-12-11",
+ "note": "Family 3's template content (item authoring spec, section 7), written by the author. Kotlin and Scala 3 get no import lines: every standard import path in those languages begins with kotlin., java. or scala., which section 7 forbids, and section 7 allows at most two, so none is a valid number. On 2026-12-11 the orchard's field \"yield\" was renamed \"harvest\": \"yield\" is a reserved word in Rust, so every Rust snippet with that field failed to parse.",
+ "subjects": [
+  {
+   "subject": "inventory",
+   "constants": [
+    {
+     "words": "max items",
+     "value": 500
+    },
+    {
+     "words": "store name",
+     "value": "North Hall"
+    },
+    {
+     "words": "restock level",
+     "value": 40
+    },
+    {
+     "words": "shelf label",
+     "value": "Aisle Nine"
+    }
+   ],
+   "types": [
+    {
+     "words": "item",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "count",
+       "kind": "whole"
+      },
+      {
+       "words": "price",
+       "kind": "decimal"
+      }
+     ]
+    },
+    {
+     "words": "shelf",
+     "fields": [
+      {
+       "words": "code",
+       "kind": "text"
+      },
+      {
+       "words": "rows",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "weather",
+   "constants": [
+    {
+     "words": "max readings",
+     "value": 288
+    },
+    {
+     "words": "station name",
+     "value": "Hill Top"
+    },
+    {
+     "words": "rain limit",
+     "value": 75
+    },
+    {
+     "words": "unit label",
+     "value": "Celsius"
+    }
+   ],
+   "types": [
+    {
+     "words": "reading",
+     "fields": [
+      {
+       "words": "hour",
+       "kind": "whole"
+      },
+      {
+       "words": "temperature",
+       "kind": "decimal"
+      },
+      {
+       "words": "windy",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "station",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "height",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "library",
+   "constants": [
+    {
+     "words": "loan days",
+     "value": 21
+    },
+    {
+     "words": "branch name",
+     "value": "Old Mill"
+    },
+    {
+     "words": "max holds",
+     "value": 6
+    },
+    {
+     "words": "desk label",
+     "value": "Returns"
+    }
+   ],
+   "types": [
+    {
+     "words": "book",
+     "fields": [
+      {
+       "words": "title",
+       "kind": "text"
+      },
+      {
+       "words": "pages",
+       "kind": "whole"
+      },
+      {
+       "words": "borrowed",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "member",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "loans",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "garden",
+   "constants": [
+    {
+     "words": "bed count",
+     "value": 12
+    },
+    {
+     "words": "plot name",
+     "value": "East Corner"
+    },
+    {
+     "words": "water days",
+     "value": 3
+    },
+    {
+     "words": "soil label",
+     "value": "Loam"
+    }
+   ],
+   "types": [
+    {
+     "words": "plant",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "height",
+       "kind": "decimal"
+      },
+      {
+       "words": "watered",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "bed",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "sunny",
+       "kind": "flag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "bakery",
+   "constants": [
+    {
+     "words": "oven heat",
+     "value": 220
+    },
+    {
+     "words": "shop name",
+     "value": "Corner Loaf"
+    },
+    {
+     "words": "batch size",
+     "value": 48
+    },
+    {
+     "words": "tray label",
+     "value": "Morning"
+    }
+   ],
+   "types": [
+    {
+     "words": "loaf",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "weight",
+       "kind": "decimal"
+      },
+      {
+       "words": "sliced",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "order",
+     "fields": [
+      {
+       "words": "customer",
+       "kind": "text"
+      },
+      {
+       "words": "loaves",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "transit",
+   "constants": [
+    {
+     "words": "stop count",
+     "value": 34
+    },
+    {
+     "words": "line name",
+     "value": "Blue Line"
+    },
+    {
+     "words": "wait minutes",
+     "value": 8
+    },
+    {
+     "words": "depot label",
+     "value": "West Yard"
+    }
+   ],
+   "types": [
+    {
+     "words": "stop",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "minutes",
+       "kind": "whole"
+      },
+      {
+       "words": "sheltered",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "bus",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "seats",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "clinic",
+   "constants": [
+    {
+     "words": "room count",
+     "value": 9
+    },
+    {
+     "words": "ward name",
+     "value": "Maple Wing"
+    },
+    {
+     "words": "visit minutes",
+     "value": 15
+    },
+    {
+     "words": "desk label",
+     "value": "Reception"
+    }
+   ],
+   "types": [
+    {
+     "words": "patient",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "age",
+       "kind": "whole"
+      },
+      {
+       "words": "seen",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "visit",
+     "fields": [
+      {
+       "words": "room",
+       "kind": "whole"
+      },
+      {
+       "words": "minutes",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "orchard",
+   "constants": [
+    {
+     "words": "tree count",
+     "value": 140
+    },
+    {
+     "words": "farm name",
+     "value": "Red Hill"
+    },
+    {
+     "words": "pick days",
+     "value": 10
+    },
+    {
+     "words": "crate label",
+     "value": "Early"
+    }
+   ],
+   "types": [
+    {
+     "words": "tree",
+     "fields": [
+      {
+       "words": "row",
+       "kind": "whole"
+      },
+      {
+       "words": "harvest",
+       "kind": "decimal"
+      },
+      {
+       "words": "pruned",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "crate",
+     "fields": [
+      {
+       "words": "variety",
+       "kind": "text"
+      },
+      {
+       "words": "weight",
+       "kind": "decimal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "museum",
+   "constants": [
+    {
+     "words": "hall count",
+     "value": 7
+    },
+    {
+     "words": "museum name",
+     "value": "River House"
+    },
+    {
+     "words": "open hour",
+     "value": 9
+    },
+    {
+     "words": "guide label",
+     "value": "Tour A"
+    }
+   ],
+   "types": [
+    {
+     "words": "exhibit",
+     "fields": [
+      {
+       "words": "title",
+       "kind": "text"
+      },
+      {
+       "words": "year",
+       "kind": "whole"
+      },
+      {
+       "words": "lent",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "hall",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "rooms",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "kitchen",
+   "constants": [
+    {
+     "words": "burner count",
+     "value": 6
+    },
+    {
+     "words": "kitchen name",
+     "value": "Back Room"
+    },
+    {
+     "words": "prep minutes",
+     "value": 25
+    },
+    {
+     "words": "menu label",
+     "value": "Supper"
+    }
+   ],
+   "types": [
+    {
+     "words": "dish",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "servings",
+       "kind": "whole"
+      },
+      {
+       "words": "spicy",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "pantry",
+     "fields": [
+      {
+       "words": "item",
+       "kind": "text"
+      },
+      {
+       "words": "jars",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "harbour",
+   "constants": [
+    {
+     "words": "berth count",
+     "value": 18
+    },
+    {
+     "words": "harbour name",
+     "value": "Gull Bay"
+    },
+    {
+     "words": "tide limit",
+     "value": 4
+    },
+    {
+     "words": "dock label",
+     "value": "South Pier"
+    }
+   ],
+   "types": [
+    {
+     "words": "boat",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "length",
+       "kind": "decimal"
+      },
+      {
+       "words": "moored",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "berth",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "depth",
+       "kind": "decimal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "school",
+   "constants": [
+    {
+     "words": "class size",
+     "value": 28
+    },
+    {
+     "words": "school name",
+     "value": "Elm Street"
+    },
+    {
+     "words": "term weeks",
+     "value": 12
+    },
+    {
+     "words": "hall label",
+     "value": "Main Hall"
+    }
+   ],
+   "types": [
+    {
+     "words": "pupil",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "year",
+       "kind": "whole"
+      },
+      {
+       "words": "present",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "lesson",
+     "fields": [
+      {
+       "words": "subject",
+       "kind": "text"
+      },
+      {
+       "words": "minutes",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "cinema",
+   "constants": [
+    {
+     "words": "screen count",
+     "value": 5
+    },
+    {
+     "words": "cinema name",
+     "value": "Lantern"
+    },
+    {
+     "words": "seat rows",
+     "value": 14
+    },
+    {
+     "words": "show label",
+     "value": "Matinee"
+    }
+   ],
+   "types": [
+    {
+     "words": "film",
+     "fields": [
+      {
+       "words": "title",
+       "kind": "text"
+      },
+      {
+       "words": "minutes",
+       "kind": "whole"
+      },
+      {
+       "words": "subtitled",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "ticket",
+     "fields": [
+      {
+       "words": "seat",
+       "kind": "text"
+      },
+      {
+       "words": "price",
+       "kind": "decimal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "farm",
+   "constants": [
+    {
+     "words": "field count",
+     "value": 22
+    },
+    {
+     "words": "farm name",
+     "value": "Low Meadow"
+    },
+    {
+     "words": "herd size",
+     "value": 60
+    },
+    {
+     "words": "barn label",
+     "value": "North Barn"
+    }
+   ],
+   "types": [
+    {
+     "words": "field",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "acres",
+       "kind": "decimal"
+      },
+      {
+       "words": "planted",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "animal",
+     "fields": [
+      {
+       "words": "tag",
+       "kind": "text"
+      },
+      {
+       "words": "age",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "hotel",
+   "constants": [
+    {
+     "words": "room count",
+     "value": 80
+    },
+    {
+     "words": "hotel name",
+     "value": "Harbour View"
+    },
+    {
+     "words": "checkout hour",
+     "value": 11
+    },
+    {
+     "words": "floor label",
+     "value": "Upper"
+    }
+   ],
+   "types": [
+    {
+     "words": "room",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "beds",
+       "kind": "whole"
+      },
+      {
+       "words": "booked",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "guest",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "nights",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "observatory",
+   "constants": [
+    {
+     "words": "dome count",
+     "value": 2
+    },
+    {
+     "words": "site name",
+     "value": "Stone Ridge"
+    },
+    {
+     "words": "exposure seconds",
+     "value": 30
+    },
+    {
+     "words": "chart label",
+     "value": "Northern"
+    }
+   ],
+   "types": [
+    {
+     "words": "star",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "brightness",
+       "kind": "decimal"
+      },
+      {
+       "words": "visible",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "night",
+     "fields": [
+      {
+       "words": "date",
+       "kind": "text"
+      },
+      {
+       "words": "clear",
+       "kind": "flag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "gallery",
+   "constants": [
+    {
+     "words": "wall count",
+     "value": 16
+    },
+    {
+     "words": "gallery name",
+     "value": "Long Room"
+    },
+    {
+     "words": "max frames",
+     "value": 120
+    },
+    {
+     "words": "room label",
+     "value": "Prints"
+    }
+   ],
+   "types": [
+    {
+     "words": "painting",
+     "fields": [
+      {
+       "words": "title",
+       "kind": "text"
+      },
+      {
+       "words": "width",
+       "kind": "decimal"
+      },
+      {
+       "words": "framed",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "room",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "walls",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "market",
+   "constants": [
+    {
+     "words": "stall count",
+     "value": 45
+    },
+    {
+     "words": "market name",
+     "value": "Square"
+    },
+    {
+     "words": "open hour",
+     "value": 7
+    },
+    {
+     "words": "row label",
+     "value": "Produce"
+    }
+   ],
+   "types": [
+    {
+     "words": "stall",
+     "fields": [
+      {
+       "words": "owner",
+       "kind": "text"
+      },
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "covered",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "sale",
+     "fields": [
+      {
+       "words": "item",
+       "kind": "text"
+      },
+      {
+       "words": "price",
+       "kind": "decimal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "brewery",
+   "constants": [
+    {
+     "words": "tank count",
+     "value": 8
+    },
+    {
+     "words": "brewery name",
+     "value": "Mill Lane"
+    },
+    {
+     "words": "rest days",
+     "value": 14
+    },
+    {
+     "words": "cask label",
+     "value": "Bitter"
+    }
+   ],
+   "types": [
+    {
+     "words": "tank",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "litres",
+       "kind": "decimal"
+      },
+      {
+       "words": "sealed",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "batch",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "casks",
+       "kind": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "railway",
+   "constants": [
+    {
+     "words": "platform count",
+     "value": 4
+    },
+    {
+     "words": "station name",
+     "value": "Kings Cross Road"
+    },
+    {
+     "words": "train cars",
+     "value": 9
+    },
+    {
+     "words": "board label",
+     "value": "Departures"
+    }
+   ],
+   "types": [
+    {
+     "words": "train",
+     "fields": [
+      {
+       "words": "number",
+       "kind": "whole"
+      },
+      {
+       "words": "cars",
+       "kind": "whole"
+      },
+      {
+       "words": "late",
+       "kind": "flag"
+      }
+     ]
+    },
+    {
+     "words": "platform",
+     "fields": [
+      {
+       "words": "name",
+       "kind": "text"
+      },
+      {
+       "words": "length",
+       "kind": "decimal"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "The helpers below read the table and add up the totals.",
+  "The next part works out the totals for each row.",
+  "The code below checks each entry and counts the matches.",
+  "What follows sorts the list and keeps the largest values.",
+  "The routine below walks through the records one at a time.",
+  "The next lines turn the raw numbers into a short summary.",
+  "Below, each record is checked against the limits set above.",
+  "The part that follows builds a report from these values.",
+  "The steps below find the smallest and the largest entries.",
+  "The next section adds the new entries to the running list.",
+  "What comes next filters out the records that are not needed.",
+  "The lines below compare each value with the one before it.",
+  "The next helper averages the readings over the whole week.",
+  "The code that follows groups the records by their first field.",
+  "Below is the part that writes the results to the screen.",
+  "The next piece checks that every name in the list is unique.",
+  "The steps that follow round each value to the nearest whole number.",
+  "The lines below count how many records passed the check.",
+  "What follows picks out the entries that changed since yesterday.",
+  "The helper below joins the two lists into one longer list."
+ ],
+ "imports": {
+  "TypeScript": [
+   "import { readFileSync } from \"fs\";",
+   "import { join } from \"path\";",
+   "import { EventEmitter } from \"events\";"
+  ],
+  "Go": [
+   "import \"strings\"",
+   "import \"sort\"",
+   "import \"time\""
+  ],
+  "Rust": [
+   "use std::collections::HashMap;",
+   "use std::fmt;",
+   "use std::io;"
+  ],
+  "Kotlin": [],
+  "Scala": []
+ }
+}

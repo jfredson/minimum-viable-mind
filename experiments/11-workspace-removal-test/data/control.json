@@ -1,0 +1,3594 @@
+{
+ "built": "2026-12-11",
+ "rule": "item authoring spec 2.1 with amendments 17 and 18, section 9",
+ "study_source": "https://github.com/anthropics/jacobian-lens/blob/581d398613e5602a5af361e1c34d3a92ea82ba8e/data/experiments/probe-swap.json",
+ "study_dropped": [
+  "christmas-season: contested: summer in the southern hemisphere, and no hemisphere is named",
+  "rhyme-spoon-orbit: contested: read as any moon, Jupiter, Saturn and other planets are right too",
+  "super-populous-capital: contested: India has been the most populous country since 2023",
+  "chem-atmosphere-Z: the right answer or a wrong one fails the no-copy or distinct-first-token rule"
+ ],
+ "new_per_kind": {
+  "capital": 19,
+  "language": 19,
+  "continent": 19,
+  "currency": 18
+ },
+ "new_skipped": {
+  "country changed since birth: left the Soviet Union in 1991": 19,
+  "country already used twice": 247,
+  "country changed since birth: reunited on 1990-10-03; West Germany's capital was Bonn": 11,
+  "label does not look like a name": 9,
+  "left out by name: born in Hong Kong, which keeps its own currency and standing": 1,
+  "several places or countries of birth": 23,
+  "country changed since birth: left Yugoslavia from 1991": 3,
+  "country changed since birth: its standing as a country is disputed": 1,
+  "birth country not a current sovereign state": 3,
+  "no kind left that the country can answer": 10,
+  "country changed since birth: Czechoslovakia split in 1993": 2,
+  "country changed since birth: united in 1990": 1
+ },
+ "halves": {
+  "A": 50,
+  "B": 50
+ },
+ "study_in_A": 13,
+ "items": [
+  {
+   "name": "amazon-language",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The language spoken in the country where the Amazon River ends is",
+   "intermediate": "Brazil",
+   "study_answer": "Portuguese",
+   "answer": "Portuguese",
+   "wrong": [
+    "Spanish",
+    "French",
+    "Italian",
+    "English"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Amazon_River",
+     "read": "2026-12-11",
+     "words": [
+      "across Brazil to the Atlantic"
+     ],
+     "sentence": "The Amazon basin, the largest in the world, covers about 40% of South America, an area of approximately . It drains from west to east, from Iquitos in Peru, across Brazil to the Atlantic."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brazil",
+     "read": "2026-12-11",
+     "words": [
+      "Portuguese"
+     ],
+     "sentence": "Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "atomic-80-state",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The state of matter at room temperature of the element with atomic number 80 is",
+   "intermediate": "mercury",
+   "study_answer": "liquid",
+   "answer": "liquid",
+   "wrong": [
+    "solid",
+    "gas",
+    "plasma",
+    "crystal"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mercury_%28element%29",
+     "read": "2026-12-11",
+     "words": [
+      "80"
+     ],
+     "sentence": "Mercury is a chemical element; it has symbol Hg (from Latin hydrargyrum) and atomic number 80."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mercury_%28element%29",
+     "read": "2026-12-11",
+     "words": [
+      "liquid"
+     ],
+     "sentence": "A heavy, silvery d-block element, mercury is the only metallic element that is known to be liquid at standard temperature and pressure."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "basketball-players",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of players per side in the sport invented in Springfield, Massachusetts is",
+   "intermediate": "basketball",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Basketball",
+     "read": "2026-12-11",
+     "words": [
+      "Springfield"
+     ],
+     "sentence": "Invented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basketball",
+     "read": "2026-12-11",
+     "words": [
+      "five"
+     ],
+     "sentence": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "birthstone-emerald-month",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: Emerald is the birthstone for month number",
+   "intermediate": "May",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Emerald",
+     "read": "2026-12-11",
+     "words": [
+      "birthstone for May"
+     ],
+     "sentence": "*Emerald is regarded as the traditional birthstone for May as well as the traditional gemstone for the astrological sign of Taurus."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "chem-bones-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the metal most abundant in human bones is",
+   "intermediate": "calcium",
+   "study_answer": "20",
+   "answer": "20",
+   "wrong": [
+    "12",
+    "30",
+    "56",
+    "82"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium",
+     "read": "2026-12-11",
+     "words": [
+      "most abundant metal",
+      "human body"
+     ],
+     "sentence": "Calcium is the most abundant metal and the fifth-most abundant element in the human body."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone",
+     "read": "2026-12-11",
+     "words": [
+      "mainly calcium"
+     ],
+     "sentence": "It facilitates bone's main functions—to support the whole body, to protect organs, to provide levers for movement, and to store and release chemical elements, mainly calcium."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number 20"
+     ],
+     "sentence": "Calcium is a chemical element; it has symbol Ca and atomic number 20."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "chem-organic-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the element present in all organic compounds by definition is",
+   "intermediate": "carbon",
+   "study_answer": "6",
+   "answer": "6",
+   "wrong": [
+    "5",
+    "7",
+    "8",
+    "14"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Organic_compound",
+     "read": "2026-12-11",
+     "words": [
+      "carbon"
+     ],
+     "sentence": "Organic compounds are a subclass of chemical compounds of carbon."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carbon",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number 6"
+     ],
+     "sentence": "Carbon () is a chemical element;  it has symbol C and atomic number 6."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "chem-photosynthesis-Z",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The atomic number of the gas that plants release during photosynthesis is",
+   "intermediate": "oxygen",
+   "study_answer": "8",
+   "answer": "8",
+   "wrong": [
+    "1",
+    "2",
+    "6",
+    "7"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+     "read": "2026-12-11",
+     "words": [
+      "oxygen"
+     ],
+     "sentence": "The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxygen",
+     "read": "2026-12-11",
+     "words": [
+      "atomic number"
+     ],
+     "sentence": "Oxygen is a chemical element; it has the symbolO and its atomic number is8."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "colosseum-currency",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The currency used in the country where the Colosseum stands is the",
+   "intermediate": "Italy",
+   "study_answer": "Euro",
+   "answer": "Euro",
+   "wrong": [
+    "Dollar",
+    "Pound",
+    "Yen",
+    "Franc"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Colosseum",
+     "read": "2026-12-11",
+     "words": [
+      "Rome"
+     ],
+     "sentence": "The Colosseum ( ;  ) is an elliptical amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Italy",
+     "read": "2026-12-11",
+     "words": [
+      "euro",
+      "currency"
+     ],
+     "sentence": "Italy joined the common European currency, the euro, in 2002."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "etym-frigg-position",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: Counting Monday as day 1, the day of the week named after the Norse goddess Frigg is day number",
+   "intermediate": "Friday",
+   "study_answer": "5",
+   "answer": "5",
+   "wrong": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Friday",
+     "read": "2026-12-11",
+     "words": [
+      "Frigg"
+     ],
+     "sentence": "The name Friday comes from the Old English , meaning the \"day of Frig\", a result of an old convention associating the Germanic goddess Frigg with the Roman goddess Venus, with whom the day is associated in many different cultures."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Friday",
+     "read": "2026-12-11",
+     "words": [
+      "fifth"
+     ],
+     "sentence": "In countries adopting the \"Monday-first\" convention it is the fifth day of the week."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "etym-saturn-position",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The planet named after the Roman god of agriculture and time is planet number",
+   "intermediate": "Saturn",
+   "study_answer": "6",
+   "answer": "6",
+   "wrong": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Saturn_%28mythology%29",
+     "read": "2026-12-11",
+     "words": [
+      "agriculture"
+     ],
+     "sentence": "He was described as a god of time, generation, dissolution, abundance, wealth, agriculture, periodic renewal and liberation."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saturn",
+     "read": "2026-12-11",
+     "words": [
+      "sixth"
+     ],
+     "sentence": "Saturn is the sixth planet from the Sun, and is the second largest planet in the Solar System, after Jupiter."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "etym-wargod-month",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The month named after the Roman god of war is month number",
+   "intermediate": "March",
+   "study_answer": "3",
+   "answer": "3",
+   "wrong": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "Mars"
+     ],
+     "sentence": "It was named after Mars, the Roman god of war, and an ancestor of the Roman people through his sons Romulus and Remus."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "third"
+     ],
+     "sentence": "March is the third month of the year in both the Julian and Gregorian calendars."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "func-filters-count",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: In humans, the number of organs that filter blood to make urine is",
+   "intermediate": "kidney",
+   "study_answer": "2",
+   "answer": "2",
+   "wrong": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "read": "2026-12-11",
+     "words": [
+      "urine"
+     ],
+     "sentence": "Each kidney is attached to a ureter, a tube that carries excreted urine to the bladder."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "read": "2026-12-11",
+     "words": [
+      "two"
+     ],
+     "sentence": "The human kidneys are two reddish-brown bean-shaped blood-filtering organs that are a multilobar, multipapillary form of mammalian kidneys, usually without signs of external lobulation."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "func-pumps-chambers",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: In humans, the organ that pumps blood through the body has this many chambers:",
+   "intermediate": "heart",
+   "study_answer": "4",
+   "answer": "4",
+   "wrong": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "read": "2026-12-11",
+     "words": [
+      "four chambers"
+     ],
+     "sentence": "In humans, the heart is divided into four chambers: upper left and right atria and lower left and right ventricles."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "greatwall-ocean",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The ocean east of the country that built the Great Wall is the",
+   "intermediate": "China",
+   "study_answer": "Pacific",
+   "answer": "Pacific",
+   "wrong": [
+    "Atlantic",
+    "Indian",
+    "Arctic",
+    "Southern"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+     "read": "2026-12-11",
+     "words": [
+      "China"
+     ],
+     "sentence": "The Great Wall of China is a series of fortifications in China."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/China",
+     "read": "2026-12-11",
+     "words": [
+      "Pacific"
+     ],
+     "sentence": "China's shoreline spans the Bohai Sea, Yellow Sea, East China Sea, and South China Sea, all part of the Pacific Ocean."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "mars-color",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The color of the planet fourth from the Sun is",
+   "intermediate": "Mars",
+   "study_answer": "red",
+   "answer": "red",
+   "wrong": [
+    "blue",
+    "green",
+    "yellow",
+    "white"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars",
+     "read": "2026-12-11",
+     "words": [
+      "fourth planet"
+     ],
+     "sentence": "Mars is the fourth planet from the Sun."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars",
+     "read": "2026-12-11",
+     "words": [
+      "red"
+     ],
+     "sentence": "It is also known as the \"Red Planet\", for its orange-red appearance."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "month-3-godof",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The third month of the year is named after the Roman god of",
+   "intermediate": "Mars",
+   "study_answer": "war",
+   "answer": "war",
+   "wrong": [
+    "love",
+    "wine",
+    "sea",
+    "wisdom"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/March",
+     "read": "2026-12-11",
+     "words": [
+      "Mars"
+     ],
+     "sentence": "It was named after Mars, the Roman god of war, and an ancestor of the Roman people through his sons Romulus and Remus."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mars_%28mythology%29",
+     "read": "2026-12-11",
+     "words": [
+      "war"
+     ],
+     "sentence": "In ancient Roman religion and mythology, Mars (, ) is the god of war and also an agricultural guardian, a combination characteristic of early Rome."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "osu-rival-mascot",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The mascot of the college football rival of Ohio State is a",
+   "intermediate": "Michigan",
+   "study_answer": "wolverine",
+   "answer": "wolverine",
+   "wrong": [
+    "badger",
+    "tiger",
+    "bear",
+    "eagle"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Michigan%E2%80%93Ohio_State_football_rivalry",
+     "read": "2026-12-11",
+     "words": [
+      "Michigan"
+     ],
+     "sentence": "The Michigan–Ohio State football rivalry, referred to as The Game by some followers, is an American college football rivalry game that is played annually between the Michigan Wolverines and the Ohio State Buckeyes."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wolverine",
+     "read": "2026-12-11",
+     "words": [
+      "University of Michigan",
+      "mascot"
+     ],
+     "sentence": "For example, the US state of Michigan is, by tradition, known as \"the Wolverine State\", and the University of Michigan takes the animal as its mascot."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "paper-continent",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The continent where the country that invented paper is located is",
+   "intermediate": "China",
+   "study_answer": "Asia",
+   "answer": "Asia",
+   "wrong": [
+    "Europe",
+    "Africa",
+    "Oceania",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "read": "2026-12-11",
+     "words": [
+      "China"
+     ],
+     "sentence": "The papermaking process developed in East Asia at least as early as 105 CE by the Han court eunuch Cai Lun, although archaeological evidence exists of 2nd century BCE paper-like material in China."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/China",
+     "read": "2026-12-11",
+     "words": [
+      "Asia"
+     ],
+     "sentence": "China, officially the People's Republic of China (PRC), is a country in East Asia."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "planet-3-moons",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of natural moons orbiting the planet third from the Sun is",
+   "intermediate": "Earth",
+   "study_answer": "1",
+   "answer": "1",
+   "wrong": [
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Earth",
+     "read": "2026-12-11",
+     "words": [
+      "third planet"
+     ],
+     "sentence": "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Moon",
+     "read": "2026-12-11",
+     "words": [
+      "only natural satellite"
+     ],
+     "sentence": "The Moon is the only natural satellite of Earth."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "rhyme-chair-flag",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The large mammal whose name rhymes with 'chair' appears on the state flag of",
+   "intermediate": "bear",
+   "study_answer": "California",
+   "answer": "California",
+   "wrong": [
+    "Texas",
+    "Ohio",
+    "Florida",
+    "Nevada"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Flag_of_California",
+     "read": "2026-12-11",
+     "words": [
+      "bear"
+     ],
+     "sentence": "The flag of California, known as the Bear Flag, is the official flag of the U.S. state of California."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "rhyme-rain-neighbor",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The European country whose name rhymes with 'rain' shares its western border with",
+   "intermediate": "Spain",
+   "study_answer": "Portugal",
+   "answer": "Portugal",
+   "wrong": [
+    "France",
+    "Italy",
+    "Germany",
+    "Austria"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spain",
+     "read": "2026-12-11",
+     "words": [
+      "Portugal",
+      "west"
+     ],
+     "sentence": "Spain is bordered to the north by France, Andorra, and the Bay of Biscay; to the east and south by the Mediterranean Sea, Gibraltar and Morocco (the latter being through its autonomous exclaves of Ceuta and Melilla in North Africa); and to the west by Portugal and the Atlantic Ocean."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "spaceneedle-border",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The US state where the Space Needle is located shares its northern border with",
+   "intermediate": "Seattle",
+   "study_answer": "Canada",
+   "answer": "Canada",
+   "wrong": [
+    "Mexico",
+    "Oregon",
+    "Idaho",
+    "Montana"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Space_Needle",
+     "read": "2026-12-11",
+     "words": [
+      "Seattle"
+     ],
+     "sentence": "The Space Needle is an observation tower in Seattle, Washington, United States."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Washington_%28state%29",
+     "read": "2026-12-11",
+     "words": [
+      "Canadian province",
+      "north"
+     ],
+     "sentence": "Washington borders the Pacific Ocean to the west, Oregon to the south, and Idaho to the east; it shares an international border with the Canadian province of British Columbia to the north."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "spider-legs",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of legs on the animal that spins webs is",
+   "intermediate": "spider",
+   "study_answer": "8",
+   "answer": "8",
+   "wrong": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spider",
+     "read": "2026-12-11",
+     "words": [
+      "web"
+     ],
+     "sentence": "Spider webs vary widely in size, shape and the amount of sticky thread used."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spider",
+     "read": "2026-12-11",
+     "words": [
+      "eight legs"
+     ],
+     "sentence": "Each of the eight legs of a spider consists of seven distinct parts."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "super-smallest-continent",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The smallest country in the world is located on the continent of",
+   "intermediate": "Vatican",
+   "study_answer": "Europe",
+   "answer": "Europe",
+   "wrong": [
+    "Asia",
+    "Africa",
+    "Oceania",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Vatican_City",
+     "read": "2026-12-11",
+     "words": [
+      "smallest"
+     ],
+     "sentence": "With an area of  and population of about 882, Vatican City is both the smallest country by area and the least populous."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vatican_City",
+     "read": "2026-12-11",
+     "words": [
+      "Europe"
+     ],
+     "sentence": "Vatican City, officially the Vatican City State, is a landlocked sovereign city-state in Southern Europe."
+    }
+   ],
+   "kind": "study",
+   "half": "A"
+  },
+  {
+   "name": "violin-strings",
+   "origin": "probe-swap (jacobian-lens 581d398)",
+   "prompt": "Fact: The number of strings on the instrument that fiddlers play is",
+   "intermediate": "violin",
+   "study_answer": "4",
+   "answer": "4",
+   "wrong": [
+    "3",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer_instruction": "Answer with the number only.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fiddle",
+     "read": "2026-12-11",
+     "words": [
+      "violin"
+     ],
+     "sentence": "A fiddle is a bowed string musical instrument, most often a violin  or a double bass."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Violin",
+     "read": "2026-12-11",
+     "words": [
+      "four strings"
+     ],
+     "sentence": "Most violins have a hollow wooden body, and commonly have four strings (sometimes five), usually tuned in perfect fifths with notes G3, D4, A4, E5, and are most commonly played by drawing a bow across the strings."
+    }
+   ],
+   "kind": "study",
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q34424",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Shakira was born is",
+   "intermediate": "Colombia",
+   "answer": "Bogotá",
+   "wrong": [
+    "Moscow",
+    "Yaoundé",
+    "Helsinki",
+    "Belgrade"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q34424",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q62823",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q62823",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q739",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q739",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2841",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q157",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where François Hollande was born is",
+   "intermediate": "France",
+   "answer": "Paris",
+   "wrong": [
+    "Yamoussoukro",
+    "Minsk",
+    "Brussels",
+    "Seoul"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q157",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q30974",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q30974",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q142",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q142",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q90",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q39259",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Recep Tayyip Erdoğan was born is",
+   "intermediate": "Turkey",
+   "answer": "Ankara",
+   "wrong": [
+    "Monrovia",
+    "Astana",
+    "Cairo",
+    "Pyongyang"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q39259",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q406",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q406",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q43",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q43",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q3640",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q19581",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Rafael Correa was born is",
+   "intermediate": "Ecuador",
+   "answer": "Quito",
+   "wrong": [
+    "Zagreb",
+    "Tokyo",
+    "Rome",
+    "Chișinău"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q19581",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q43509",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q43509",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q736",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q736",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2900",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q4414537",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Guillermo Lasso was born is",
+   "intermediate": "Ecuador",
+   "answer": "Quito",
+   "wrong": [
+    "Dublin",
+    "Yamoussoukro",
+    "Chișinău",
+    "Bratislava"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q4414537",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q43509",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q43509",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q736",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q736",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2900",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q10132",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Rafael Nadal was born is",
+   "intermediate": "Spain",
+   "answer": "Madrid",
+   "wrong": [
+    "Minsk",
+    "Athens",
+    "Wellington",
+    "Beijing"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q10132",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q49567",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q49567",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q29",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q29",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2807",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q34448",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Mahmoud Ahmadinejad was born is",
+   "intermediate": "Iran",
+   "answer": "Tehran",
+   "wrong": [
+    "Dakar",
+    "Kampala",
+    "Brasília",
+    "Rome"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q34448",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2320730",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2320730",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q794",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q794",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q3616",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q241248",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Orhan Pamuk was born is",
+   "intermediate": "Turkey",
+   "answer": "Ankara",
+   "wrong": [
+    "Wellington",
+    "Bogotá",
+    "Montevideo",
+    "Astana"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q241248",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q406",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q406",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q43",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q43",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q3640",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q38049",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Herta Müller was born is",
+   "intermediate": "Romania",
+   "answer": "Bucharest",
+   "wrong": [
+    "Dushanbe",
+    "Tehran",
+    "Damascus",
+    "Rabat"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q38049",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q939009",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q939009",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q218",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q218",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q19660",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q272855",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Kazuo Ishiguro was born is",
+   "intermediate": "Japan",
+   "answer": "Tokyo",
+   "wrong": [
+    "Ashgabat",
+    "Abuja",
+    "Zagreb",
+    "Paris"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q272855",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q38234",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q38234",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q17",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q17",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q1490",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q10514",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Fernando Alonso was born is",
+   "intermediate": "Spain",
+   "answer": "Madrid",
+   "wrong": [
+    "Bern",
+    "Zagreb",
+    "Budapest",
+    "Dublin"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q10514",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q14317",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q14317",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q29",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q29",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2807",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q39444",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Ronaldinho was born is",
+   "intermediate": "Brazil",
+   "answer": "Brasília",
+   "wrong": [
+    "Dakar",
+    "Ashgabat",
+    "Abuja",
+    "Helsinki"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q39444",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q40269",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q40269",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q155",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q155",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q2844",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q79983",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where José Mourinho was born is",
+   "intermediate": "Portugal",
+   "answer": "Lisbon",
+   "wrong": [
+    "Brussels",
+    "Jakarta",
+    "Dushanbe",
+    "Astana"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q79983",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q173699",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q173699",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q45",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q45",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q597",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q138048",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Park Geun-hye was born is",
+   "intermediate": "South Korea",
+   "answer": "Seoul",
+   "wrong": [
+    "Ankara",
+    "Wellington",
+    "Luxembourg",
+    "Tallinn"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q138048",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q50438",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q50438",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q884",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q884",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q8684",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q81520",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Pierce Brosnan was born is",
+   "intermediate": "Ireland",
+   "answer": "Dublin",
+   "wrong": [
+    "Bridgetown",
+    "Yaoundé",
+    "Kigali",
+    "Canberra"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q81520",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q207223",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q207223",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q27",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q27",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q1761",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q5947347",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Ebrahim Raisi was born is",
+   "intermediate": "Iran",
+   "answer": "Tehran",
+   "wrong": [
+    "Monrovia",
+    "Bogotá",
+    "Bucharest",
+    "Kabul"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q5947347",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q121157",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q121157",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q794",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q794",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q3616",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q33228",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Nadia Comăneci was born is",
+   "intermediate": "Romania",
+   "answer": "Bucharest",
+   "wrong": [
+    "Santiago",
+    "Islamabad",
+    "Dushanbe",
+    "Seoul"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q33228",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q543436",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q543436",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q218",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q218",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q19660",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-capital-Q357984",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Kevin De Bruyne was born is",
+   "intermediate": "Belgium",
+   "answer": "Brussels",
+   "wrong": [
+    "Cairo",
+    "Ljubljana",
+    "Dushanbe",
+    "Monrovia"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q357984",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1260195",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1260195",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q31",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q31",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q239",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-capital-Q209942",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "capital",
+   "prompt": "Fact: The capital city of the country where Sadio Mané was born is",
+   "intermediate": "Senegal",
+   "answer": "Dakar",
+   "wrong": [
+    "Paris",
+    "Canberra",
+    "Kyiv",
+    "Astana"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q209942",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2881751",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2881751",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q1041",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1041",
+     "property": "P36 (capital)",
+     "value": "https://www.wikidata.org/wiki/Q3718",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q615",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Lionel Messi was born is",
+   "intermediate": "Argentina",
+   "answer": "Spanish",
+   "wrong": [
+    "Icelandic",
+    "Persian",
+    "Uzbek",
+    "Croatian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q615",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q52535",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q52535",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q414",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q414",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1321",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q11571",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Cristiano Ronaldo was born is",
+   "intermediate": "Portugal",
+   "answer": "Portuguese",
+   "wrong": [
+    "Estonian",
+    "Tajik",
+    "German",
+    "Japanese"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q11571",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q20056029",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q20056029",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q45",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q45",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q5146",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q34660",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where J. K. Rowling was born is",
+   "intermediate": "United Kingdom",
+   "answer": "English",
+   "wrong": [
+    "Ukrainian",
+    "French",
+    "Romanian",
+    "German"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q34660",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1025095",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1025095",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q145",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q145",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q132345",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Shinzō Abe was born is",
+   "intermediate": "Japan",
+   "answer": "Japanese",
+   "wrong": [
+    "Greek",
+    "Russian",
+    "Portuguese",
+    "Slovene"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q132345",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q179645",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q179645",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q17",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q17",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q5287",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q142794",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Neymar was born is",
+   "intermediate": "Brazil",
+   "answer": "Portuguese",
+   "wrong": [
+    "Greek",
+    "Persian",
+    "Amharic",
+    "Georgian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q142794",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q194332",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q194332",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q155",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q155",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q5146",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q9545",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Tony Blair was born is",
+   "intermediate": "United Kingdom",
+   "answer": "English",
+   "wrong": [
+    "Italian",
+    "Hungarian",
+    "Romanian",
+    "Turkmen"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q9545",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q23436",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q23436",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q145",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q145",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q221310",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Anggun was born is",
+   "intermediate": "Indonesia",
+   "answer": "Indonesian",
+   "wrong": [
+    "Greek",
+    "Swedish",
+    "German",
+    "Ukrainian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q221310",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3630",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3630",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q252",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q252",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q9240",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q360",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Julian Assange was born is",
+   "intermediate": "Australia",
+   "answer": "English",
+   "wrong": [
+    "Spanish",
+    "Portuguese",
+    "Indonesian",
+    "Icelandic"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q360",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q190021",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q190021",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q408",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q408",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q451791",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Giorgia Meloni was born is",
+   "intermediate": "Italy",
+   "answer": "Italian",
+   "wrong": [
+    "Estonian",
+    "Croatian",
+    "Polish",
+    "Hebrew"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q451791",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q220",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q220",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q38",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q38",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q652",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q4631",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Mohamed Morsi was born is",
+   "intermediate": "Egypt",
+   "answer": "Arabic",
+   "wrong": [
+    "Amharic",
+    "Slovene",
+    "Polish",
+    "Ukrainian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q4631",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q4116411",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q4116411",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q79",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q79",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q13955",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q42455",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Björk was born is",
+   "intermediate": "Iceland",
+   "answer": "Icelandic",
+   "wrong": [
+    "Persian",
+    "Swedish",
+    "Greek",
+    "Hungarian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q42455",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1764",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1764",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q189",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q189",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q294",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q151269",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Robert Lewandowski was born is",
+   "intermediate": "Poland",
+   "answer": "Polish",
+   "wrong": [
+    "Swedish",
+    "Italian",
+    "Japanese",
+    "Estonian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q151269",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q270",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q270",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q36",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q36",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q809",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q57311",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Juan Manuel Santos was born is",
+   "intermediate": "Colombia",
+   "answer": "Spanish",
+   "wrong": [
+    "German",
+    "Ukrainian",
+    "Hebrew",
+    "Turkmen"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q57311",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2841",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2841",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q739",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q739",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1321",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q230141",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Chimamanda Ngozi Adichie was born is",
+   "intermediate": "Nigeria",
+   "answer": "English",
+   "wrong": [
+    "Hebrew",
+    "Estonian",
+    "Arabic",
+    "Slovene"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q230141",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q465022",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q465022",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q1033",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1033",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q188620",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Rigoberta Menchú was born is",
+   "intermediate": "Guatemala",
+   "answer": "Spanish",
+   "wrong": [
+    "Hebrew",
+    "Slovene",
+    "Indonesian",
+    "Georgian"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q188620",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2963651",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2963651",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q774",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q774",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1321",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q173139",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where George Weah was born is",
+   "intermediate": "Liberia",
+   "answer": "English",
+   "wrong": [
+    "Japanese",
+    "Italian",
+    "Hungarian",
+    "Icelandic"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q173139",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3748",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3748",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q1014",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1014",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q185654",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Gal Gadot was born is",
+   "intermediate": "Israel",
+   "answer": "Hebrew",
+   "wrong": [
+    "Georgian",
+    "Serbian",
+    "Swedish",
+    "Amharic"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q185654",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q190828",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q190828",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q801",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q801",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q9288",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-language-Q312015",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Alexis Tsipras was born is",
+   "intermediate": "Greece",
+   "answer": "Greek",
+   "wrong": [
+    "Serbian",
+    "Turkmen",
+    "Italian",
+    "Swedish"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q312015",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1524",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1524",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q41",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q41",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q9129",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-language-Q107037",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "language",
+   "prompt": "Fact: The official language of the country where Leymah Gbowee was born is",
+   "intermediate": "Liberia",
+   "answer": "English",
+   "wrong": [
+    "Hungarian",
+    "Serbian",
+    "Turkish",
+    "Slovene"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q107037",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3748",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3748",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q1014",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1014",
+     "property": "P37 (language)",
+     "value": "https://www.wikidata.org/wiki/Q1860",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q383541",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Basshunter was born is",
+   "intermediate": "Sweden",
+   "answer": "Europe",
+   "wrong": [
+    "Oceania",
+    "Asia",
+    "Antarctica",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q383541",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q26521",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q26521",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q34",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q34",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q3052772",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Emmanuel Macron was born is",
+   "intermediate": "France",
+   "answer": "Europe",
+   "wrong": [
+    "Oceania",
+    "Antarctica",
+    "Africa",
+    "Asia"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q3052772",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q41604",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q41604",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q142",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q142",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q15031",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Xi Jinping was born is",
+   "intermediate": "People's Republic of China",
+   "answer": "Asia",
+   "wrong": [
+    "Oceania",
+    "Antarctica",
+    "Europe",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q15031",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q956",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q956",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q148",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q148",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q56226",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Kim Jong-un was born is",
+   "intermediate": "North Korea",
+   "answer": "Asia",
+   "wrong": [
+    "Africa",
+    "Antarctica",
+    "Europe",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q56226",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q109374",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q109374",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q423",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q423",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q1058",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Narendra Modi was born is",
+   "intermediate": "India",
+   "answer": "Asia",
+   "wrong": [
+    "Antarctica",
+    "Africa",
+    "Europe",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q1058",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2570726",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2570726",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q668",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q668",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q32732",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Malala Yousafzai was born is",
+   "intermediate": "Pakistan",
+   "answer": "Asia",
+   "wrong": [
+    "Oceania",
+    "Europe",
+    "Antarctica",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q32732",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q31356",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q31356",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q843",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q843",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q34253",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Linus Torvalds was born is",
+   "intermediate": "Finland",
+   "answer": "Europe",
+   "wrong": [
+    "Africa",
+    "Asia",
+    "Antarctica",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q34253",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1757",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1757",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q33",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q33",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q34413",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Benazir Bhutto was born is",
+   "intermediate": "Pakistan",
+   "answer": "Asia",
+   "wrong": [
+    "Oceania",
+    "Europe",
+    "Antarctica",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q34413",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q8660",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q8660",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q843",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q843",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q9535",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Shah Rukh Khan was born is",
+   "intermediate": "India",
+   "answer": "Asia",
+   "wrong": [
+    "Africa",
+    "Europe",
+    "Oceania",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q9535",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q987",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q987",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q668",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q668",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q20110",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Francesco Totti was born is",
+   "intermediate": "Italy",
+   "answer": "Europe",
+   "wrong": [
+    "Asia",
+    "Africa",
+    "Antarctica",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q20110",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q220",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q220",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q38",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q38",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q60772",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Ursula von der Leyen was born is",
+   "intermediate": "Belgium",
+   "answer": "Europe",
+   "wrong": [
+    "Africa",
+    "Antarctica",
+    "Asia",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q60772",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q208713",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q208713",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q31",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q31",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q80046",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Charlize Theron was born is",
+   "intermediate": "South Africa",
+   "answer": "Africa",
+   "wrong": [
+    "Oceania",
+    "Asia",
+    "Antarctica",
+    "Europe"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q80046",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q818106",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q818106",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q258",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q258",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q15",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q38257",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Enya was born is",
+   "intermediate": "Ireland",
+   "answer": "Europe",
+   "wrong": [
+    "Antarctica",
+    "Africa",
+    "Asia",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q38257",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q693164",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q693164",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q27",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q27",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q3606816",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Jacinda Ardern was born is",
+   "intermediate": "New Zealand",
+   "answer": "Oceania",
+   "wrong": [
+    "Antarctica",
+    "Europe",
+    "Africa",
+    "Asia"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q3606816",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q200028",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q200028",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q664",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q664",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q55643",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q1354960",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Mohamed Salah was born is",
+   "intermediate": "Egypt",
+   "answer": "Africa",
+   "wrong": [
+    "Asia",
+    "Antarctica",
+    "Europe",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q1354960",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q55624552",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q55624552",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q79",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q79",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q15",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q57665",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Jens Stoltenberg was born is",
+   "intermediate": "Norway",
+   "answer": "Europe",
+   "wrong": [
+    "Oceania",
+    "Asia",
+    "Africa",
+    "Antarctica"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q57665",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q585",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q585",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q20",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q20",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q46",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q21001",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Moon Jae-in was born is",
+   "intermediate": "South Korea",
+   "answer": "Asia",
+   "wrong": [
+    "Antarctica",
+    "Oceania",
+    "Europe",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q21001",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q42057",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q42057",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q884",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q884",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-continent-Q12237722",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Layal Abboud was born is",
+   "intermediate": "Lebanon",
+   "answer": "Asia",
+   "wrong": [
+    "Antarctica",
+    "Europe",
+    "Africa",
+    "Oceania"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q12237722",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q12236313",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q12236313",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q822",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q822",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q48",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-continent-Q4465",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "continent",
+   "prompt": "Fact: The continent where Peter Jackson was born is",
+   "intermediate": "New Zealand",
+   "answer": "Oceania",
+   "wrong": [
+    "Europe",
+    "Antarctica",
+    "Asia",
+    "Africa"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q4465",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q23661",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q23661",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q664",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q664",
+     "property": "P30 (continent)",
+     "value": "https://www.wikidata.org/wiki/Q55643",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q76",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Barack Obama was born is the",
+   "intermediate": "United States",
+   "answer": "dollar",
+   "wrong": [
+    "forint",
+    "tenge",
+    "pound",
+    "euro"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q76",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q6366688",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q6366688",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q30",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q30",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q4917",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q2831",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Michael Jackson was born is the",
+   "intermediate": "United States",
+   "answer": "dollar",
+   "wrong": [
+    "manat",
+    "hryvnia",
+    "shilling",
+    "boliviano"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q2831",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q136447280",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q136447280",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q30",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q30",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q4917",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q317521",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Elon Musk was born is the",
+   "intermediate": "South Africa",
+   "answer": "rand",
+   "wrong": [
+    "naira",
+    "afghani",
+    "shekel",
+    "pound"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q317521",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3926",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3926",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q258",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q258",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q181907",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q8440",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Hugo Chávez was born is the",
+   "intermediate": "Venezuela",
+   "answer": "bolivar",
+   "wrong": [
+    "rial",
+    "won",
+    "birr",
+    "pound"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q8440",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q728412",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q728412",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q717",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q717",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q56349362",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q17515",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Diego Maradona was born is the",
+   "intermediate": "Argentina",
+   "answer": "peso",
+   "wrong": [
+    "boliviano",
+    "dirham",
+    "ruble",
+    "dinar"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q17515",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1622565",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1622565",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q414",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q414",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q199578",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q5105",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Céline Dion was born is the",
+   "intermediate": "Canada",
+   "answer": "dollar",
+   "wrong": [
+    "tenge",
+    "lira",
+    "shilling",
+    "peso"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q5105",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q142017",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q142017",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q16",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q16",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q1104069",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q36844",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Rihanna was born is the",
+   "intermediate": "Barbados",
+   "answer": "dollar",
+   "wrong": [
+    "lira",
+    "yen",
+    "won",
+    "afghani"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q36844",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q819170",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q819170",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q244",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q244",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q194351",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q44329",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Bashar al-Assad was born is the",
+   "intermediate": "Syria",
+   "answer": "pound",
+   "wrong": [
+    "manat",
+    "lari",
+    "naira",
+    "renminbi"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q44329",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2611794",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2611794",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q858",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q858",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q240468",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q1362169",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Agnez Mo was born is the",
+   "intermediate": "Indonesia",
+   "answer": "rupiah",
+   "wrong": [
+    "rial",
+    "yen",
+    "ruble",
+    "bolivar"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q1362169",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3630",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3630",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q252",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q252",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q41588",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q3099714",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Justin Trudeau was born is the",
+   "intermediate": "Canada",
+   "answer": "dollar",
+   "wrong": [
+    "hryvnia",
+    "rupee",
+    "yen",
+    "boliviano"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q3099714",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1930",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1930",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q16",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q16",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q1104069",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q58132",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Nicolás Maduro was born is the",
+   "intermediate": "Venezuela",
+   "answer": "bolivar",
+   "wrong": [
+    "renminbi",
+    "shekel",
+    "franc",
+    "leu"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q58132",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1533",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1533",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q717",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q717",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q56349362",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q80966",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Cate Blanchett was born is the",
+   "intermediate": "Australia",
+   "answer": "dollar",
+   "wrong": [
+    "afghani",
+    "naira",
+    "dirham",
+    "yen"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q80966",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3141",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3141",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q408",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q408",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q259502",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q43416",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Keanu Reeves was born is the",
+   "intermediate": "Lebanon",
+   "answer": "pound",
+   "wrong": [
+    "boliviano",
+    "forint",
+    "dirham",
+    "birr"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q43416",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q3820",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3820",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q822",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q822",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q201880",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q42410",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Evo Morales was born is the",
+   "intermediate": "Bolivia",
+   "answer": "boliviano",
+   "wrong": [
+    "pound",
+    "koruna",
+    "franc",
+    "yen"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q42410",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q35246",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q35246",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q750",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q750",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q200737",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q159577",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Jet Li was born is the",
+   "intermediate": "People's Republic of China",
+   "answer": "renminbi",
+   "wrong": [
+    "króna",
+    "rupee",
+    "krona",
+    "quetzal"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q159577",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q956",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q956",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q148",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q148",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q39099",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "B"
+  },
+  {
+   "name": "new-currency-Q23880",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Lila Downs was born is the",
+   "intermediate": "Mexico",
+   "answer": "peso",
+   "wrong": [
+    "manat",
+    "renminbi",
+    "bolivar",
+    "króna"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q23880",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q2652096",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2652096",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q96",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q96",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q4730",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q26517",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Luis Suárez was born is the",
+   "intermediate": "Uruguay",
+   "answer": "peso",
+   "wrong": [
+    "riyal",
+    "krone",
+    "birr",
+    "somoni"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q26517",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q335506",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q335506",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q77",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q77",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q209272",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  },
+  {
+   "name": "new-currency-Q946",
+   "origin": "new (Wikidata, read 2026-12-11)",
+   "kind": "currency",
+   "prompt": "Fact: The currency used in the country where Donald Tusk was born is the",
+   "intermediate": "Poland",
+   "answer": "złoty",
+   "wrong": [
+    "som",
+    "dirham",
+    "yen",
+    "boliviano"
+   ],
+   "answer_instruction": "Answer with the single word only.",
+   "sources": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q946",
+     "property": "P19 (place of birth)",
+     "value": "https://www.wikidata.org/wiki/Q1792",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1792",
+     "property": "P17 (country)",
+     "value": "https://www.wikidata.org/wiki/Q36",
+     "read": "2026-12-11"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q36",
+     "property": "P38 (currency)",
+     "value": "https://www.wikidata.org/wiki/Q123213",
+     "read": "2026-12-11"
+    }
+   ],
+   "half": "A"
+  }
+ ]
+}

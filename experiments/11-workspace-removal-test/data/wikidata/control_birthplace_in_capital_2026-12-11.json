@@ -1,0 +1,494 @@
+{
+"head": {
+"vars": [
+"place",
+"cap"
+]
+},
+"results": {
+"bindings": [
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2807"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2807"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2841"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2841"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3551"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3551"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3630"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3630"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3692"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3692"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3711"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3711"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3748"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3748"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3820"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3820"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q20398"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q8684"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q9248"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q9248"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q23661"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q23661"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q84"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q84"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q85"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q85"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q90"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q90"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q220"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q220"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q171689"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q90"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q197297"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q90"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q275118"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q90"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q730506"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q239"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q50412"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q8684"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q270"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q270"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q585"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q585"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q649"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q649"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q956"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q956"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q987"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q987"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q994"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q994"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1085"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1085"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1335"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1335"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1486"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1486"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1489"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1489"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1524"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1524"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1533"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1533"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1757"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1757"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1761"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1761"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1764"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1764"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1770"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1770"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1780"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1780"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1899"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1899"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1930"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1930"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1018128"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1486"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q179645"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1490"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q193638"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1490"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q271167"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1867"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7270242"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q84"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7401398"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q39178"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7993761"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q84"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q14956789"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3894"
+}
+},
+{
+"place": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1164788"
+},
+"cap": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q235"
+}
+}
+]
+},
+"read": "2026-12-11",
+"query": "SELECT ?place ?cap WHERE {\n  VALUES (?place ?cap) { <every person's place of birth, paired with their country's capital> }\n  ?place wdt:P131* ?cap.\n}"
+}
