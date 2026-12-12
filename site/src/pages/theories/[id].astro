@@ -71,6 +71,7 @@ const supWords = t.support === null ? null : t.support > tk.rules.even ? 'Leans 
       ))}
 
       <div class="shead"><h2>Its main claims</h2><span>quoted from {t.claims_from?.url ? <a href={t.claims_from.url}><R t={t.claims_from.citation} /></a> : <R t={t.claims_from?.citation} />}, fixed on <N v={t.fixed_on} t={t.fixed_on_long} /> until the yearly review</span></div>
+      {t.wording_note && <p class="meta">Note of <N v={t.wording_note_on} t={t.wording_note_on_long} />: <R t={t.wording_note} /> The current wording is on the <a href="https://sentient-horizons.com/positions/">Working Positions</a> page.</p>}
       <ul class="claims">
         {t.claims.map((c, i) => (
           <li data-record={c.id} id={`claim-${c.id}`}>

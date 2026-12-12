@@ -37,6 +37,7 @@ export interface Move {
 }
 export interface Theory {
   id: string; name: string; plain: string; proponents: string[]; own: boolean;
+  wording_note: string | null; wording_note_on: string | null; wording_note_on_long: string | null;
   claims_from: Source | null; fixed_on: string; fixed_on_long: string; first_scored: string | null; first_scored_long: string | null;
   testability: number; support: number | null; left_to_test: number | null;
   past_bar: boolean; group: string; leans_against: boolean;
