@@ -1,0 +1,44 @@
+{
+ "qwen": {
+  "source_repo": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "file": "model.safetensors-00002-of-00002.safetensors",
+  "tensor": "model.language_model.norm.weight",
+  "read": "2026-12-13",
+  "gain_is": "1 + weight",
+  "n": 2560,
+  "mean": 3.1953654289245605,
+  "gain_mean_recorded_by_the_run": 3.1953654289245605,
+  "sd": 0.32211944460868835,
+  "min": 0.708984375,
+  "median": 3.265625,
+  "max": 4.703125,
+  "sd_over_mean": 0.10080832988023758,
+  "count_above_3x_median": 0,
+  "on_random_input": {
+   "length_twice_over_once": 1.0163716077804565,
+   "cosine_once_to_twice": 0.9966571927070618
+  }
+ },
+ "gemma": {
+  "source_repo": "unsloth/gemma-3-4b-it (an open copy; google/gemma-3-4b-it itself needs a token)",
+  "revision": "bf46152c47f5dd20b896357cb51abc4c03b8ee8c",
+  "file": "model-00002-of-00002.safetensors",
+  "tensor": "language_model.model.norm.weight",
+  "read": "2026-12-13",
+  "gain_is": "1 + weight",
+  "n": 2560,
+  "mean": 10.989311218261719,
+  "gain_mean_recorded_by_the_run": 10.989311218261719,
+  "sd": 7.522936820983887,
+  "min": -0.0546875,
+  "median": 8.1875,
+  "max": 54.5,
+  "sd_over_mean": 0.6845685243606567,
+  "count_above_3x_median": 244,
+  "on_random_input": {
+   "length_twice_over_once": 1.9986640214920044,
+   "cosine_once_to_twice": 0.8914356231689453
+  }
+ }
+}

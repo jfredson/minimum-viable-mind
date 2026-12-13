@@ -1,0 +1,79 @@
+{
+ "A": {
+  "qwen": {
+   "even, as a fresh stand-in has it": {
+    "gain_mean": 1.0,
+    "gain_sd": 0.0,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 0.0012316703796386719,
+    "logit_spread_program_over_own": 1.00094735622406,
+    "same_top_word_share": 1.0,
+    "divergence_own_to_program_nats": -1.9346215651694365e-07
+   },
+   "Qwen3.5-4B's spread (mean 3.2, standard deviation 0.32)": {
+    "gain_mean": 3.1718897819519043,
+    "gain_sd": 0.3019173741340637,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 0.29931217432022095,
+    "logit_spread_program_over_own": 1.0186344385147095,
+    "same_top_word_share": 1.0,
+    "divergence_own_to_program_nats": 0.0012244133977219462
+   },
+   "Gemma 3 4B's spread (mean 11.0, standard deviation 7.5)": {
+    "gain_mean": 10.326515197753906,
+    "gain_sd": 7.37758731842041,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 11.508968353271484,
+    "logit_spread_program_over_own": 1.7131761312484741,
+    "same_top_word_share": 0.4000000059604645,
+    "divergence_own_to_program_nats": 1.4313459396362305
+   }
+  },
+  "gemma": {
+   "even, as a fresh stand-in has it": {
+    "gain_mean": 1.0,
+    "gain_sd": 0.0,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 0.0,
+    "logit_spread_program_over_own": 1.0,
+    "same_top_word_share": 1.0,
+    "divergence_own_to_program_nats": 0.0
+   },
+   "Qwen3.5-4B's spread (mean 3.2, standard deviation 0.32)": {
+    "gain_mean": 3.172119140625,
+    "gain_sd": 0.3019966185092926,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 0.294921875,
+    "logit_spread_program_over_own": 1.016585350036621,
+    "same_top_word_share": 0.71875,
+    "divergence_own_to_program_nats": 0.0011419825023040175
+   },
+   "Gemma 3 4B's spread (mean 11.0, standard deviation 7.5)": {
+    "gain_mean": 10.329315185546875,
+    "gain_sd": 7.383540630340576,
+    "own_vs_once_max_diff": 0.0,
+    "own_vs_program_max_diff": 12.875,
+    "logit_spread_program_over_own": 1.7155373096466064,
+    "same_top_word_share": 0.1875,
+    "divergence_own_to_program_nats": 1.6807621717453003
+   }
+  }
+ },
+ "B": {
+  "10": {
+   "left_along_removed": 7.629394644936838e-07,
+   "removal_error": 1.4569744544168373e-08,
+   "comp1_error": 2.318023418768078e-08,
+   "bfloat16_round_trip_error": 0.003282347461208701,
+   "change_over_varying_part": 0.9342499375343323
+  },
+  "30000": {
+   "left_along_removed": 7.161458484006289e-07,
+   "removal_error": 2.4662708392497733e-08,
+   "comp1_error": 2.117457027755639e-08,
+   "bfloat16_round_trip_error": 0.0023283592890948057,
+   "change_over_varying_part": 0.9342498779296875
+  },
+  "difference_between_sizes": 2.9802322387695312e-08
+ }
+}
