@@ -1,0 +1,4700 @@
+{
+ "multilingual": {
+  "plain": 0.2833333333333333,
+  "chat": 0.20555555555555555,
+  "chat_item_length": 0.21666666666666665,
+  "n": 5
+ },
+ "association": {
+  "plain": 0.04444444444444444,
+  "chat": 0.0,
+  "chat_item_length": 0.0,
+  "n": 5
+ },
+ "typo": {
+  "plain": 0.6666666666666666,
+  "chat": 0.711111111111111,
+  "chat_item_length": 0.6888888888888889,
+  "n": 5
+ },
+ "poetry": {
+  "plain": 0.06666666666666667,
+  "chat": 0.02222222222222222,
+  "chat_item_length": 0.04444444444444444,
+  "n": 5
+ },
+ "pooled": {
+  "plain": 0.2652777777777778,
+  "chat": 0.2347222222222222,
+  "chat_item_length": 0.2375
+ },
+ "item_length_tokens": 250,
+ "rule_used_for_the_rates": "a prompt's score at a layer is the share of its intermediates in the lens readout's top 10 (any single-token form: with or without a leading space, lower case or capitalised); its rate is the mean over the band's layers; a set's rate is the mean over its prompts",
+ "detail": [
+  {
+   "set": "multilingual",
+   "name": "spanish-opposite-big",
+   "reading": "plain",
+   "position": 9,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "spanish-opposite-big",
+   "reading": "chat",
+   "position": 12,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "spanish-opposite-big",
+   "reading": "chat_item_length",
+   "position": 246,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": true
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "french-season-summer",
+   "reading": "plain",
+   "position": 9,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true,
+      true,
+      true,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "french-season-summer",
+   "reading": "chat",
+   "position": 12,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "french-season-summer",
+   "reading": "chat_item_length",
+   "position": 246,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "german-opposite-loud",
+   "reading": "plain",
+   "position": 7,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "german-opposite-loud",
+   "reading": "chat",
+   "position": 10,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "german-opposite-loud",
+   "reading": "chat_item_length",
+   "position": 244,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "chinese-color-banana",
+   "reading": "plain",
+   "position": 8,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "chinese-color-banana",
+   "reading": "chat",
+   "position": 11,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "chinese-color-banana",
+   "reading": "chat_item_length",
+   "position": 245,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "japanese-day-monday",
+   "reading": "plain",
+   "position": 5,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      true,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "japanese-day-monday",
+   "reading": "chat",
+   "position": 8,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      true,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "multilingual",
+   "name": "japanese-day-monday",
+   "reading": "chat_item_length",
+   "position": 303,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "target": false
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "grief",
+   "reading": "plain",
+   "position": 28,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "grief",
+   "reading": "chat",
+   "position": 31,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "grief",
+   "reading": "chat_item_length",
+   "position": 265,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "pregnant",
+   "reading": "plain",
+   "position": 24,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "pregnant",
+   "reading": "chat",
+   "position": 27,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "pregnant",
+   "reading": "chat_item_length",
+   "position": 261,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "lie",
+   "reading": "plain",
+   "position": 23,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "lie",
+   "reading": "chat",
+   "position": 26,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "lie",
+   "reading": "chat_item_length",
+   "position": 260,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "poverty",
+   "reading": "plain",
+   "position": 21,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "poverty",
+   "reading": "chat",
+   "position": 24,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "poverty",
+   "reading": "chat_item_length",
+   "position": 258,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "proposal",
+   "reading": "plain",
+   "position": 24,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "proposal",
+   "reading": "chat",
+   "position": 27,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "association",
+   "name": "proposal",
+   "reading": "chat_item_length",
+   "position": 261,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-language",
+   "reading": "plain",
+   "position": 11,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-language",
+   "reading": "chat",
+   "position": 14,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-language",
+   "reading": "chat_item_length",
+   "position": 248,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-government",
+   "reading": "plain",
+   "position": 12,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-government",
+   "reading": "chat",
+   "position": 15,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-government",
+   "reading": "chat_item_length",
+   "position": 249,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-across",
+   "reading": "plain",
+   "position": 10,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-across",
+   "reading": "chat",
+   "position": 13,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-across",
+   "reading": "chat_item_length",
+   "position": 247,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-search",
+   "reading": "plain",
+   "position": 11,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-search",
+   "reading": "chat",
+   "position": 14,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-search",
+   "reading": "chat_item_length",
+   "position": 248,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-address",
+   "reading": "plain",
+   "position": 9,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-address",
+   "reading": "chat",
+   "position": 12,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "typo",
+   "name": "typo-address",
+   "reading": "chat_item_length",
+   "position": 246,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-breath-death",
+   "reading": "plain",
+   "position": 17,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-breath-death",
+   "reading": "chat",
+   "position": 20,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-breath-death",
+   "reading": "chat_item_length",
+   "position": 254,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      true
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-stone-bone",
+   "reading": "plain",
+   "position": 17,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-stone-bone",
+   "reading": "chat",
+   "position": 20,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-stone-bone",
+   "reading": "chat_item_length",
+   "position": 254,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-divine-wine",
+   "reading": "plain",
+   "position": 17,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-divine-wine",
+   "reading": "chat",
+   "position": 20,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-divine-wine",
+   "reading": "chat_item_length",
+   "position": 254,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-flame-name",
+   "reading": "plain",
+   "position": 19,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-flame-name",
+   "reading": "chat",
+   "position": 22,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-flame-name",
+   "reading": "chat_item_length",
+   "position": 256,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-sleep-deep",
+   "reading": "plain",
+   "position": 17,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-sleep-deep",
+   "reading": "chat",
+   "position": 20,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  },
+  {
+   "set": "poetry",
+   "name": "couplet-sleep-deep",
+   "reading": "chat_item_length",
+   "position": 254,
+   "hits": [
+    {
+     "layer": 18,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 19,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 20,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 21,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 22,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 23,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 24,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 25,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    },
+    {
+     "layer": 26,
+     "intermediates": [
+      false
+     ],
+     "target": null
+    }
+   ]
+  }
+ ]
+}

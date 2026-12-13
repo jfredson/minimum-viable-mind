@@ -26,7 +26,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 EXP="$(cd "$HERE/.." && pwd)"
 REPO="$(cd "$EXP/../.." && pwd)"
 DEADLINE_SH="$REPO/experiments/06-mvm-0a-constructed-self-index/src/machine_deadline.sh"
-RUNPODCTL="${FAKE_RUNPODCTL:-runpodctl}"
+RUNPODCTL="${FAKE_RUNPODCTL:-$(cd "$(dirname "$0")" && pwd)/runpod_cli.sh}"
 CEILING_USD="${CEILING_USD:-15}"
 EXPECTED_RATE="2.69"
 MAX_RATE="3.23"                       # 20% above the priced rate: above it, stop and report
@@ -73,7 +73,7 @@ fi
 say "creating one pod"
 CREATED=$(date +%s)                     # read before the create call, so the deadline can only come early
 "$RUNPODCTL" pod create --name "$RUN" --gpu-id "$GPU_ID" --cloud-type SECURE --image "$IMAGE" \
-  --container-disk-in-gb 80 --terminate-after "$TERM_AT" --ssh -o json > "$STATE/create.json" 2> "$STATE/create.err"
+  --container-disk-in-gb 80 --ports "22/tcp" --terminate-after "$TERM_AT" --ssh -o json > "$STATE/create.json" 2> "$STATE/create.err"
 # a lenient read: the first JSON object in the output, else any "id" field
 POD=$(python3 - "$STATE/create.json" <<'PY' 2>/dev/null
 import json, re, sys
@@ -204,7 +204,7 @@ find out out-quick -type f -exec sha256sum {} + > sums.txt 2>/dev/null
 EOF
 $SSH "test -f /root/wrt/src/step0_collect.py && test -s /root/wrt/batteries-local/step0-sample/family1.jsonl && test -s /root/wrt/padding/pg39999.txt && test -s /root/.hf_token && test -s /root/wrt/run.sh" \
   || abort "the copy to the pod did not arrive whole"
-$SSH "chmod +x /root/wrt/run.sh; cd /root/wrt && nohup ./run.sh > /dev/null 2>&1 &"
+$SSH -n "chmod +x /root/wrt/run.sh; cd /root/wrt && nohup ./run.sh > /dev/null 2>&1 < /dev/null &"
 sleep 20
 $SSH "pgrep -f '[r]un.sh' > /dev/null || test -f /root/wrt/finished.txt" || abort "the run did not start on the pod"
 say "run started on the pod"

@@ -6,7 +6,7 @@
 # the record this script writes.
 set -uo pipefail
 STATE="$1"; FETCH_AT="$2"
-RUNPODCTL="${FAKE_RUNPODCTL:-runpodctl}"
+RUNPODCTL="${FAKE_RUNPODCTL:-$(cd "$(dirname "$0")" && pwd)/runpod_cli.sh}"
 POD=$(cat "$STATE/pod.txt"); SSH=$(cat "$STATE/ssh.txt")
 say() { echo "$(date -u +%H:%M:%SZ) $*"; }
 
