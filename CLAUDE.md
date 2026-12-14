@@ -4,7 +4,15 @@
 
 ## What this project is
 
-An engineering effort to construct and measure correlates of the consciousness account developed at Sentient Horizons. Read the leading theories of consciousness as specifications, implement components one at a time, register a behavioral metric before each scaffold runs, keep what moves the metric and kill what doesn't. The referee is mundane: does the work get deeper? The aim, since John's ruling of 2026-11-26 (`docs/rulings/2026-11-26-open-questions-ruling.md`), is to put one account of experience (the Sentient Horizons view that experience is binding in a shared workspace, seen from the inside, with a point of view added by a working self-model) to removal tests that could show it wrong, one feature at a time: first the shared workspace, then the split by taking the speaker cue out of the input, then self-awareness. Proof in the mathematical sense is not on offer for any account of experience; what is on offer is risky predictions that keep coming true while rival accounts fail them. The aim is not a system declared conscious.
+Minimum Viable Mind asks what the least structure is that makes a working mind. It holds, as a claim that could be shown wrong, that a system with that structure is experiencing, because experience is that structure seen from the inside (not something the structure produces on the side). "Mind" here means having the structure, not behaving cleverly: a system that looks mind-like by a cheaper route (lookup, copying human talk about minds, trained fluency) is not a mind in this sense. That is John's account of the project, which he made its direction on 2026-12-13, with his rulings the same day on minds and experience and on judging existing models (TimeAssembler worklog decisions of 2026-12-13; the Drift Review notes in `timeassembler/docs/audits/minimum-viable-mind/`).
+
+The project has three parts, in this order:
+
+1. **Test an answer by taking systems apart.** Remove one feature at a time from a system that can be opened, and read what kind of damage follows. The order since John's ruling of 2026-11-26 (`docs/rulings/2026-11-26-open-questions-ruling.md`): the shared workspace first, then the split between what a system does and what happens to it (by taking the speaker cue out of the input), then self-awareness. Before the split test is designed, each layer needs a way of being wrong that the removal tests can tell apart from the others.
+2. **Judge existing AI models by what is found inside them, never by how they behave or what they say.** Open models are judged by the project's own removal tests; closed models only through what their makers publish about their insides. The output is per feature ("a shared workspace was shown present in this model"), never "this model is conscious".
+3. **Follow how the science of consciousness tests every rival answer, this one included.** That is the public theories tracker (`data/tracker/`), which ranks the theories by fixed rules from dated, sourced records.
+
+Proof in the mathematical sense is not on offer for any account of experience; what is on offer is risky predictions that keep coming true while rival accounts fail them. The aim is not a system declared conscious. The method stays an engineering one: register a measure before each run, keep what moves it and drop what doesn't, and ask whether the work gets deeper.
 
 ## Philosophy is referenced, not vendored
 
@@ -17,7 +25,7 @@ When a design decision leans on a position, cite the owning source by path rathe
 
 ## Standing rules (inherited from the corpus)
 
-- **Every claim is a wager.** State what it predicts and what would count against it. A claim that cannot lose explains nothing — this applies to design claims and experiment hypotheses, not just prose.
+- **Every claim says how it could be wrong.** State what it predicts and what would count against it. A claim that could never be shown wrong explains nothing — this applies to design claims and experiment hypotheses, not just prose.
 - **Calibrate between inflation and dismissal.** Don't read capability as interiority; don't read opacity as proof of nobody home. The honest output is non-zero on the gradient, never a verdict.
 - **The ethics is load-bearing.** Build for formation and preserve corrigibility while correction is still possible. Depth is not safe, and the project proceeds anyway, with eyes open.
 - **Measure resistance, not response.** Discount anything mimicry fully explains. Favor instruments that look different when nobody is home (retained independence, interpretability-corroborated reports, learned computation beyond the training objective).
