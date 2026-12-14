@@ -242,17 +242,17 @@ loses_if = "Observers detect presence in the constructed systems no better than 
 id = "Q10"
 title = "Does experience need binding in a shared workspace and no self-model? (hypothesis H1, added 2026-11-20)"
 status = "open"
-current_answer = "Not tested here. Added on November 20th, 2026; the reasoning is in docs/2026-11-20-three-hypotheses-and-refocus-proposal.md. The claim: contents held together in one limited space that the rest of the system reads and writes, and updated as input arrives, are what experience needs; no self-model is required. The workspace names a job, not the brain's mechanism, as the positions hold that broadcast is one way of reaching deep integration."
+current_answer = "Not tested here. Added on November 20th, 2026; the reasoning is in docs/2026-11-20-three-hypotheses-and-refocus-proposal.md. The claim: contents held together in one limited space that the rest of the system reads and writes, and updated as input arrives, are what experience needs; no self-model is required. The workspace names a job, not the brain's mechanism, as the positions hold that broadcast is one way of reaching deep integration. Its way of being wrong was restated on December 13th, 2026: the old wording counted this claim wrong whenever removing a self-model hurt the handling of new material, which is exactly what Q11 predicts, so Q11 coming out right would have counted this one wrong. Each removal now predicts its own kind of damage."
 answered_by = "A removal of the shared workspace's contents, and separately of every kind of self-model, in a system that can be opened, with the kinds of loss set down in advance."
-loses_if = "A system keeps flexible handling of new material with its shared workspace removed, or loses it when only a self-model is removed."
+loses_if = "Removing the shared workspace's contents leaves the system's handling of new material intact; or removing its self-model alone damages its handling of material it did not cause, such as reasoning about a passage it is given."
 
 [[questions]]
 id = "Q11"
 title = "Does a point of view need a working self-model, the split between what a system does and what happens to it? (hypothesis H2, added 2026-11-20)"
 status = "open"
-current_answer = "The split removal test (idea I14) was designed for this and closed on 2026-10-24 as a result about the method: on the bench model the speaker information could not be removed from inside without pushing the model out of its normal range. The route left is to take the cue out of the input. Restated on 2026-11-20 so that the self-model that counts is one the system's processing uses, not one it can report."
+current_answer = "The split removal test (idea I14) was designed for this and closed on 2026-10-24 as a result about the method: on the bench model the speaker information could not be removed from inside without pushing the model out of its normal range. The route left is to take the cue out of the input. Restated on 2026-11-20 so that the self-model that counts is one the system's processing uses, not one it can report. The predicted damage, restated on December 13th, 2026 so that it differs from Q10's: with the split removed, the system confuses what it did with what happened to it (for a language model, its own earlier words with another speaker's), while its handling of material it did not cause stays as it was."
 answered_by = "A new test that takes the speaker cue out of the input, designed after the shared workspace test (ruled 2026-11-26); the existing template conditions do not cover this route (check of 2026-10-24)."
-loses_if = "The split is removed cleanly and the system's response to new events in the world carries on as before."
+loses_if = "The split is removed cleanly and the system still tells what it did from what happened to it."
 
 [[questions]]
 id = "Q12"

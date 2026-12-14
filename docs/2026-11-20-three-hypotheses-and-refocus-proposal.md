@@ -10,6 +10,8 @@ ruling, because it changes the sentence in `CLAUDE.md` that says what the projec
 workspace (H1) comes first, then the split by the input route (H2), then self-awareness (H3).
 See `docs/rulings/2026-11-26-open-questions-ruling.md`.*
 
+*Note added 2026-12-13: H1's "loses if" and H2's predicted damage below were restated in `data/project.toml` (Q10, Q11) after the Drift Review of 2026-12-13 found that H2 coming out right would have counted H1 wrong, and that both predicted the same damage. Each removal now predicts its own kind of damage: the workspace's removal hurts handling of new material on every task; the split's removal makes the system confuse what it did with what happened to it, and leaves material it did not cause untouched. This document keeps its original wording.*
+
 ## 1. Where this came from
 
 On 2026-11-20 John stated an intuition he is "leaning more and more into": that consciousness

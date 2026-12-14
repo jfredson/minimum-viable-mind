@@ -73,6 +73,10 @@ of 2026-11-20, section 3).
   not cause that collapse.
 - **H1 loses** if a system keeps flexible handling with its workspace removed, or loses it when only a
   self-model is removed.
+- *Note added 2026-12-13:* the second half of H1's "loses" line was restated in `data/project.toml` (Q10).
+  It now reads: removing the self-model alone damages handling of material the system did not cause. The
+  split's own damage (Q11) is confusing what it did with what happened to it. This test does not change: it
+  leaves the self-model half for later (section 9), and that later design uses the restated lines.
 
 **The loop removal test (experiment 10) was the first try at H1.** It was paused on 2026-11-24
 (`experiments/10-loop-removal-test/STATUS-paused-2026-11-24.md`). It asked whether the "message" one research
