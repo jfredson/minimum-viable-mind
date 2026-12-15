@@ -1,0 +1,52 @@
+{
+ "reading": {
+  "date": "2026-12-15",
+  "window_start": "2026-12-09",
+  "window_end": "2026-12-15",
+  "commit_before": "0df5dcf",
+  "by": "scheduled",
+  "searches": 37,
+  "new_results": 4,
+  "waiting_added": 0,
+  "flagged": 0
+ },
+ "items": [
+  {
+   "id": "seth-expectation-speeds-access",
+   "verdict": "noted",
+   "found": "One new result, an interview study of what experts want from an online platform for sharing old acupuncture writings (Wang and colleagues, 2026-10-20). It does not qualify: it has nothing to do with expectation or how fast something reaches awareness; it matched only on the words 'expectations' and 'breakthrough'.",
+   "new_results": [
+    "MED:43162216"
+   ]
+  },
+  {
+   "id": "ast-schema-control",
+   "verdict": "noted",
+   "found": "One new result, a study in a rat model of attention-deficit hyperactivity disorder comparing a Western-style diet with time-restricted feeding (Kılıç and Köksal, 2026-11-30). It does not qualify: it reports new data, but it does not remove a model of attention while leaving attention working, and it does not measure how well attention is controlled.",
+   "new_results": [
+    "MED:43175001"
+   ]
+  },
+  {
+   "id": "dam-insula",
+   "verdict": "noted",
+   "found": "One new result, a lesion-mapping study of language, communication and depression in 49 people with long-term aphasia after a stroke on the left side of the brain (Jäger and colleagues, 2026-11-27). It does not qualify: it reports new data, but each person had damage on one side only, so it has no case of complete loss of both insulae, which is what the prediction's test names.",
+   "new_results": [
+    "MED:43178380"
+   ]
+  },
+  {
+   "id": "dam-nonneural",
+   "verdict": "noted",
+   "found": "One new result, a narrative perspective on inflammation in the brain in depression and anxiety (Efremov, dated 2027-01-01). It does not qualify: it is a review with no new data.",
+   "new_results": [
+    "MED:43170628"
+   ]
+  },
+  {
+   "id": "contrast",
+   "verdict": "quiet",
+   "found": "No new paper marked designed to test one of the four theory families."
+  }
+ ]
+}
