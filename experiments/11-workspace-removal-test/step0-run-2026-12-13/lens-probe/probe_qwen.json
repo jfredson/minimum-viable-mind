@@ -1,0 +1,126 @@
+{
+ "multilingual": {
+  "final_output_rate": 0.0375,
+  "J_out": {
+   "band_mean": 0.11015625,
+   "best_layer": [
+    0.31875,
+    27
+   ]
+  },
+  "JT_out": {
+   "band_mean": 0.03046875,
+   "best_layer": [
+    0.21875,
+    27
+   ]
+  },
+  "J_in": {
+   "band_mean": 0.0890625,
+   "best_layer": [
+    0.33125,
+    28
+   ]
+  },
+  "logit_out": {
+   "band_mean": 0.04140625,
+   "best_layer": [
+    0.21875,
+    27
+   ]
+  }
+ },
+ "association": {
+  "final_output_rate": 0.0,
+  "J_out": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.0,
+    30
+   ]
+  },
+  "JT_out": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.0,
+    30
+   ]
+  },
+  "J_in": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.0,
+    30
+   ]
+  },
+  "logit_out": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.025,
+    2
+   ]
+  }
+ },
+ "typo": {
+  "final_output_rate": 0.0,
+  "J_out": {
+   "band_mean": 0.196875,
+   "best_layer": [
+    0.325,
+    22
+   ]
+  },
+  "JT_out": {
+   "band_mean": 0.075,
+   "best_layer": [
+    0.1,
+    26
+   ]
+  },
+  "J_in": {
+   "band_mean": 0.203125,
+   "best_layer": [
+    0.375,
+    22
+   ]
+  },
+  "logit_out": {
+   "band_mean": 0.121875,
+   "best_layer": [
+    0.8,
+    3
+   ]
+  }
+ },
+ "poetry": {
+  "final_output_rate": 0.025,
+  "J_out": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.025,
+    28
+   ]
+  },
+  "JT_out": {
+   "band_mean": 0.003125,
+   "best_layer": [
+    0.025,
+    22
+   ]
+  },
+  "J_in": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.025,
+    29
+   ]
+  },
+  "logit_out": {
+   "band_mean": 0.0,
+   "best_layer": [
+    0.05,
+    2
+   ]
+  }
+ }
+}
