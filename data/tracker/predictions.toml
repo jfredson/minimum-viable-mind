@@ -145,13 +145,14 @@ first_stated = { source = "cogitate-prereg-v1", date = "2019-01-16", passage = "
 first_public = { source = "cogitate-protocol-2023", date = "2023-02-10", passage = "In contrast, an auxiliary prediction of IIT states that the NCC is primarily localized to the posterior hot zone." }
 also_stated = [
   { source = "cogitate-prereg-v1", passage = "Thus, for GNW, activation of prefrontal1 areas is a prequisite for conscious experience, while IIT, in contrast, submits that activity in posterior areas is necessary for consciousness.", note = "The 1 after prefrontal is the source's footnote marker; prequisite is the source's spelling." },
+  { source = "tononi-boly-2025", passage = "IIT conjectures that the maximum of integrated information may correspond primarily to posterior-central cortical areas, owing to the dense, lattice-like connectivity within and among groups of neurons organized topographically and hierarchically.", location = "p. 10 of arXiv version 4, 'The presence of consciousness: the main complex'", note = "The proponents' most recent overview. It goes on to say prefrontal areas 'would be excluded from the main complex', and that 'these predictions of IIT ... remain controversial and are subject of ongoing empirical tests', citing the Cogitate study (2025)." },
 ]
 test_for = "Awareness-related activity, or decodable conscious content, is found in posterior cortex, and adding prefrontal cortex adds no information."
 test_against = "Conscious content or awareness-related activity is absent from posterior cortex while present in prefrontal cortex, or prefrontal cortex adds information beyond posterior cortex."
 separates_from = [
   { theory = "gwt", how = "GWT holds that prefrontal activation is a prerequisite for conscious experience.", source = "cogitate-prereg-v1" },
 ]
-note = "The registration calls it an 'auxiliary' prediction. Whether it is tied to a core claim (here iit-c5, the main complex and its borders) is part of its testability judgement. IIT 4.0 (albantakis-2023) says the main complex's location 'should correspond to its location as determined through clinical and experimental evidence' but does not itself say where. Boly et al. 2017 (boly-2017) argue for a posterior hot zone without naming the theory. Tononi et al. 2016 and Koch et al. 2016 (Nature Reviews Neuroscience), which may state it earlier, were not opened (paywalled)."
+note = "The registration calls it an 'auxiliary' prediction. Whether it is tied to a core claim (here iit-c5, the main complex and its borders) is part of its testability judgement. IIT 4.0 (albantakis-2023) says the main complex's location 'should correspond to its location as determined through clinical and experimental evidence' but does not itself say where. Boly et al. 2017 (boly-2017) argue for a posterior hot zone without naming the theory. Tononi et al. 2016 (tononi-2016) and Koch et al. 2016, both in Nature Reviews Neuroscience, were read in full on 2026-12-11, and neither states it as a prediction of the theory (v-tononi-koch-2016). Tononi and Boly's 2025 overview (tononi-boly-2025) calls it a conjecture, names the region 'posterior-central' cortex and does not use the words 'hot zone'."
 
 [[prediction]]
 id = "iit-sustained"
@@ -165,6 +166,8 @@ test_against = "Posterior content-specific activity or information decays well b
 separates_from = [
   { theory = "gwt", how = "GWT predicted a phasic ignition followed by decay.", source = "cogitate-prereg-v1" },
 ]
+note = "Tononi and Boly's 2025 overview of the theory and its predictions (tononi-boly-2025) does not mention this prediction: its section on predictions was read in full on 2026-12-16, and the word 'sustained' appears nowhere in the paper. This is recorded as a fact about that paper; the prediction stays as the proponents registered it in 2019."
+
 
 [[prediction]]
 id = "iit-synchrony"
@@ -178,6 +181,8 @@ test_against = "No sustained content-specific synchrony between category-selecti
 separates_from = [
   { theory = "gwt", how = "GWT predicts long-range synchrony with prefrontal cortex instead.", source = "cogitate-prereg-v1" },
 ]
+note = "Tononi and Boly's 2025 overview of the theory and its predictions (tononi-boly-2025) does not mention this prediction: its section on predictions was read in full on 2026-12-16, and the words 'synchrony' and 'synchronization' appear nowhere in the paper. This is recorded as a fact about that paper; the prediction stays as the proponents registered it in 2019."
+
 
 [[prediction]]
 id = "iit-phi-states"
@@ -188,6 +193,7 @@ stated_by = "proponent"
 first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "studies using PCI have confirmed the prediction of IIT that the loss and recovery of consciousness is associated with the breakdown and recovery of the capacity for information integration. This relationship holds true across different states of sleep and anaesthesia", location = "p. 459, Predictions" }
 also_stated = [
   { source = "albantakis-2023", passage = "A fundamental prediction is that Φ should be high in conscious states, such as wakefulness and dreaming, and low in unconscious states, such as dreamless sleep and anesthesia.", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+  { source = "tononi-boly-2025", passage = "it was shown that PCI is invariably high when subjects are conscious, whether awake or dreaming (including during vivid dreams under ketamine anesthesia), and low when consciousness is lost in dreamless sleep or dreamless anesthesia", location = "p. 9 of arXiv version 4, 'The presence of consciousness: the main complex'", note = "Reported as a result (Casarotto and colleagues 2016) of a method built to test the theory. PCI, the perturbational complexity index, is the paper's stand-in measure for integrated information." },
 ]
 test_for = "Measures of integrated information, or validated proxies for it, are high in waking and dreaming and low in dreamless sleep and anaesthesia."
 test_against = "Such measures are as high in dreamless sleep or anaesthesia as in waking."
@@ -206,6 +212,7 @@ stated_by = "proponent"
 first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "A counterintuitive consequence of this prediction is that a brain area could contribute to an experience even if it is inactive but not if its connections or neurons are inactivated.", location = "p. 459, Predictions" }
 also_stated = [
   { source = "albantakis-2023", passage = "Another prediction that follows from first principles is that constituents of the main complex can support conscious contents even if they are mostly inactive, but not if they are inactivated", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+  { source = "tononi-boly-2025", passage = "a main complex that is largely inactive should support consciousness, as long as it is in a state of causal readiness, i.e. not inactivated.", location = "p. 11 of arXiv version 4, 'The quality of experience: space is extended'", note = "The paper names an exploratory study of experienced meditators (Boly and colleagues 2024) as compatible with this." },
 ]
 test_for = "Disabling quiet (but not silenced) neurons of the main complex changes experience, while their quietness alone does not."
 test_against = "Disabling neurons that were already quiet leaves experience unchanged."
@@ -223,6 +230,7 @@ stated_by = "proponent"
 first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "if cortical areas responding to colour are inactivated (FIG. 3c), experiences will not only lack colour, but patients would not even understand what is lacking (as reported in cases of achromatopsia with anosognosia)", location = "p. 455, Can the PSC change?" }
 also_stated = [
   { source = "albantakis-2023", passage = "Yet another prediction is that the complete inactivation of constituents of the main complex should lead to absolute agnosia (unawareness that anything is missing).", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+  { source = "tononi-boly-2025", passage = "patients with extensive lesions of grid-like visual cortex may not just become ‘blind’, say in one half of the visual field. Instead, for them that half of space simply ‘ceases to exist’, and they are typically not aware that anything is amiss.", location = "p. 11 of arXiv version 4, 'The quality of experience: space is extended'", note = "Given as an observation about patients, not worded as a prediction." },
 ]
 test_for = "Complete loss of the relevant posterior region is followed by unawareness of the loss."
 test_against = "Complete loss of the region is followed by awareness that something is missing."
@@ -238,6 +246,7 @@ stated_by = "proponent"
 first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "More generally, IIT predicts that changes in the efficacy of the connections among elements of the PSC should lead to changes in experience even when these changes are not accompanied by changes in activity.", location = "p. 459, Predictions" }
 also_stated = [
   { source = "albantakis-2023", passage = "A related prediction is that changes in the strength of connections within the neural substrate of consciousness should be associated with changes in experience, even if neural activity does not change", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+  { source = "tononi-boly-2025", passage = "changes in connectivity within the main complex should result in changes in experience even if they are not accompanied by changes in activity.", location = "p. 11 of arXiv version 4, 'The quality of experience: space is extended'", note = "The paper names Song, Haun and Tononi 2017 as a first test of this prediction. That study is not in this tracker's records." },
 ]
 test_for = "A manipulation that changes connection strength in posterior cortex with activity held constant changes reported experience."
 test_against = "Such a manipulation leaves experience unchanged."
@@ -256,6 +265,7 @@ stated_by = "proponent"
 first_stated = { source = "tononi-2016", date = "2016-05-26", passage = "Conversely, digital computers running complex programs based on a von Neumann architecture would not be conscious, even though they may perform highly intelligent functions and simulate human cognition.", location = "p. 460, Conclusions" }
 also_stated = [
   { source = "albantakis-2023", passage = "Accordingly, artificial systems powered by super-intelligent computer programs, but implemented by feed-forward hardware or encompassing critical bottlenecks, would experience nothing (or nearly nothing) because they have the wrong kind of physical architecture, even though they may be behaviorally indistinguishable from human beings", location = "section 'Conclusions'", note = "First-stated date until 2026-12-11, when Tononi, Boly, Massimini and Koch 2016 was read and found to state the prediction seven years earlier." },
+  { source = "tononi-boly-2025", passage = "Therefore, if IIT is right, computers that may replicate our behaviors or cognitive functions will not replicate our experiences.", location = "p. 26 of arXiv version 4, 'Machines, organoids, and the double dissociation between consciousness and intelligence'", note = "The paper rests this on Findlay and colleagues 2024 (findlay-2024). It also says a typical large language model, being purely feed-forward, has an integrated information value of zero (p. 21)." },
 ]
 test_for = "None stated: the paper names no observation that would show such a machine has, or lacks, experience."
 test_against = "None stated."
