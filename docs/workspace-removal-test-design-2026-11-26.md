@@ -1,5 +1,8 @@
 # The workspace removal test (experiment 11): design, version 0.7.3
 
+*Closed 2026-12-20 by John, after two runs of step 0 in which the same four stopping conditions fired. The closing
+record is `experiments/11-workspace-removal-test/STATUS-closed-2026-12-20.md`. This design is kept as it was.*
+
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
 tested first (`docs/rulings/2026-11-26-open-questions-ruling.md`). John made its three choices the same day

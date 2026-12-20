@@ -1,8 +1,8 @@
-# The workspace removal test (experiment 11): paused, and where it stopped
+# The workspace removal test (experiment 11): closed, and what it found
 
-*Written 2026-12-20, after step 0 was run a second time with a fault in its reading fixed. This is the place to
-start if the test is taken up again. The test is not closed: what happens next is John's decision, and the four
-options are below.*
+*Written 2026-12-20, after step 0 was run a second time with a fault in its reading fixed. Later the same day John
+closed the test ("Close the workspace test"), choosing the last of the four options that were left. This note is
+the test's closing record.*
 
 ## What the test is for
 
@@ -16,7 +16,7 @@ Since John's ruling of 2026-12-20 (design version 0.7.3), every outcome is repor
 structure: a shared workspace shown present, or not shown. It is not a test of the Sentient Horizons account, because
 anyone who thinks a system has a shared workspace expects the loss whatever they think about experience.
 
-## Where it stopped
+## Where it stopped, and why it was closed
 
 Step 0 checks whether the instrument can be trusted before the test itself is run. It has now run twice on
 Qwen3.5-4B and Gemma 3 4B, and the same four of its stopping conditions fired both times:
@@ -40,19 +40,35 @@ What the second run added:
   about a third to a half of the damage. The rest is not explained.
 - **Nothing is shown either way** about whether these models have a shared workspace.
 
-## The four choices for taking it up again
+## The decision
 
-- **Change the lens rule.** For example, count each expected word at its best layer rather than averaging over the
-  band, as the published evaluations do. Only John can change a cut-off, recorded with its reason before any further
-  run.
-- **Use a better lens.** None published for these models reaches the floor under the current rule.
-- **Move to larger models.** Not priced; roughly $6 to $10 a step 0 run at 9 to 12 billion parameters. Published lens
-  rates for larger models are about the same as for the 4B models, so this may not clear stop 1 on its own.
-- **Close the test,** with what it found about the instrument and about Gemma recorded as results.
+Four options were left after the second run: change the lens rule, use a better lens, move to larger models, or
+close the test. John closed it on 2026-12-20. The reasons given to him:
+- **Changing the lens floor after seeing it fail twice** would be the same fault the paper's mock peer review found
+  in experiment 1, where a check was rewritten after its result was known. A cut-off set in advance is only worth
+  something because it is not moved once the data is in.
+- **The lens is one of four failed checks.** The positive control, the item families and Gemma's breakage fail
+  whatever the lens rule says.
+- **Even a pass** would have shown only whether these models have a shared workspace, not anything about
+  experience (design version 0.7.3).
+
+Open question Q10 stays open. This test does not answer it either way.
+
+## If the question is taken up again
+
+Run it as a new, separately registered test, not as a rescue of this one:
+- a lens rule taken from the published evaluations (for example, each expected word at its best layer) and fixed
+  before any data is collected;
+- models for which a published lens is already shown to work;
+- a check, before anything is built on it, that the removal leaves each model working.
+
+The settled parts can be reused: the step 0 program with its reading fixed (`src/step0_collect.py`, and the test
+that guards the fix, `src/test_final_reading.py`), the launcher with its deadline and watcher, the item families
+and the authoring specification.
 
 ## Where the records are
 
-The step 0 work sits on three pull requests, each on top of the one before, none merged:
+The step 0 work came in on three pull requests, each on top of the one before, merged together when the test closed:
 - **Pull request 259**, branch `claude/workspace-step0-run-2026-12-11`: the step 0 program and the first run
   (`step0-findings-2026-12-13.md`).
 - **Pull request 260**, branch `claude/workspace-free-first-steps-2026-12-13`: the free checks after the first run
@@ -73,11 +89,11 @@ The raw activity samples from the second run (about 21 MB each) are kept outside
 
 Each run was within the ceiling John set for it. No rented machine is running.
 
-## What is still owed if the test is taken up again
+## What a new test would also need
 
 - The launcher hung on the connection that starts the job, on both runs, and was closed by hand each time (the
   deadline that deletes the machine was armed throughout). Fixing it needs no ruling.
-- The launcher's defaults still name the first run's go; a new run needs its own spending-record row and ceiling.
-- The self-model half of H1, and the split test (Q11), are not designed. The split test's planned route, taking the
+- The launcher's defaults still name the first run's go; any new run needs its own spending-record row and ceiling.
+- The self-model half of H1, and the split test (Q11), are not designed, and nothing here depends on them. The split test's planned route, taking the
   speaker cue out of the input, risks removing incoming information rather than the split itself; the Working
   Position on the split says those two losses must be told apart.

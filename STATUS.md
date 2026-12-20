@@ -26,10 +26,11 @@ unless a pull request is named.*
   or the headline (16 of 53 predictions tested). A reading that should change one is written up and waits for John
   (worklog decision of 2026-12-20, "The theories tracker's weekly reading keeps running"). Everything else is paused.
 - **Where each thread stopped, and where to restart it:**
-  - **The workspace removal test (experiment 11).** Step 0 ran twice ($6.02 in all) and the same four stops fired;
-    the lens check cannot pass under the rule as written. Four choices wait on John. Restart from
-    `experiments/11-workspace-removal-test/STATUS-paused-2026-12-20.md`; the records are on pull requests 259, 260
-    and 268, unmerged.
+  - **The workspace removal test (experiment 11): closed by John on 2026-12-20.** Step 0 ran twice ($6.02 in all)
+    and the same four stops fired; the lens check cannot pass under the rule as written, and three other checks
+    fail on their own. Nothing was shown either way about a shared workspace, and Q10 stays open. The closing record
+    is `experiments/11-workspace-removal-test/STATUS-closed-2026-12-20.md`, with what a new test would need; the
+    records from pull requests 259, 260 and 268 are merged.
   - **The loop removal test (experiment 10).** Unchanged since its pause on 2026-11-24. Restart from
     `experiments/10-loop-removal-test/STATUS-paused-2026-11-24.md`.
   - **The split test (Q11).** Not designed. Its predicted damage follows the published Working Position on the split
@@ -53,7 +54,7 @@ unless a pull request is named.*
   - There is no one-page statement of the current answer to the project's question: the least structure that makes a
     working mind.
   - The site's spending line still runs to 2026-12-11; the rerun's $2.72 and the storage since are in
-    `docs/spending-record.md` on pull request 268.
+    `docs/spending-record.md`.
 
 ## WHERE THINGS STAND 2026-12-11 — the spending record runs to today: about $447 to $466 across every vendor
 
