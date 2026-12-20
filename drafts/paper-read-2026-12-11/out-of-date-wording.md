@@ -40,8 +40,13 @@ names are the paper's own, so you can find each place in the PDF.*
   measuring it, until the book states a pattern of damage that a centre predicts
   and plain routing does not. The paper says this itself in "The constructive
   turn, as it ran", so the Abstract and that paragraph now disagree with each
-  other. Second, the revised account approved on 2026-10-23 declares no floor at
-  all, and the paper says that too, in its last paragraph. The run fell into the
+  other. Second, the revised account approved on 2026-10-23 withdrew binding as
+  the floor, and the sharp line, but not the floor itself. The Working Position
+  on the seven features (`a-map-not-a-line.md` on Sentient Horizons) says "There
+  is a floor: a rock is clearly below it", and leaves open where it lies and how
+  sharp it is. The paper's last paragraph says the account declares no floor, so
+  that sentence is out of date too. *(Corrected 2026-12-20: this list first
+  repeated the paper's "declares no floor".)* The run fell into the
   registration's "inconclusive" outcome, which the Methods list of outcomes
   leaves out (the third referee report, point 1, makes the same case).
 
@@ -124,6 +129,46 @@ designs. But a reader who knows the project will ask why the paper stops in Octo
   (`editorial/2026-10-23-assembled-time-revised-theory.md` in sentient-horizons),
   which a reader outside cannot open. If a public version exists, it can be cited
   instead.
+
+## 9. The project's direction since 2026-12-13 (added 2026-12-20)
+
+- **The paper says** nothing about it: it was written before your rulings of
+  2026-12-13.
+- **The record says** the project is about minds: it asks what the least
+  structure is that makes a working mind, and holds that experience *is* that
+  structure seen from the inside. Existing AI models are judged by their
+  structure, never by their behavior, and the project never gives a verdict that
+  a system is conscious (`data/project.toml`, the question and the founding
+  statement). Wherever the paper says what the programme is for, it now
+  describes an earlier aim.
+
+## 10. Spelling (added 2026-12-20)
+
+- **The guide says** the paper was put into British spelling (README, "What
+  changed since version 0.2").
+- **The record says** everything public in the family is now spelled the
+  American way (`~/Code/CLAUDE.md`, "American spelling", your rulings of
+  2026-12-11 and 2026-12-13). The paper's "programme", "centre", "behavioural"
+  and the like would change.
+
+## 11. The behavior result beside the removal test (added 2026-12-20)
+
+- **The paper says** (Discussion, after "The constructive turn, as it ran") that
+  a parallel behavioral programme found most of the models' giving way under
+  social pressure was masked rather than real (the companion result on
+  sycophancy, "11 true capitulations in 540 ladders").
+- **The record says** that since 2026-12-13 existing models are judged by their
+  structure, never by their behavior. The figures stand, but a result about
+  behavior can only sit beside this project's work as a separate finding, not
+  as part of judging what these models are.
+
+## 12. The framing as a whole (added 2026-12-20)
+
+Items 2, 4, 5 and 9 together mean the paper's frame, not only some sentences,
+has fallen behind: it is built around "self-indexed integration" and a "floor
+claim made to lose", and the project now asks a different question. Your read
+may be best spent deciding what the paper is now for, before marking sentences
+one by one.
 
 ## Checked and not out of date
 

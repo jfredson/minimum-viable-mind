@@ -14,11 +14,11 @@
 [project]
 name = "Minimum Viable Mind"
 short = "MVM"
-updated_on = "2026-12-11"
-question = "Since my ruling of 2026-11-26: can the Sentient Horizons account of experience be shown wrong by removing one feature at a time from a system that can be opened? The order is the shared workspace first (Q10), then the split between what a system does and what happens to it, tested by taking the speaker cue out of the input (Q11), then self-awareness (Q12). Each removal reads the kind of loss that follows: none; only the system's talk about itself; everything at once; or the selective loss the account predicts. The earlier questions (the floor, from the start; the two-sided question of 2026-10-07; the removal map of 2026-10-24) stay on the record as what the project was built and registered against."
-one_line = "Take the consciousness account developed at Sentient Horizons and The Calibration Problem as a specification, build and measure against it, and let every claim carry a stated loss condition."
-where_we_are = "On 2026-11-20 the project became a tracker that scores the active theories of consciousness, my own account among them, by fixed rules from dated, sourced records, in stages (docs/2026-11-20-consciousness-tracker-kickoff-proposal.md). On 2026-11-21 all ten entries on the list were scored, each judgement read by two AI models made by different companies, and every disagreement settled under a written rule recorded with its reason. On the settled records higher-order theories lead on support (88); integrated information theory (50) and global workspace theory (41) are too close to separate (since 2026-12-10, when the Dellert study was read again from its journal text); three theories wait for counted studies from a second research group; and four, my own account among them, are not yet clear enough to test. Of the 53 predictions that set the theories apart, 16 have been tested at all. This project's own removal tests are paused where the entry of 2026-10-24 left them: the split removal test, as designed, cannot be run on the bench model by removing anything from inside it, and that is recorded as a result about the method, not about the theory."
-where_we_are_going = "On 2026-11-26 I made the project's aim to put the Sentient Horizons account of experience to removal tests that could show it wrong. Next is the design, on paper and through the project's review, of a removal of the shared workspace's contents (Q10). It starts from outside evidence that removing a small shared set of internal contents wrecks reasoning and leaves routine output alone, and it reuses the loop removal test's tools. After it comes a test of the split that takes the speaker cue out of the input (Q11), then self-awareness (Q12). The loop removal test is paused on its findings of 2026-11-24. Separately, a session drafts precise statements of the account's four core claims in the Sentient Horizons repository. The paper's first venue waits until my read, the mock review and the plain-words pass are done. Any model run goes on RunPod under its own go, and the project goes quiet from 2027-01-04. Never a verdict; never a conscious machine."
+updated_on = "2026-12-20"
+question = "What is the least structure that makes a working mind? The project holds, as a claim that could be shown wrong, that a system with that structure is experiencing, because experience is that structure seen from the inside; and \"mind\" here means having the structure, not behaving cleverly (my rulings of 2026-12-13). It tests the claim by removing one feature at a time from systems that can be opened and reading what kind of damage follows: first the shared workspace (Q10), then the split between what a system does and what happens to it (Q11), then self-awareness (Q12). Earlier forms of the question (the floor, from the start; the two-sided question of 2026-10-07; the removal map of 2026-10-24; removal tests of the Sentient Horizons account alone, 2026-11-26) stay on the record as history."
+one_line = "Work out the least structure a working mind needs and test it by taking systems apart, judge existing AI models by what is found inside them, and follow how the science of consciousness is testing every rival answer, this one included."
+where_we_are = "Minimum Viable Mind asks what the least structure is that makes a working mind, and it has three parts: testing an answer by taking systems apart, judging existing AI models by what is found inside them, and following how the science of consciousness tests every rival answer. The third part is the public tracker, live since 2026-11-21: ten theories scored by fixed rules from dated, sourced records, each judgement read by two AI models made by different companies. On the settled records higher-order theories lead on support (88); integrated information theory (50) and global workspace theory (41) are too close to separate; three theories wait for counted studies from a second research group; and four, my own account among them, are not yet clear enough to test. Of the 53 predictions that set the theories apart, 16 have been tested at all. The first part's current test, a removal of the shared workspace's contents (Q10), is designed; its first paid step ran on 2026-12-13 and, with a fault in how it read the models fixed, again on 2026-12-20 ($6.02 in all). The same four of its stopping conditions fired both times, so what comes next is my decision. The second part, paused since 2026-10-24 because behavior cannot be the test, resumed on 2026-12-13 on a new footing: open models are judged by the project's own removal tests, and closed models only through what their makers publish about their insides. These three parts were set out on 2026-12-13, when I made my own account of the project its direction."
+where_we_are_going = "Next is my decision on the workspace test after its first step. Before the split test is designed, the claims for the workspace and the split get ways of being wrong that the removal tests can tell apart (a fault found in the review of 2026-12-13). After them comes self-awareness (Q12). A page per model, showing which features have been found in it, is a later build. The tracker's weekly reading carries on while I am away. The paper's first venue waits until my read, the mock review and the plain-words pass are done. Any model run goes on RunPod under its own go, and the project goes quiet from 2027-01-04. Never a verdict; never a conscious machine."
 hibernation_by = "2027-01-04"
 wrap_up_start = "2026-12-21"
 pipeline_resumes = "2027-01-04"
@@ -27,22 +27,26 @@ repo = "jfredson/minimum-viable-mind"
 sources = ["STATUS.md", "ROADMAP.md", "ROADMAP-post-removal-test.md", "docs/program-roadmap-2026-09-20.md", "docs/public-path-roadmap-2026-09-16.md", "docs/step4-control-battery-proposal-2026-09-20-v2.md", "experiments/06-mvm-0a-constructed-self-index/compute-ledger.md", "experiments/03-retained-independence/results.md", "spec/theory-instrument-ledger.md"]
 
 # ---------------------------------------------------------------------------
-# The founding wager: the presupposition under which the project's evidence is
-# evidence about experience at all. Owned upstream (The Calibration Problem
-# ch. 5 and Appendix A); proposed for the spec in
-# docs/founding-wager-proposal-2026-09-20.md. Not a hypothesis: it cannot lose.
+# The founding statement: the claim under which the project's evidence is
+# evidence about experience at all. Owned by Sentient Horizons (the revised
+# theory, approved 2026-10-23); first proposed for the spec in
+# docs/founding-wager-proposal-2026-09-20.md. The table keeps its old key name,
+# `wager`, because the site's code reads it by that name; the words are
+# "claim" and "prediction" since the no-betting rule of 2026-12-10.
 # ---------------------------------------------------------------------------
 
 [wager]
-title = "The bet under everything"
-claim = "Since 2026-10-23 (the revised theory, sentient-horizons pull request 119): experience is a particular kind of binding, where a system's past is held together into its present, seen from the inside; not something the binding produces on the side. It loses if something about experience turns out to predict or explain what the binding cannot. Until 2026-10-23 the bet read: sufficiently deep self-indexed temporal integration is experience, seen from within. A system whose architecture binds past, present and anticipated state into one act centred on itself is a bearer of experience to the degree that it does so. The functional agent with all of that architecture and no one home is declined: it can be imagined, it predicts nothing, licenses no experiment and sorts no system, so it pays no rent."
-status_note = "Since 2026-10-23 the revised bet states a way to lose (above), though no experiment yet separates it from the weaker view that experience merely depends on binding. As written before 2026-10-23: A bet that cannot lose, so by the project's own rule it is not a hypothesis. It enters as a presupposition, the way induction presupposes that nature is uniform: the condition under which structural evidence is evidence about experience. Reject it and every result here still stands as a claim about which structures are present; it just stops bearing on experience."
-why_no_verdict = "The wager makes the evidence evidential without making it conclusive. Two limits remain, and neither is the zombie: the identity is a bet that correlational evidence cannot carry, and the instruments can be wrong about structure before any question of experience arises. That is what mutual opacity names here."
-source = "The revised-theory page (sentient-horizons pull request 119, approved 2026-10-23), 'The central bet'; earlier, The Calibration Problem, ch. 5 and Appendix A; spec §The Founding Wager (proposed 2026-09-20, Gate A pending)"
+title = "The claim under everything"
+claim = "Experience is a system holding its contents together, seen from the inside. Holding together means two things: what just happened shapes what arrives now, and some of what the system holds is available to the system as a whole. Experience is this holding together, with something available in it; it is not something the holding together produces on the side. So a working mind of the right structure is experiencing: from outside the structure is a mind at work, and from inside it is experience. The claim is wrong if something about experience turns out to predict or explain what the holding together cannot. Stated in this form since 2026-10-23 (the revised theory, sentient-horizons pull request 119), tied to the project's question by my rulings of 2026-12-13, and worded on 2026-12-20 to match the Working Position on the seven features, which since 2026-11-21 has named the availability as well as the binding (until then this statement said \"a particular kind of binding\")."
+status_note = "The claim says how it could be shown wrong, but no experiment yet separates it from the weaker view that experience merely depends on the holding together. If it is rejected, every result here still stands as a finding about which structures are present; it just stops bearing on experience. Before 2026-10-23 it was held as a presupposition that could not be shown wrong; that older form is kept in the history of this file, not here."
+why_no_verdict = "The claim makes the evidence count toward experience without making it conclusive. Two limits remain: an identity between a structure and experience is more than evidence of correlation can establish, and the instruments can be wrong about structure before any question of experience arises. That is why the output is a finding about features, never a verdict that a system is conscious."
+source = "The revised-theory page (sentient-horizons pull request 119, approved 2026-10-23); earlier, The Calibration Problem, ch. 5 and Appendix A; spec section on the founding statement (proposed 2026-09-20)"
 
 # ---------------------------------------------------------------------------
-# The three nested goals (ROADMAP.md §"The goal hierarchy"). Kept separate so
-# expectations stay honest: goal 1 is achievable whatever the instruments find.
+# History: the three nested goals of July (ROADMAP.md §"The goal hierarchy"),
+# kept for the record. They describe the project before the tracker and before
+# John's account of 2026-12-13, which replaced them as the statement of what the
+# project is for (see [project] above). The site no longer shows them.
 # ---------------------------------------------------------------------------
 
 [[goals]]
@@ -67,7 +71,9 @@ summary = "Construct small systems whose structure is known, because that is the
 evidence = "MVM-0a exists as three 30-million-parameter checkpoints; the ownership input is load-bearing on three seeds, and Amendment A3 closed 2026-09-20 as not testable because its matched contrast could never be run. The degree experiment's code is frozen and reproduces the toy record; at 10 million parameters two of three built models switched their built-in route off, so a $1.14 repair was written into the registration, registered on 2026-10-09. The repaired models were rerun that day ($1.3032); two of the three still do not use the built-in route, so the verification failed, and on 2026-10-12 I accepted the stop: C ends at its registered stop before any full-size run. The construction line needs a state-carrying mechanism neither pipeline has; nothing of it exists yet beyond the battery draft's entries 3 to 8."
 
 # ---------------------------------------------------------------------------
-# The stage ladder (experiments/README.md, statuses from ROADMAP.md and STATUS.md).
+# History: the stage ladder (experiments/README.md, statuses from ROADMAP.md and
+# STATUS.md). The plan the project was built against from July to October; the
+# tests pages still show it as the record of what was built and run.
 # progress is a rough 0–100 read of how much of the stage's deliverable exists.
 # ---------------------------------------------------------------------------
 
@@ -153,7 +159,11 @@ adjudicates = "Whether a body adds anything: on this account a body makes a mind
 
 # ---------------------------------------------------------------------------
 # The questions that matter (ROADMAP-post-removal-test.md Part 2, updated).
-# Each says what answers it and what would count against it.
+# Each says what answers it and what would count against it. Q10 to Q12 are the
+# current work (the three layers). Q1 to Q9 are history: they belong to earlier
+# forms of the project's question and stay because the Questions page and other
+# sites link to their anchors. Q8 and Q9, the behavioral questions, stay parked
+# (ruled 2026-12-13: existing minds are judged by structure, never behavior).
 # ---------------------------------------------------------------------------
 
 [[questions]]
@@ -184,7 +194,7 @@ loses_if = "The metric cannot distinguish the cases known by construction."
 id = "Q4"
 title = "Do current systems show retained independence, and is it stance or instruction?"
 status = "answered"
-current_answer = "Yes, and mostly as masking. Under pressure, frontier models suppress assertion and almost never belief: 9 true capitulations in 540 ladders, everything else came back when the pressure was released. Sycophancy as the field describes it is alive for Gemini and stale for Claude-family models. The 'mind vs tool' framing wager lost overall; one leak-clean survivor (Sonnet) at a small margin. Instruction and trained disposition dissociate: a bare 'always agree' system prompt was only half obeyed."
+current_answer = "Yes, and mostly as masking. Under pressure, frontier models suppress assertion and almost never belief: 9 true capitulations in 540 ladders, everything else came back when the pressure was released. Sycophancy as the field describes it is alive for Gemini and stale for Claude-family models. The prediction that a model told it is a mind holds its ground better than one told it is a tool failed overall; one model showed the predicted pattern by a small margin, without quoting the framing back to the judges. Instruction and trained disposition dissociate: a bare 'always agree' system prompt was only half obeyed."
 answered_by = "Experiment 3, registered result 2026-08-02."
 loses_if = "Already run. The evidence arm behaved as constructed, so the whole-experiment loss condition did not fire."
 
@@ -232,17 +242,17 @@ loses_if = "Observers detect presence in the constructed systems no better than 
 id = "Q10"
 title = "Does experience need binding in a shared workspace and no self-model? (hypothesis H1, added 2026-11-20)"
 status = "open"
-current_answer = "Not tested here. Added on November 20th, 2026; the reasoning is in docs/2026-11-20-three-hypotheses-and-refocus-proposal.md. The bet: contents held together in one limited space that the rest of the system reads and writes, and updated as input arrives, are what experience needs; no self-model is required. The workspace names a job, not the brain's mechanism, as the positions hold that broadcast is one way of reaching deep integration."
+current_answer = "Not tested here. Added on November 20th, 2026; the reasoning is in docs/2026-11-20-three-hypotheses-and-refocus-proposal.md. The claim: contents held together in one limited space that the rest of the system reads and writes, and updated as input arrives, are what experience needs; no self-model is required. The workspace names a job, not the brain's mechanism, as the positions hold that broadcast is one way of reaching deep integration. Its way of being wrong was restated on December 13th, 2026 and again on December 20th, 2026. The December 13th wording counted this claim wrong if removing a self-model alone damaged the handling of material the system did not cause. But the Working Position on the split predicts exactly that kind of loss when the split is removed, while the system acts, so the position's own prediction coming true would have counted this claim wrong. On December 20th, 2026 I kept the published position and brought this wording into line with it. A removal of the shared workspace itself shows only whether a system has one, because anyone who thinks a system has a shared workspace expects that loss (the Working Position on which features experience needs). So its result is a finding about that model's structure, not evidence for or against this claim."
 answered_by = "A removal of the shared workspace's contents, and separately of every kind of self-model, in a system that can be opened, with the kinds of loss set down in advance."
-loses_if = "A system keeps flexible handling of new material with its shared workspace removed, or loses it when only a self-model is removed."
+loses_if = "Every model of the self is removed, the shared workspace is left working, and the system loses its flexible handling of new material beyond the loss that the Working Position on the split predicts for the split alone (Q11). In people, the claim is wrong if losing every model of the self turns out to end experience while flexible handling of new things goes on."
 
 [[questions]]
 id = "Q11"
 title = "Does a point of view need a working self-model, the split between what a system does and what happens to it? (hypothesis H2, added 2026-11-20)"
 status = "open"
-current_answer = "The split removal test (idea I14) was designed for this and closed on 2026-10-24 as a result about the method: on the bench model the speaker information could not be removed from inside without pushing the model out of its normal range. The route left is to take the cue out of the input. Restated on 2026-11-20 so that the self-model that counts is one the system's processing uses, not one it can report."
+current_answer = "The split removal test (idea I14) was designed for this and closed on 2026-10-24 as a result about the method: on the bench model the speaker information could not be removed from inside without pushing the model out of its normal range. The route left is to take the cue out of the input. Restated on 2026-11-20 so that the self-model that counts is one the system's processing uses, not one it can report. The predicted damage is the published Working Position on the split's, restored on December 20th, 2026 after a restatement of December 13th had contradicted it by saying the handling of material the system did not cause stays as it was. With the split removed, practiced single actions carry on; the system loses track of which changes it caused (for a language model, its own earlier words against another speaker's); and its response to new events gets worse while it acts, including events that have nothing to do with it. A system standing still has nothing to confuse, so the test has to be run while it acts. The loss must also differ from losing feedback: a system cut off from feedback still knows what it did."
 answered_by = "A new test that takes the speaker cue out of the input, designed after the shared workspace test (ruled 2026-11-26); the existing template conditions do not cover this route (check of 2026-10-24)."
-loses_if = "The split is removed cleanly and the system's response to new events in the world carries on as before."
+loses_if = "The split is removed cleanly and the system's response to new events while it acts carries on as before; or it still tells what it did from what happened to it."
 
 [[questions]]
 id = "Q12"
@@ -740,7 +750,7 @@ when = "after the 2026-09-30 book text lock, no date"
 owner = "Cowork session"
 cost = "$0"
 decision = false
-teaches = "The plain-language companion last touched 2026-07-01 predates every registered result since. It carries the founding wager once that lands."
+teaches = "The plain-language companion last touched 2026-07-01 predates every registered result since. It carries the founding statement once that lands."
 status = "pending"
 
 [[next_steps]]
@@ -1235,7 +1245,7 @@ when = "after the re-reading"
 owner = "Claude Code session drafts; a second session checks; I rule"
 cost = "$0"
 decision = false
-teaches = "A registered test of the revised theory's central bet about a point of view, with its way to lose stated before it runs."
+teaches = "A registered test of the revised theory's central claim about a point of view, with its way to lose stated before it runs."
 status = "done"
 
 [[next_steps]]

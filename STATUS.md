@@ -16,6 +16,45 @@ of 2026-12-21 — while the weekend roadmap (`docs/weekend-roadmap-2026-09-24.md
 only a schedule laid over that dated line and gives way to it wherever the two
 disagree.
 
+## WHERE THINGS STAND 2026-12-20 — work is paused: the theories tracker's weekly reading carries on, and each other thread has a note on where it stopped
+
+*Written 2026-12-20 by the session that finished the project's roadmap for the year. Everything below is on `main`
+unless a pull request is named.*
+
+- **What carries on.** The theories tracker's weekly reading, every Tuesday at 06:00 Pacific. Each reading is a filed
+  record and goes live without approval; it only adds rows and flags items, and never changes a score, a prediction
+  or the headline (16 of 53 predictions tested). A reading that should change one is written up and waits for John
+  (worklog decision of 2026-12-20, "The theories tracker's weekly reading keeps running"). Everything else is paused.
+- **Where each thread stopped, and where to restart it:**
+  - **The workspace removal test (experiment 11).** Step 0 ran twice ($6.02 in all) and the same four stops fired;
+    the lens check cannot pass under the rule as written. Four choices wait on John. Restart from
+    `experiments/11-workspace-removal-test/STATUS-paused-2026-12-20.md`; the records are on pull requests 259, 260
+    and 268, unmerged.
+  - **The loop removal test (experiment 10).** Unchanged since its pause on 2026-11-24. Restart from
+    `experiments/10-loop-removal-test/STATUS-paused-2026-11-24.md`.
+  - **The split test (Q11).** Not designed. Its predicted damage follows the published Working Position on the split
+    since 2026-12-20 (pull request 264). The planned route, taking the speaker cue out of the input, risks removing
+    incoming information rather than the split itself.
+  - **The removal-test paper.** It becomes a short methods paper (decided 2026-12-20, after the mock peer review in
+    `docs/reviews/2026-12-20-mock-peer-review/`, pull request 266). John's marks go in
+    `drafts/paper-read-2026-12-11/sentences-i-would-not-defend.md`; the rewrite works from those marks and from the
+    review's `response.md`. A second outside reader waits for the rewritten draft.
+  - **The theories tracker.** Two source checks wait on the authors' replies to John's emails (Lau and Rosenthal 2011;
+    the full text of Liu and colleagues 2026).
+- **Loose ends, noted and not fixed:**
+  - The first hypothesis's title ("experience needs binding in a shared workspace") is stronger than the published
+    position, which leaves open whether experience needs a full workspace.
+  - Nothing checks this project's public wording against the Working Positions automatically. The Sentient Horizons
+    positions check covers only that site, which is how the split conflict fixed on 2026-12-20 got through.
+  - The tracker pages still spell "judgement" the British way in places; the family's public spelling is American.
+  - The About page's header comment still calls the page a draft not yet through the voice and plain-language checks.
+  - Two old tasks from the summer's Stage 3 work (the external write-up, and extending the grid to other models) are
+    stale.
+  - There is no one-page statement of the current answer to the project's question: the least structure that makes a
+    working mind.
+  - The site's spending line still runs to 2026-12-11; the rerun's $2.72 and the storage since are in
+    `docs/spending-record.md` on pull request 268.
+
 ## WHERE THINGS STAND 2026-12-11 — the spending record runs to today: about $447 to $466 across every vendor
 
 *Written 2026-12-11 by the working session that brought the spending record up to date, on branch

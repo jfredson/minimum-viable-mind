@@ -1,4 +1,4 @@
-# The workspace removal test (experiment 11): design, version 0.7.2
+# The workspace removal test (experiment 11): design, version 0.7.3
 
 *Version 0.1 was written 2026-11-26 by a working session, on John's "Start designing the shared workspace
 test". That was the same day he ruled that the shared workspace (hypothesis H1, open question Q10) is
@@ -62,6 +62,15 @@ This test does that, with four more things added:
 - the ways it could count against the account are fixed first;
 - two comparisons: one matched on damage, and the study's own control, matched in size at every position.
 
+*Version 0.7.3, 2026-12-20, changes only what the outcomes mean, on John's ruling of that day. A removal of the
+shared workspace shows only whether a model has one; anyone who thinks a system has a shared workspace expects
+the loss, so the result cannot set the account apart from global workspace theory (the Working Position on which
+features experience needs, `open-which-features.md` on Sentient Horizons). Every outcome is therefore reported
+as a finding about the models' structure, never as a test of the account, and the account's text is not
+revised on any outcome of this test. Nothing else changes: no item, cut-off, comparison or power target. The
+outcome names "the workspace half of H1 passes" and "counts against H1", where they still appear in sections
+9 and 12, mean the renamed outcomes in sections 5 and 7.*
+
 ## 1. Where this comes from
 
 **The hypothesis.** Open question Q10, hypothesis H1: experience needs binding in a shared workspace, and no
@@ -73,6 +82,10 @@ of 2026-11-20, section 3).
   not cause that collapse.
 - **H1 loses** if a system keeps flexible handling with its workspace removed, or loses it when only a
   self-model is removed.
+- *Note added 2026-12-13:* the second half of H1's "loses" line was restated in `data/project.toml` (Q10).
+  It now reads: removing the self-model alone damages handling of material the system did not cause. The
+  split's own damage (Q11) is confusing what it did with what happened to it. This test does not change: it
+  leaves the self-model half for later (section 9), and that later design uses the restated lines.
 
 **The loop removal test (experiment 10) was the first try at H1.** It was paused on 2026-11-24
 (`experiments/10-loop-removal-test/STATUS-paused-2026-11-24.md`). It asked whether the "message" one research
@@ -156,8 +169,9 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 
 **What one run can say:**
 - whether this candidate workspace, found by this tool, has the removal profile H1 predicts, in these models;
-- if it holds on two model families with both comparisons agreeing, that the workspace half of H1 has passed a test
-  it could have failed.
+- if it holds on two model families with both comparisons agreeing, that a shared workspace was shown present in
+  these models, by a test that could have failed. That is a finding about the models' structure, not a test of
+  the account (version 0.7.3).
 
 **What one run cannot say:**
 - **Anything about experience.** A removal shows a loss of ability. The account claims the workspace's job is
@@ -166,7 +180,8 @@ use of the same property, beyond two comparisons matched on damage, by margins f
 - **That the J-space is the workspace.** It is one candidate, found by one tool. Section 6 fixes in advance
   which arguments against a result are closed, and on what conditions.
 - **The self-model half of H1.** John ruled on 2026-11-26 that it is designed later, together with the
-  speaker-cue test. Until it runs, an outcome A here is reported as **the workspace half of H1**, never as H1.
+  speaker-cue test. Until it runs, an outcome A here is reported as **a shared workspace shown present in these models**, never as
+  support for H1 or for the account (version 0.7.3).
 
 ## 3. The models and lenses
 
@@ -535,10 +550,10 @@ against H1.
 
 | Model 1 | Model 2 | Reported as |
 |---|---|---|
-| A | A | The workspace half of H1 passes |
+| A | A | A shared workspace shown present (until version 0.7.3, "the workspace half of H1 passes") |
 | A | E, F or not testable | A result about that one model; no claim about H1 |
 | A | B, C or D | Mixed: counts neither way, and the design returns to John |
-| B, C or D | B, C or D | Counts against H1 |
+| B, C or D | B, C or D | No shared workspace shown (until version 0.7.3, "counts against H1") |
 | B, C or D | E, F or not testable | A result about that one model; no claim about H1 |
 | E, F or not testable | E, F or not testable | No verdict, or a result about the method (E is worded as in section 7) |
 | G, "depends on one property family" or "depends on the language families", on either model | anything | Counts neither way; reported plainly, and the design returns to John |
@@ -599,11 +614,16 @@ reported.
 
 ## 7. What each outcome means
 
-- **The workspace half of H1 passes** (A on both models). The structure the account needs is there, and it
-  behaves as predicted when removed, in independent hands, on open models. It says nothing yet about the
-  self-model half, nor about experience.
-- **Counts against H1** (B, C or D on both models). It is reported in those words on the project's site and
-  in the Working Positions' ledger, and the account's text is revised to match.
+- **A shared workspace shown present** (A on both models; until version 0.7.3, "the workspace half of H1
+  passes"). Removing the candidate workspace costs flexible use more than routine use, as anyone who thinks
+  these models have a shared workspace expects. It is a finding about the models' structure, and it can be
+  used in judging these models by what is inside them. It is not support for the account, which this removal
+  cannot set apart from global workspace theory, and it says nothing about the self-model half or about
+  experience.
+- **No shared workspace shown** (B, C or D on both models; until version 0.7.3, "counts against H1"). It is
+  reported in those words on the project's site, as a finding that this candidate, found by this tool, does
+  not behave as a shared workspace in these models. It does not count against the account, which never says
+  these models have a shared workspace, and the account's text is not revised because of it.
 - **Graded** (G on either model). Both kinds of task lost, flexible clearly more. It is reported plainly, as
   neither support nor refutation, and the design returns to John. John ruled this on 2026-11-27.
 - **One model, or mixed.** It is a result about that model, or it returns to John. It is never quietly read as

@@ -1,40 +1,51 @@
 # The open questions: beside the ranking, moving no score (tracker pattern rule 1.2).
 # The five come from the kickoff proposal, section 3 ("Beside the trunk, never moving it"),
-# in its order. Written 2026-11-21 for the stage 3 site; the wording of `title` and `plain`
-# is draft copy, not yet through the voice and plain-language checks.
+# in its order. First written 2026-11-21; reworded 2026-12-20 after the Drift Review sitting of
+# 2026-12-13 (piece 5) and put through the plain-language rules in ~/Code/CLAUDE.md, with
+# American spelling.
 #
-# `bears_on` stays empty on purpose. Which predictions bear on which question is a judgement
-# about the records, so it belongs in the tracker records (a `questions` field on each
-# prediction in data/tracker/predictions.toml, read by scripts/export_tracker.py), where the
-# scoring work can read it twice like any other judgement. Until then every count on the
-# page is zero, and the page says why.
+# Which predictions bear on which question is a judgment about the records, so it lives in the
+# tracker records: a `questions` field on each prediction in data/tracker/predictions.toml,
+# filled only where the link is clear (data/tracker/README.md). scripts/export_tracker.py adds
+# those predictions to each question here. As of 2026-12-20, twelve predictions are linked:
+# five to "features", five to "machines", one to "fading" (one prediction, seth-living-only,
+# is linked to both "features" and "machines"), and two to "animals". None is linked to
+# "groups".
+#
+# `bears_on` stays empty: the links belong in the records, not here.
+#
+# `note` is optional. It says plainly what the list of predictions cannot show on its own: where
+# the theories on the list have made no prediction that a test could check, or where the linked
+# predictions name no such test. The page prints it under the question.
 
 [[question]]
 id = "features"
 title = "Which features does experience need?"
-plain = "Every theory names some things a system must have to experience anything at all, and treats others as extras."
+plain = "Every theory names some things a system must have to experience anything at all, and treats other things as extras that make experience richer."
 bears_on = []
 
 [[question]]
 id = "machines"
 title = "Could a machine have experience?"
-plain = "Some theories say the right organisation is enough, whatever it is made of; others say a living body, or a certain kind of physical hardware, is needed."
+plain = "Some theories say the right organization is enough, whatever it is made of. Others say experience needs a living body, or a certain kind of physical hardware."
 bears_on = []
 
 [[question]]
 id = "animals"
 title = "Which animals have experience?"
-plain = "A theory that says what experience needs also says which animals have it, though few theories have been tested on that."
+plain = "A theory that says what experience needs also says which animals have it, because some animals have those things and others do not. Few theories have been tested on animals in this way."
+note = "Two predictions on the list draw a line among living things: one says that nothing without a nervous system is conscious, and one says that basic feeling comes from the brainstem, so it survives without the outer layer of the brain. Neither names a test that would show whether a particular kind of animal has experience."
 bears_on = []
 
 [[question]]
 id = "fading"
 title = "Can experience fade to nothing, by degrees?"
-plain = "Some theories make experience a matter of more or less, so that it could thin out gradually; others make it all or nothing."
+plain = "Some theories make experience a matter of more or less, so that it could thin out gradually until nothing is left. Others say it is either there or not."
 bears_on = []
 
 [[question]]
 id = "groups"
 title = "Can a group share one present moment?"
-plain = "Whether two or more minds joined closely enough could have one experience between them, and what that would take."
+plain = "Whether two or more minds, joined closely enough, could have one experience between them, and what that would take."
+note = "None of the theories on the list has made a prediction about this that a test could check, so no prediction is listed here."
 bears_on = []
