@@ -502,6 +502,19 @@ they read it as a site about the theories of consciousness, the name holds; if t
 AI product or a build log, that is the case for renaming, on evidence. Not yet run; it belongs in
 stage 3, once the first screen exists.
 
+*Result, recorded here on 2026-12-20.* The test ran on 2026-11-21, on the stage 3 first screen
+(screenshots `docs/design/2026-11-21-stage3-site/01-home-light-desktop.png` and
+`03-home-light-phone.png`). Both readers read the site as about the theories of consciousness, and
+neither read it as an AI product or a build log: the Claude reader's answer is in
+`docs/design/2026-11-21-stage3-site/cold-reader-claude.md`, and the Gemini reader's (one call,
+$0.0234, under John's go of 2026-11-21) in `cold-reader-gemini.md` beside it. So the name holds on
+this test. The Claude reader added that the name "made me half-expect an AI or startup project, but
+the page didn't back that up", which is the weaker form of the case for renaming; it is not evidence
+for renaming under the test as written. The line above the title has not changed since: the first
+screen on 2026-12-20 still opens with "What is the least a mind needs? Every theory of consciousness
+gives an answer. Here is how ten of them are holding up." The Drift Review sitting of 2026-12-13
+listed the test as not run, because this section still said so; it was not rerun.
+
 **The address.** Open. minimumviablemind.com, .org and .net are taken (John's Cloudflare lookup of
 2026-11-20); the site stays at its present subdomain of sentient-horizons.com until John decides.
 
