@@ -5,7 +5,7 @@
 # GO_KEY with GO_WORDS), and it refuses otherwise. The go of 2026-12-11 for the first run is "Yes, up to $15" (the
 # defaults). For the rerun of 2026-12-20 (John's choice that day: fix the reading fault, rerun both models, about $3,
 # ceiling $6), run it as:
-#   GO_KEY="workspace removal test, step 0 rerun" GO_WORDS="ceiling \$6" CEILING_USD=6 SCORING_BUDGET_S=3600 ./step0_launch.sh
+#   GO_KEY="workspace removal test, step 0 rerun" GO_WORDS="ceiling \$6," CEILING_USD=6 SCORING_BUDGET_S=3600 ./step0_launch.sh
 #
 # What keeps money safe, in order (go request, step0-priced-proposal-2026-12-11.md, "The ceiling"):
 #   1. before anything is created: the go row exists, the balance covers the ceiling, and this Mac is on power;

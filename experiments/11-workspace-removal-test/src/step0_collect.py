@@ -297,15 +297,11 @@ class Hooked:
         """The model's own next-word scores. Both text models already apply their final norm before they hand back
         last_hidden_state (transformers 5.14.1), so the output layer is applied to it directly. Until 2026-12-20 this
         line applied the final norm a second time, which bent every score step 0 read on 2026-12-13
-        (free-steps-findings-2026-12-13.md, section 2; src/test_final_reading.py, part A). A soft cap on the scores, if
-        the model's settings name one, is applied as the model's own forward pass applies it."""
+        (free-steps-findings-2026-12-13.md, section 2; src/test_final_reading.py, part A). Neither model's own forward
+        pass applies anything else (no soft cap), and phase_basics checks this reading against the model's own."""
         with torch.no_grad():
             out = self.text(input_ids=ids, attention_mask=attn, use_cache=False)
-            z = self.lm_head(out.last_hidden_state).float()
-            cap = getattr(self.model.config.get_text_config(), "final_logit_softcapping", None)
-            if cap:
-                z = torch.tanh(z / cap) * cap
-            return z
+            return self.lm_head(out.last_hidden_state).float()
 
     def run(self, ids, attn=None, mode=None, seed=None):
         """Logits under a condition. A removal or Comparison 2 pass needs the clean run's top-10 next words at every
@@ -912,6 +908,8 @@ def main():
         prose = prose_items(H, passages)
         if not os.path.exists(os.path.join(out, "basics.json")):
             phase_basics(H, meta, out)
+        elif not json.load(open(os.path.join(out, "basics.json"))).get("own_reading_pass"):
+            raise SystemExit("basics.json shows no passed reading check: delete it to run the check again")
         if not os.path.exists(os.path.join(out, "lens_quality.json")):
             phase_lens_quality(H, args, out, item_length_tokens(H, items), padding_text)
         pr = json.load(open(os.path.join(out, "prose.json"))) if os.path.exists(os.path.join(out, "prose.json")) else phase_prose(H, prose, out)
@@ -923,7 +921,12 @@ def main():
         if not os.path.exists(os.path.join(out, "lens_family.json")):
             phase_lens_family(H, items, out)
         if not args.no_activity and not os.path.exists(os.path.join(out, "activity.json")):
-            phase_activity(H, prose, out)
+            try:                                               # a diagnostic must never cost the measured run
+                phase_activity(H, prose, out)
+            except Exception as e:
+                log("activity diagnostic failed, carrying on:", repr(e))
+                write_json(os.path.join(out, "activity.failed.json"), {"error": repr(e)})
+                H.m, H.keep_mean, H.active = c1["m"], False, None
         peak = torch.cuda.max_memory_allocated() / 1e9 if device.type == "cuda" else None
         write_json(os.path.join(out, "done.json"), {"seconds": round(time.time() - t0), "peak_gb": peak})
         log(name, "done", round(time.time() - t0), "s")
