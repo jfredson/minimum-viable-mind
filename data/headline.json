@@ -1,5 +1,5 @@
 {
-  "computed_on": "2026-12-13",
+  "computed_on": "2026-12-20",
   "project": {
     "name": "Minimum Viable Mind",
     "short": "MVM",
@@ -13,7 +13,7 @@
     "record": "STATUS.md is the record of record; data/project.toml is its structured twin and the only input here",
     "rule": "every value is read from the data file as written; nothing is computed from anything else, and the one-sentence state is the record's own first sentence"
   },
-  "record_updated_on": "2026-12-13",
+  "record_updated_on": "2026-12-20",
   "ladder": {
     "delivered": 3,
     "total": 8,
@@ -57,23 +57,9 @@
     "date": "2026-12-11",
     "title": "The spending record brought up to date: about $447 to $466 across every vendor to 2026-12-11"
   },
-  "status": "3 of 8 stages delivered; about $447 to $466 spent in total across every vendor from 2026-07-12 to 2026-12-11, by the spending record, with a few early API calls untraced; every new spend approved before it was made, except the storage charge on the rented machines (about $22 since 2026-09-17, about $0.31 a day now), which was approved afterwards on 2026-12-11; log last updated 2026-12-13.",
+  "status": "3 of 8 stages delivered; about $447 to $466 spent in total across every vendor from 2026-07-12 to 2026-12-11, by the spending record, with a few early API calls untraced; every new spend approved before it was made, except the storage charge on the rented machines (about $22 since 2026-09-17, about $0.31 a day now), which was approved afterwards on 2026-12-11; log last updated 2026-12-20.",
   "dates": {
     "wrap_up_start": "2026-12-21",
     "hibernation_by": "2027-01-04"
-  },
-  "tracker": {
-    "what": "The share of the theories' distinguishing predictions, tied to their core claims, that at least one counted study has tested at all. It measures how widely the theories have been tested, not how firmly.",
-    "share_tested": 30,
-    "share_tested_exact": 30.2,
-    "tested": 16,
-    "distinguishing_predictions": 53,
-    "theories_scored": 10,
-    "theories_listed": 10,
-    "worked_out_on": "2026-12-11",
-    "last_reading": "2026-12-08",
-    "waiting_studies": 1,
-    "version": "8ef9e44",
-    "script": "scripts/tracker_scores.py --mode settled, through scripts/export_tracker.py"
   }
 }

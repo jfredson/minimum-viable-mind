@@ -7,6 +7,12 @@ replaces the guide of 2026-10-25 (`docs/paper-reading-guide-2026-10-25.md`),
 whose reading copy was put in Downloads and is no longer there. The paper has
 not changed since that guide was written.*
 
+*Added 2026-12-20: a review of the plan against the Working Positions found that the
+list of out-of-date wording repeated one of the paper's own errors (item 2, the
+floor) and missed four things (items 9 to 12). Both are fixed in
+`out-of-date-wording.md`. Item 12 is worth reading first: the paper's framing,
+not only some of its sentences, has fallen behind the project.*
+
 ## What is in this folder
 
 - **The paper to read**, `paper-reading-copy-2026-12-11.pdf` (21 pages), also as
