@@ -23,6 +23,12 @@ file under OUT/<model>/ as soon as it finishes, so that a run stopped at the cei
                         analysis can also read first-token margins (section 18's added report lines);
   7. lens_family.json   the per-family lens check (spec section 11): over each passage's body positions and every
                         band layer, the share of readings at which each of the family's five names is in the top 10.
+  8. activity.json      a diagnostic added on 2026-12-20, outside the pre-registered step 0: the shape of the band's
+     activity_sample.pt activity, the removal's damage one layer at a time, and the removal with the shared part of
+                        the activity kept; plus a raw 16-bit sample of the activity (see phase_activity).
+
+basics.json also holds, since 2026-12-20, a check that the program's next-word reading is the model's own; the run
+stops there if it is not.
 
 The removal (design section 4): at every position and every layer of the medium band (54% to 79% of depth), rank all
 lens directions by the lens's readout, leave out those whose word is among the clean run's ten likeliest next words at
@@ -59,6 +65,9 @@ C2_TOP = 10              # Comparison 2: the ten nearest bank vectors
 PROSE_N = 40             # neutral prose passages for damage, the ceiling and the reach search
 PROSE_TOKENS = 192
 SEED = 20261211
+READING_TOL = 0.05       # nats: the program's reading may differ from the model's own only by rounding
+ACT_PASSAGES = 12        # the activity diagnostic's prose passages (a subset of the prose set)
+ACT_KEEP = 512           # positions per band layer kept in the raw activity sample
 
 
 def log(*a):
@@ -166,6 +175,8 @@ class Hooked:
         self.record = {}
         self.stats = {}
         self.bank, self.bank_mean = {}, {}
+        self.active = None              # diagnostic (2026-12-20): alter only these band layers; None means all of them
+        self.keep_mean = False          # diagnostic (2026-12-20): alter only the part that varies, keep the bank's mean
         self.handles = [self.layers[l].register_forward_hook(self.make_hook(l)) for l in self.band]
 
     def measure_gain(self):
@@ -250,11 +261,18 @@ class Hooked:
             if self.mode == "record":
                 self.record[l] = h.detach()
                 return None
+            if self.active is not None and l not in self.active:
+                return None
+            mu = self.bank_mean[l].to(h.dtype) if self.keep_mean else None
             if self.mode == "removal":
                 if self.k == 0:
                     new = h
                 else:
-                    new, size = self.project_out_span(h, self.removal_dirs(l, h))
+                    dirs = self.removal_dirs(l, h)
+                    if mu is None:
+                        new, size = self.project_out_span(h, dirs)
+                    else:
+                        new = self.project_out_span(h - mu, dirs)[0] + mu
             elif self.mode == "removal_one":
                 # the same k directions as the span removal, zeroed one at a time in order of score, each scaled to
                 # unit length ("zero out the residual stream's projection onto each", the study's wording)
@@ -265,7 +283,7 @@ class Hooked:
                     u = u / u.norm(dim=-1, keepdim=True)
                     new = new - (new * u).sum(-1, keepdim=True) * u
             elif self.mode == "comp1":
-                new = self.comp1(h)
+                new = self.comp1(h) if mu is None else self.comp1(h - mu) + mu
             elif self.mode == "comp2":
                 new = self.comp2(l, h)
             else:
@@ -276,9 +294,18 @@ class Hooked:
 
     # -- forward passes ---------------------------------------------------------------------------------------
     def logits(self, ids, attn=None):
+        """The model's own next-word scores. Both text models already apply their final norm before they hand back
+        last_hidden_state (transformers 5.14.1), so the output layer is applied to it directly. Until 2026-12-20 this
+        line applied the final norm a second time, which bent every score step 0 read on 2026-12-13
+        (free-steps-findings-2026-12-13.md, section 2; src/test_final_reading.py, part A). A soft cap on the scores, if
+        the model's settings name one, is applied as the model's own forward pass applies it."""
         with torch.no_grad():
             out = self.text(input_ids=ids, attention_mask=attn, use_cache=False)
-            return self.lm_head(self.norm(out.last_hidden_state)).float()
+            z = self.lm_head(out.last_hidden_state).float()
+            cap = getattr(self.model.config.get_text_config(), "final_logit_softcapping", None)
+            if cap:
+                z = torch.tanh(z / cap) * cap
+            return z
 
     def run(self, ids, attn=None, mode=None, seed=None):
         """Logits under a condition. A removal or Comparison 2 pass needs the clean run's top-10 next words at every
@@ -410,10 +437,18 @@ def phase_basics(H, meta, out):
     m_was = H.m; H.m = 0
     diffs["comp1_m0"] = float((torch.softmax(H.run(ids, mode="comp1"), -1) - clean).abs().max())
     H.m = m_was
+    # the reading check (added 2026-12-20): the program's next-word log-probabilities against the model's own forward
+    # pass on the same tokens. A run whose reading is not the model's own measures nothing, so it stops here.
+    with torch.no_grad():
+        own = torch.log_softmax(H.model(input_ids=ids).logits.float(), -1)
+    reading_diff = float((own - torch.log_softmax(H.run(ids), -1)).abs().max())
     res = {"layers": H.L, "width": H.d, "vocab": H.V, "band": H.band, "gain_mean": float(H.gain.mean()),
            "reply_opening": head[-60:], "identity_max_prob_diff": diffs,
-           "identity_pass": all(v <= 1e-5 for v in diffs.values()), "lens": meta}
+           "identity_pass": all(v <= 1e-5 for v in diffs.values()), "lens": meta,
+           "own_reading_max_logprob_diff": reading_diff, "own_reading_pass": reading_diff <= READING_TOL}
     write_json(os.path.join(out, "basics.json"), res)
+    if not res["own_reading_pass"]:
+        raise SystemExit(f"the program's reading differs from the model's own by {reading_diff:.3g} nats: stopping")
     log("basics", json.dumps({k: res[k] for k in ("layers", "width", "band", "identity_pass")}))
     return res
 
@@ -730,6 +765,103 @@ def phase_lens_family(H, items, out):
 
 
 # ---------------------------------------------------------------------------------------------------------------
+# the activity diagnostic (added 2026-12-20; not part of the pre-registered step 0, and it decides nothing)
+# ---------------------------------------------------------------------------------------------------------------
+def phase_activity(H, prose, out):
+    """Why does removing a few directions cost Gemma so much (free-steps-findings-2026-12-13.md, section 2)? The
+    candidate left open there: most of Gemma's activity is one large part shared by every position, and projecting out
+    any direction smears a little of that shared part over the small part that varies. This phase measures:
+      shape       per band layer, on the prose's reply positions: the length of the mean activity against the length
+                  of what varies around it, the share of each position's squared length that lies along the mean, how
+                  much of the mean sits in its ten largest dimensions, and the share of the varying part's spread in
+                  its first ten principal directions;
+      by_layer    the removal's damage with only one band layer altered at a time (which layers do the damage);
+      shared_kept the removal and one random direction, at every band layer, applied to the activity minus the bank's
+                  mean (the shared part), which is then added back unchanged; and the same two as run in step 0, on
+                  the same passages, for comparison. If the shape candidate is right, keeping the shared part should
+                  remove most of Gemma's damage and change little on Qwen.
+    It also saves a raw sample of the activity (ACT_KEEP positions per band layer, 16-bit) to activity_sample.pt."""
+    t0 = time.time()
+    sub = prose[:ACT_PASSAGES]
+    acts = {l: [] for l in H.band}
+    toks = []
+    for ids, start in sub:
+        H.mode = "record"
+        H.logits(ids)
+        H.mode = None
+        for l in H.band:
+            acts[l].append(H.record[l][0, start:].float())
+        toks.append(ids[0, start:].tolist())
+    shape = {}
+    for l in H.band:
+        X = torch.cat(acts[l])                                   # [n, d]
+        mu = X.mean(0)
+        C = X - mu
+        lengths = X.norm(dim=-1)
+        u = mu / mu.norm().clamp_min(1e-9)
+        along = ((X @ u) ** 2 / lengths.pow(2).clamp_min(1e-9))
+        top = mu.abs().topk(10)
+        sv = torch.linalg.svdvals(C)
+        var = sv.pow(2)
+        bm = H.bank_mean[l].float()
+        g = torch.Generator(device=X.device).manual_seed(SEED + l)
+        R = torch.randn(64, X.shape[1], device=X.device, generator=g)
+        R = R / R.norm(dim=-1, keepdim=True)
+        shape[l] = {"positions": int(X.shape[0]),
+                    "mean_length": float(mu.norm()),
+                    "position_length_median": float(lengths.median()),
+                    "varying_length_median": float(C.norm(dim=-1).median()),
+                    "share_of_squared_length_along_mean_median": float(along.median()),
+                    "mean_top10_dims": top.indices.tolist(),
+                    "mean_top10_dims_share_of_squared_length": float(top.values.pow(2).sum() / mu.pow(2).sum()),
+                    "varying_top10_pc_share": float(var[:10].sum() / var.sum()),
+                    "random_direction_change_median": float((X @ R.T).abs().median()),
+                    "random_direction_change_of_varying_part_median": float(((C @ R.T).abs()).median()),
+                    "cosine_prose_mean_to_bank_mean": float((mu @ bm) / (mu.norm() * bm.norm()).clamp_min(1e-9)),
+                    "bank_mean_length": float(bm.norm())}
+    import hashlib as _h
+    raw = {"model": H.model.config.get_text_config().model_type, "band": H.band, "tokens": toks,
+           "activity": {l: torch.cat(acts[l])[:ACT_KEEP].to(torch.float16).cpu() for l in H.band},
+           "bank_mean": {l: H.bank_mean[l].float().cpu() for l in H.band}}
+    raw_path = os.path.join(out, "activity_sample.pt")
+    torch.save(raw, raw_path)
+    with open(raw_path, "rb") as f:
+        raw_sha = _h.sha256(f.read()).hexdigest()
+    del acts, raw
+    res = {"passages": len(sub), "shape": {str(l): v for l, v in shape.items()}, "raw_sample": "activity_sample.pt",
+           "raw_sample_sha256": raw_sha, "raw_positions_per_layer": ACT_KEEP}
+    log("activity shape", json.dumps({l: round(v["share_of_squared_length_along_mean_median"], 3) for l, v in shape.items()}))
+    m_was = H.m
+    try:
+        d, k = damage(H, sub, "removal")
+        res["removal_all_layers"] = {"damage": d, "keeps_top_word": k}
+        H.keep_mean = True
+        d, k = damage(H, sub, "removal")
+        res["shared_kept_removal_all_layers"] = {"damage": d, "keeps_top_word": k}
+        H.keep_mean = False
+        H.m = 1
+        d, k = damage(H, sub, "comp1", seed=5000)
+        res["random_one_all_layers"] = {"damage": d, "keeps_top_word": k}
+        H.keep_mean = True
+        d, k = damage(H, sub, "comp1", seed=5000)
+        res["shared_kept_random_one_all_layers"] = {"damage": d, "keeps_top_word": k}
+        H.keep_mean = False
+        res["by_layer"] = {}
+        for l in H.band:
+            H.active = {l}
+            d, k = damage(H, sub, "removal")
+            res["by_layer"][str(l)] = {"damage": d, "keeps_top_word": k}
+        H.active = None
+        write_json(os.path.join(out, "activity.json"), res)
+    finally:
+        H.m, H.keep_mean, H.active = m_was, False, None
+    res["seconds"] = round(time.time() - t0)
+    write_json(os.path.join(out, "activity.json"), res)
+    log("activity", json.dumps({k: res[k] for k in res if k.endswith("layers")}), res["seconds"], "s")
+    return res
+
+
+# ---------------------------------------------------------------------------------------------------------------
 def item_length_tokens(H, items):
     m = 0
     for x in items:
@@ -748,6 +880,7 @@ def main():
     ap.add_argument("--quick", action="store_true", help="a few items per family, a small bank: the quick try")
     ap.add_argument("--tiny", action="store_true", help="random stand-in models on the CPU, for testing the code")
     ap.add_argument("--cache", default=None, help="with --tiny: the folder holding the downloaded tokenisers")
+    ap.add_argument("--no-activity", action="store_true", help="skip the activity diagnostic added on 2026-12-20")
     args = ap.parse_args()
     device = torch.device("cuda" if torch.cuda.is_available() and not args.tiny else "cpu")
     torch.backends.cuda.matmul.allow_tf32 = False      # 32-bit products stay 32-bit, so rankings are exact
@@ -789,6 +922,8 @@ def main():
             phase_items(H, items, out)
         if not os.path.exists(os.path.join(out, "lens_family.json")):
             phase_lens_family(H, items, out)
+        if not args.no_activity and not os.path.exists(os.path.join(out, "activity.json")):
+            phase_activity(H, prose, out)
         peak = torch.cuda.max_memory_allocated() / 1e9 if device.type == "cuda" else None
         write_json(os.path.join(out, "done.json"), {"seconds": round(time.time() - t0), "peak_gb": peak})
         log(name, "done", round(time.time() - t0), "s")

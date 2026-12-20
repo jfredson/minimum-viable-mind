@@ -1,5 +1,6 @@
 """Free checks made on 2026-12-13, after step 0's four stops fired. They run on the Mac's CPU on tiny random stand-in
-models: no download, nothing rented. They change nothing in step0_collect.py; they only call it.
+models: no download, nothing rented. They change nothing in step0_collect.py; they only call it. Part A was turned
+round on 2026-12-20, when the fault it found was fixed: it now passes only if the program reads the model's own scores.
 
 A. Does the program read next-word scores the way the model itself does?
    step0_collect.Hooked.logits computes lm_head(norm(text(...).last_hidden_state)). In transformers 5.14.1 (the version
@@ -11,7 +12,7 @@ A. Does the program read next-word scores the way the model itself does?
    This test gives the stand-in's final norm an uneven gain and compares three readings of the same input:
      own      the model's own logits, model(input_ids).logits
      once     lm_head(last_hidden_state), the final norm applied once
-     program  Hooked.logits, as step 0 read every clean and altered score
+     program  Hooked.logits, as step 0 reads every clean and altered score (fixed 2026-12-20 to apply the norm once)
    Two spreads of gain are tried, drawn to match the real models' measured spreads
    (free-steps-2026-12-13/final-norm-gain-stats.json): Qwen3.5-4B's, which is nearly even, and Gemma 3 4B's, which is not.
    The stand-in is a random network, so the sizes below show the direction of the effect, not its size on the real models.
@@ -85,10 +86,11 @@ def main():
                   f"{r['own_vs_program_max_diff']:.2e}; spread of the program's logits {r['logit_spread_program_over_own']:.2f} "
                   f"times the model's own; same top word at {r['same_top_word_share']:.2f} of positions")
             check(r["own_vs_once_max_diff"] < 1e-3, f"A1 {name}: the final norm applied once gives the model's own logits")
-            if spread is None:
-                check(r["own_vs_program_max_diff"] < 1e-2, f"A2 {name}: with an even gain the program's reading equals the model's own")
-            else:
-                check(r["own_vs_program_max_diff"] > 1e-2, f"A3 {name}: with an uneven gain the program's reading is NOT the model's own")
+            # Until 2026-12-20 this part checked that, with an uneven gain, the program's reading was NOT the model's
+            # own: it showed the fault. With the fault fixed, the program's reading must be the model's own whatever
+            # the gain, so the same check now fails on the old program and passes on the fixed one.
+            check(r["own_vs_program_max_diff"] < 1e-3,
+                  f"A2 {name}: the program's reading equals the model's own ({label})")
             for h in H.handles:
                 h.remove()
 

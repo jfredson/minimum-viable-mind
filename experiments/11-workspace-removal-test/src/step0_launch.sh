@@ -2,7 +2,10 @@
 # step0_launch.sh — launch step 0 of the workspace removal test on ONE rented machine, within John's go.
 #
 # Creates a billable machine. It runs only after John's go is recorded in docs/spending-record.md (a row naming
-# "workspace removal test, step 0" with his words), and it refuses otherwise. The go of 2026-12-11 is "Yes, up to $15".
+# GO_KEY with GO_WORDS), and it refuses otherwise. The go of 2026-12-11 for the first run is "Yes, up to $15" (the
+# defaults). For the rerun of 2026-12-20 (John's choice that day: fix the reading fault, rerun both models, about $3,
+# ceiling $6), run it as:
+#   GO_KEY="workspace removal test, step 0 rerun" GO_WORDS="ceiling \$6" CEILING_USD=6 SCORING_BUDGET_S=3600 ./step0_launch.sh
 #
 # What keeps money safe, in order (go request, step0-priced-proposal-2026-12-11.md, "The ceiling"):
 #   1. before anything is created: the go row exists, the balance covers the ceiling, and this Mac is on power;
@@ -28,6 +31,9 @@ REPO="$(cd "$EXP/../.." && pwd)"
 DEADLINE_SH="$REPO/experiments/06-mvm-0a-constructed-self-index/src/machine_deadline.sh"
 RUNPODCTL="${FAKE_RUNPODCTL:-$(cd "$(dirname "$0")" && pwd)/runpod_cli.sh}"
 CEILING_USD="${CEILING_USD:-15}"
+GO_KEY="${GO_KEY:-workspace removal test, step 0}"
+GO_WORDS="${GO_WORDS:-Yes, up to \$15}"
+SCORING_BUDGET_S="${SCORING_BUDGET_S:-9000}"   # the quick try's projection of the full scoring must stay under this
 EXPECTED_RATE="2.69"
 MAX_RATE="3.23"                       # 20% above the priced rate: above it, stop and report
 MAX_HOURS="5.5"
@@ -46,8 +52,8 @@ say() { echo "$(date -u +%H:%M:%SZ) $*"; }
 fail() { say "REFUSED: $*"; exit 1; }
 
 # ---- 1. before anything is created -------------------------------------------------------------------------
-grep -q "workspace removal test, step 0" "$SPENDING" && grep "workspace removal test, step 0" "$SPENDING" | grep -q "Yes, up to \$15" \
-  || fail "no go row in docs/spending-record.md naming the workspace removal test, step 0, with John's words"
+grep -F "$GO_KEY" "$SPENDING" | grep -qF "$GO_WORDS" \
+  || fail "no go row in docs/spending-record.md naming '$GO_KEY' with '$GO_WORDS'"
 [ -x "$DEADLINE_SH" ] || [ -f "$DEADLINE_SH" ] || fail "machine_deadline.sh not found at $DEADLINE_SH"
 [ -s "$HF_TOKEN_FILE" ] || fail "no Hugging Face token file (Gemma is gated)"
 [ -s "$EXP/batteries-local/step0-sample/family1.jsonl" ] || fail "the full items for families 1 and 4 are missing (run the generator)"
@@ -175,6 +181,7 @@ say "ssh up"
 (cd "$EXP" && COPYFILE_DISABLE=1 tar czf - src/step0_collect.py data/lens-eval batteries/step0-sample batteries-local/step0-sample \
    -C "$PADDING_DIR" pg39999.txt pg48275.txt) | $SSH "mkdir -p /root/wrt/padding && cd /root/wrt && tar xzf - && mv pg39999.txt pg48275.txt padding/"
 $SSH "umask 077; cat > /root/.hf_token" < "$HF_TOKEN_FILE"
+$SSH "echo $SCORING_BUDGET_S > /root/wrt/scoring_budget_s"
 $SSH "cat > /root/wrt/run.sh" <<'EOF'
 #!/bin/bash
 cd /root/wrt
@@ -195,7 +202,7 @@ for m in ("qwen", "gemma"):
     per = d["seconds"] / max(1, d["twins"])
     proj += per * full_twins
 print(f"budget check: projected scoring time for both models {proj / 60:.0f} minutes")
-sys.exit(0 if proj < 2.5 * 3600 else 1)
+sys.exit(0 if proj < float(open("scoring_budget_s").read()) else 1)
 PY
 echo "---full---" >> run.log
 python -I src/step0_collect.py --out out --padding padding >> run.log 2>&1
