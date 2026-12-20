@@ -1,5 +1,21 @@
 # Your read of the paper: what changed since version 0.2, and where to look hardest
 
+> **Read this first (added 2026-12-20).** On 2026-12-20 you agreed that the paper
+> becomes a short methods paper, rewritten from June 2027. That followed a mock
+> peer review in which all four readers said it claims more than its experiments
+> tested (`docs/reviews/2026-12-20-mock-peer-review/response.md`). So your read now
+> asks one question: **which methods results would you defend to an expert?**
+> These are the main candidates:
+> - the checks that a removal had not pushed a model outside its normal range;
+> - the finding that sparse autoencoders trained on the base model do not work
+>   for interventions on a chat-tuned model;
+> - the account of why each pre-registered test returned no verdict.
+>
+> Mark those passages, and anything in them you think is wrong. Sentences in the
+> consciousness framing ("a floor claim made to lose", "self-indexed integration")
+> need no marks, because that framing is being dropped. You can still overturn
+> the decision after your read. The guide below was written before it.
+
 *For John, 2026-12-11. This is step 1 of the paper's readiness checklist
 (`docs/paper-readiness-checklist-2026-10-18.md`): you read the paper end to end
 and write down every sentence you would not defend aloud to an expert. It
