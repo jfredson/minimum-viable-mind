@@ -1,0 +1,26 @@
+qwen, gain even, as a fresh stand-in has it: own against once 0.0e+00; own against program 1.23e-03; spread of the program's logits 1.00 times the model's own; same top word at 1.00 of positions
+pass  A1 qwen: the final norm applied once gives the model's own logits
+pass  A2 qwen: with an even gain the program's reading equals the model's own
+qwen, gain Qwen3.5-4B's spread (mean 3.2, standard deviation 0.32): own against once 0.0e+00; own against program 2.99e-01; spread of the program's logits 1.02 times the model's own; same top word at 1.00 of positions
+pass  A1 qwen: the final norm applied once gives the model's own logits
+pass  A3 qwen: with an uneven gain the program's reading is NOT the model's own
+qwen, gain Gemma 3 4B's spread (mean 11.0, standard deviation 7.5): own against once 0.0e+00; own against program 1.15e+01; spread of the program's logits 1.71 times the model's own; same top word at 0.40 of positions
+pass  A1 qwen: the final norm applied once gives the model's own logits
+pass  A3 qwen: with an uneven gain the program's reading is NOT the model's own
+gemma, gain even, as a fresh stand-in has it: own against once 0.0e+00; own against program 0.00e+00; spread of the program's logits 1.00 times the model's own; same top word at 1.00 of positions
+pass  A1 gemma: the final norm applied once gives the model's own logits
+pass  A2 gemma: with an even gain the program's reading equals the model's own
+gemma, gain Qwen3.5-4B's spread (mean 3.2, standard deviation 0.32): own against once 0.0e+00; own against program 2.95e-01; spread of the program's logits 1.02 times the model's own; same top word at 0.72 of positions
+pass  A1 gemma: the final norm applied once gives the model's own logits
+pass  A3 gemma: with an uneven gain the program's reading is NOT the model's own
+gemma, gain Gemma 3 4B's spread (mean 11.0, standard deviation 7.5): own against once 0.0e+00; own against program 1.29e+01; spread of the program's logits 1.72 times the model's own; same top word at 0.19 of positions
+pass  A1 gemma: the final norm applied once gives the model's own logits
+pass  A3 gemma: with an uneven gain the program's reading is NOT the model's own
+pass  B1 length 10: the removal matches the textbook projection (error 1.5e-08 of the length; left along the directions 7.6e-07)
+pass  B2 length 10: Comparison 1 matches the textbook projection (error 2.3e-08 of the length)
+pass  B3 length 10: writing the result back in the model's 16-bit format loses 3.3e-03 of the largest value
+pass  B1 length 30000: the removal matches the textbook projection (error 2.5e-08 of the length; left along the directions 7.2e-07)
+pass  B2 length 30000: Comparison 1 matches the textbook projection (error 2.1e-08 of the length)
+pass  B3 length 30000: writing the result back in the model's 16-bit format loses 2.3e-03 of the largest value
+pass  B4 the two sizes give the same answer up to the scale (largest difference 3.0e-08)
+ALL PASSED

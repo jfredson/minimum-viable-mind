@@ -1,0 +1,220 @@
+{
+  "created_utc": "2026-10-28T11:31:08Z",
+  "fit_items": 64,
+  "heldout_items": 265,
+  "heldout_by_task": {
+    "association": 82,
+    "multilingual": 43,
+    "typo": 77,
+    "multihop": 24,
+    "poetry": 39
+  },
+  "policies": {
+    "raw": {
+      "item_weighted": {
+        "association": {
+          "jpp": {
+            "top1": 0.036585365853658534,
+            "top10": 0.10975609756097561
+          },
+          "logit": {
+            "top1": 0.0,
+            "top10": 0.0
+          },
+          "r": {
+            "top1": 0.0,
+            "top10": 0.036585365853658534
+          }
+        },
+        "multihop": {
+          "jpp": {
+            "top1": 0.5625,
+            "top10": 0.9583333333333334
+          },
+          "logit": {
+            "top1": 0.3333333333333333,
+            "top10": 0.6458333333333334
+          },
+          "r": {
+            "top1": 0.5625,
+            "top10": 0.9583333333333334
+          }
+        },
+        "multilingual": {
+          "jpp": {
+            "top1": 0.36627906976744184,
+            "top10": 0.7170542635658914
+          },
+          "logit": {
+            "top1": 0.18604651162790697,
+            "top10": 0.31589147286821706
+          },
+          "r": {
+            "top1": 0.23255813953488372,
+            "top10": 0.39147286821705424
+          }
+        },
+        "poetry": {
+          "jpp": {
+            "top1": 0.0,
+            "top10": 0.1282051282051282
+          },
+          "logit": {
+            "top1": 0.02564102564102564,
+            "top10": 0.05128205128205128
+          },
+          "r": {
+            "top1": 0.0,
+            "top10": 0.05128205128205128
+          }
+        },
+        "typo": {
+          "jpp": {
+            "top1": 0.8181818181818182,
+            "top10": 0.948051948051948
+          },
+          "logit": {
+            "top1": 0.6883116883116883,
+            "top10": 0.935064935064935
+          },
+          "r": {
+            "top1": 0.36363636363636365,
+            "top10": 0.7662337662337663
+          }
+        },
+        "macro": {
+          "jpp": {
+            "top1": 0.3567092507605837,
+            "top10": 0.5722801541434553
+          },
+          "logit": {
+            "top1": 0.2466665117827908,
+            "top10": 0.3896143585097074
+          },
+          "r": {
+            "top1": 0.23173890063424948,
+            "top10": 0.44078147698397274
+          }
+        }
+      },
+      "paired_coverage_verified": true,
+      "intermediate_pairs": 394
+    },
+    "alnum": {
+      "item_weighted": {
+        "association": {
+          "jpp": {
+            "top1": 0.04878048780487805,
+            "top10": 0.15853658536585366
+          },
+          "logit": {
+            "top1": 0.0,
+            "top10": 0.0
+          },
+          "r": {
+            "top1": 0.012195121951219513,
+            "top10": 0.036585365853658534
+          }
+        },
+        "multihop": {
+          "jpp": {
+            "top1": 0.5625,
+            "top10": 0.9583333333333334
+          },
+          "logit": {
+            "top1": 0.3333333333333333,
+            "top10": 0.6458333333333334
+          },
+          "r": {
+            "top1": 0.5625,
+            "top10": 0.9583333333333334
+          }
+        },
+        "multilingual": {
+          "jpp": {
+            "top1": 0.4069767441860465,
+            "top10": 0.7616279069767442
+          },
+          "logit": {
+            "top1": 0.19186046511627908,
+            "top10": 0.33333333333333337
+          },
+          "r": {
+            "top1": 0.3023255813953488,
+            "top10": 0.562015503875969
+          }
+        },
+        "poetry": {
+          "jpp": {
+            "top1": 0.0,
+            "top10": 0.1282051282051282
+          },
+          "logit": {
+            "top1": 0.02564102564102564,
+            "top10": 0.05128205128205128
+          },
+          "r": {
+            "top1": 0.0,
+            "top10": 0.07692307692307693
+          }
+        },
+        "typo": {
+          "jpp": {
+            "top1": 0.8831168831168831,
+            "top10": 0.961038961038961
+          },
+          "logit": {
+            "top1": 0.6883116883116883,
+            "top10": 0.935064935064935
+          },
+          "r": {
+            "top1": 0.5194805194805194,
+            "top10": 0.8181818181818182
+          }
+        },
+        "macro": {
+          "jpp": {
+            "top1": 0.38027482302156157,
+            "top10": 0.5935483829840041
+          },
+          "logit": {
+            "top1": 0.24782930248046525,
+            "top10": 0.39310273060273065
+          },
+          "r": {
+            "top1": 0.2793002445654175,
+            "top10": 0.4904078196335712
+          }
+        }
+      },
+      "paired_coverage_verified": true,
+      "intermediate_pairs": 394
+    }
+  },
+  "metric": "Item-weighted: average hit fraction over intermediates within each item, then items within each task, then equal-weight macro over5tasks. Rank is minimum over31source layers for each intermediate; all lenses share identical items, candidate surfaces and policies.",
+  "limitations": [
+    "Public upstream evaluation; this is not a fresh independently curated test or a generation-accuracy score.",
+    "Model correctness gate permits a leading subword of the answer; separate exact-token audit does not alter frozen cohorts.",
+    "Association/typo have no gradeable model-correctness targets and were retained.",
+    "Single-token semantic candidates only; unrepresentable intermediates are dropped.",
+    "Best over31layers is exploratory readout retrieval; per-layer results are saved separately.",
+    "No confidence or semantic-faithfulness claim."
+  ],
+  "model_correctness_token_audit": {
+    "multihop": {
+      "gradeable": 93,
+      "prefix_pass": 30,
+      "exact_complete_token": 25
+    },
+    "multilingual": {
+      "gradeable": 107,
+      "prefix_pass": 53,
+      "exact_complete_token": 14
+    },
+    "poetry": {
+      "gradeable": 98,
+      "prefix_pass": 48,
+      "exact_complete_token": 48
+    }
+  }
+}

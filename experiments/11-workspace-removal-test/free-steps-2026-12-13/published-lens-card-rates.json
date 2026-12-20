@@ -1,0 +1,19 @@
+{
+ "source": "https://huggingface.co/neuronpedia/jacobian-lens (the README, the table under 'J++ Lens')",
+ "revision": "2ae64b40af4400724bf82ffa342ae2d9b88e46d6",
+ "read": "2026-12-13",
+ "what_the_rate_is": "Recall@10: for each word the best layer of all is taken; rates are averaged over the paper's labelled held-out items and then over its prompt sets. It is not step 0's rule, which averages over the band's layers.",
+ "jpp_lens_recall_at_10": {
+  "Qwen/Qwen3.5-4B": {"rate": 0.572, "note": "reported by the lens's fitter, bubskee; not rerun by Neuronpedia"},
+  "Qwen/Qwen3.5-9B": {"rate": 0.550},
+  "Qwen/Qwen3.5-27B": {"rate": 0.528, "note": "from the OpenAudit harness, reported by the fitter"},
+  "Qwen/Qwen3.6-27B": {"rate": 0.552},
+  "google/gemma-3-12b-pt": {"rate": 0.611, "note": "the poetry set is dropped; reported by the fitter"},
+  "google/gemma-3-27b-it": {"rate": 0.593, "note": "from the OpenAudit harness, reported by the fitter"}
+ },
+ "lenses_listed_for_step_0s_models": {
+  "Qwen/Qwen3.5-4B": ["Jacobian lens (the one step 0 used)", "J++ lens", "R lens"],
+  "google/gemma-3-4b-it": ["Jacobian lens (the one step 0 used)"]
+ },
+ "rates_published_for_the_plain_jacobian_lens_on_either_model": "none found on the card, in the reference repository (https://github.com/anthropics/jacobian-lens at commit 581d3986) or in the study's page (https://transformer-circuits.pub/2026/workspace/index.html), whose lens comparisons are for Claude models and are given as charts"
+}

@@ -1,0 +1,13 @@
+== qwen: identity True, lens quality False, ceiling True, reach True (m 402), control fails True
+   family1: gate 5/30, room [False, True], local cue True, lens False, matching dropped 0, stays False
+   family2: gate 0/40, room [False, False], local cue None, lens False, matching dropped 0, stays False
+   family3: gate 5/40, room [False, True], local cue True, lens False, matching dropped 5, stays False
+   family4: gate 8/20, room [False, True], local cue True, lens False, matching dropped 1, stays False
+== gemma: identity True, lens quality False, ceiling False, reach True (m 13), control fails True
+   family1: gate 8/30, room [False, False], local cue True, lens False, matching dropped 6, stays False
+   family2: gate 5/40, room [False, False], local cue None, lens False, matching dropped 3, stays False
+   family3: gate 7/40, room [False, False], local cue True, lens False, matching dropped 7, stays False
+   family4: gate 9/20, room [False, True], local cue True, lens False, matching dropped 3, stays False
+families remaining: []
+stops: {"reach_check_failed": [], "lens_quality_failed": ["qwen", "gemma"], "control_failed_on_both": true, "fewer_than_three_families": true, "over_the_ceiling (not testable)": ["gemma"], "identity_failed": []}
+returns to John: True
