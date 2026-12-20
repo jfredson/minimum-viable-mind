@@ -21,6 +21,8 @@ const hx = hxT && {
   half: hxT.claims.filter((c) => c.level === 0.5).length,
   none: hxT.claims.filter((c) => c.level === 0).length,
 };
+// The site's own account, for the method note in the conflict-of-interest section.
+const own = tk.theories.sh;
 const tied = tk.groups.close_pairs.length > 0;
 const pairTheories = new Set(tk.groups.close_pairs.flatMap((p) => [p.a, p.b])).size;
 const story = data.timeline.filter((e) => e.date >= '2026-11-20').slice(0, 6);
@@ -72,6 +74,8 @@ const repo = 'https://github.com/jfredson/minimum-viable-mind';
     <section id="own">
       <h2>This site's own account is on the list</h2>
       <p class="tplain">The account of consciousness argued on <a href="https://sentient-horizons.com/positions/">Sentient Horizons</a> is scored as one theory among the others. That is a conflict of interest, handled in three ways: the rules were fixed before any theory was scored, an outside reader makes the first judgement on every row of that account, and a result against it stands once recorded. Where it loses, that is shown. <a href="/positions/">The working positions, against the evidence</a>.</p>
+      <p class="tplain">The account's claims were chosen by people who already knew the scoring rules. They were picked from its published page, the <a href="https://sentient-horizons.com/positions/">Working Positions</a>, on <N v={own.fixed_on} t={own.fixed_on_long} />, the same day the scoring rules were set out. The wording they quote was published on <N v={own.claims_from?.published} t={own.claims_from?.published_long} />, before this site existed. The page has been reworded since then, also by people who knew the rules, and the claims scored here keep the earlier wording until the claims are reviewed again, once a year.</p>
+      <p class="tplain">This project's own experiments put the account in their own words. Where those words and the <a href="https://sentient-horizons.com/positions/">Working Positions</a> page differ, the page is what is scored here. One of those experiments takes the shared workspace, the space where a system's separate processes share what they hold, out of an AI model. Its result can show only whether the model has that feature, not whether experience goes with it, so it tests none of this account's predictions.</p>
     </section>
 
     <section id="tests">

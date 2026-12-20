@@ -1174,6 +1174,7 @@ note = "Rival statements by global workspace theory's and integrated information
 id = "dam-subcortical"
 theory = "damasio"
 core_claim = "dam-c4"
+questions = ["animals"]
 statement = "Basic feelings, and with them consciousness at its root, are produced first in the brainstem and hypothalamus, not in the cerebral cortex, so they survive loss of the cortex while those structures are intact."
 stated_by = "proponent"
 first_stated = { source = "damasio-tranel-2013", date = "2012-04-03", passage = "In brief, in this article, we subscribe to the hypothesis that feelings, ranging from feelings of pain and pleasure to feelings of emotions, first emerge from the integrated operation of structures in the brain stem, hypothalamus and the deep layers of the nearby superior colliculi (hereafter we refer to this set of structures as the brain stem complex).", location = "Discussion" }
@@ -1240,6 +1241,7 @@ note = "NSS is the paper's abbreviation for non-synaptic signalling. A predictio
 id = "dam-no-nervous-system"
 theory = "damasio"
 core_claim = "dam-c3"
+questions = ["animals"]
 statement = "Living things without a nervous system, such as bacteria and plants, are not conscious, however intelligent their behaviour."
 stated_by = "proponent"
 first_stated = { source = "damasio-2023", date = "2022-07-27", passage = "Organisms without nervous systems, capable of taking intelligent actions to regulate their lives but not able to represent such actions or their consequences, appear to be nonconscious.", location = "section 6, first paragraph" }

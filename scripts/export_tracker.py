@@ -199,7 +199,7 @@ def git_commit():
 def open_questions(pred_out):
     """The open questions (data/open-questions.toml), each with the predictions that bear on
     it: those named in the file, plus any prediction whose record lists the question in a
-    `questions` field (none do yet)."""
+    `questions` field (filled only where the link is clear), and the question's optional `note`."""
     import tomllib
     f = ROOT / "data" / "open-questions.toml"
     qs = tomllib.loads(f.read_text())["question"] if f.exists() else []
@@ -210,7 +210,10 @@ def open_questions(pred_out):
         for pid in ids:
             if pid not in pred_out:
                 raise SystemExit(f"export_tracker: open question {q['id']} names {pid}, which is not a prediction")
-        out.append({"id": q["id"], "title": q["title"], "plain": q["plain"], "bears_on": ids})
+        item = {"id": q["id"], "title": q["title"], "plain": q["plain"], "bears_on": ids}
+        if q.get("note"):
+            item["note"] = q["note"]
+        out.append(item)
     return out
 
 

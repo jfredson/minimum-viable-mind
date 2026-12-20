@@ -50,7 +50,7 @@ export interface Theory {
   explained_afterwards: { prediction: string; study: string; name: string }[];
   verify_open: string[];
 }
-export interface OpenQuestion { id: string; title: string; plain: string; bears_on: string[] }
+export interface OpenQuestion { id: string; title: string; plain: string; bears_on: string[]; note?: string }
 export interface Tracker {
   rules: Record<string, number>; probe_weight: number;
   listed: { id: string; name: string; scored: boolean }[]; listed_count: number; scored_count: number;
