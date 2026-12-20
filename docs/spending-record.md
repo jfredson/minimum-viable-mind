@@ -31,7 +31,9 @@ table, unchanged in substance.*
 
 **About $447 to $466 spent across every vendor, from the first rented
 machine on 2026-07-12 to 2026-12-11**, plus the untraced amounts listed
-below, which are not in it.
+below, which are not in it. Recorded since 2026-12-11 and not yet in this
+total: about $0.28 on Google for the paper's outside read of 2026-12-20 (see
+"Spends since 2026-10-18").
 
 | Part | Figure | How firm |
 |---|---|---|
@@ -106,6 +108,7 @@ in the total is not recorded as paid from credits; the poll's Anthropic call, fo
 | 2026-12-10 | The tracker: Lo 2018, two blind readings and one repeat after an empty answer ($0.3972), and a blind second screen of the seven Damasio searches, one call each ($0.8092) | "Yes, up to $2" (John, 2026-12-10, to an estimate of about $1) | $1.2063 | the same; `data/tracker/second-reading/*-lo-ast-covary*.json` and `data/tracker/second-screen/dam-*.json` |
 | 2026-12-10 | The tracker: Wilterson 2020 and Bong 2025, three answered blind readings and two calls on one Bong packet that used their whole output allowance with no answer ($0.6498 of it) | "Yes, up to $1" (John, 2026-12-10, to an estimate of about $0.30) | $0.8504 | the same; `data/tracker/second-reading/*-wilterson-2020-*.json` and `*-bong-2025-*.json` |
 | **Theories tracker, 2026-11-20 to 2026-12-10** | | | **$6.9289** | the ten rows above |
+| 2026-12-20 | The paper's mock peer review (readiness step 2): one outside read of the paper, the known-issues list and three inside referee reports | John's go of 2026-12-20, ceiling $10 (relayed by the session that started the review) | $0.2830 | `docs/reviews/2026-12-20-mock-peer-review/outside-read-gemini.json` (`cost_usd`), worked out from Google's token counts (45,748 in, 5,001 out including thinking) at $4 and $20 per million |
 
 ### OpenAI
 
@@ -322,6 +325,7 @@ second readers stay on a non-Claude model whatever the credit balance.
 | 2026-12-10 | The theories tracker, Hatamimajoumerd and colleagues 2022 read for the first time: four blind second readings (packets com-hatam-gwt-pfc-content, com-hatam-iit-posterior, out-hatam-gwt-pfc-content, out-hatam-iit-posterior) | Google, by API (Gemini 4 Carbon, standard calls) | "Go ahead and score Hatamimajoumerd" (John, 2026-12-10, after being told it would likely cost about 30 cents) | about $0.10 to $0.35 at $4 and $20 per million tokens (Google's price from 2026-12-01); ceiling $1 | about $0.25 by the script's count from the usage Google reported ($0.063, $0.087, $0.029, $0.072); true bill on Google's console | `data/tracker/second-reading/` (the four answers); the worklog row after the run |
 | 2026-12-10 | The theories tracker: Lo 2018's two blind second readings (packets com-lo-ast-covary, out-lo-ast-covary), and a blind second screen of the seven Damasio searches of 2026-11-21 (one call per search, up to 40 titles and abstracts each) | Google, by API (Gemini 4 Carbon, standard calls) | "Yes, up to $2" (John, 2026-12-10, to an estimate of about $1) | about $1 at $4 and $20 per million tokens (Google's price from 2026-12-01); ceiling $2 for the two runs together | about $1.21 by the scripts' counts: Lo $0.40 (one call ended at its output limit with no answer, $0.17, and was sent again, $0.17, with the commitment call $0.06), the Damasio screen $0.81 for seven calls; true bill on Google's console | `data/tracker/second-reading/` (Lo) and `data/tracker/second-screen/` (Damasio); the worklog row after the runs |
 | 2026-12-10 | The theories tracker: Wilterson 2020 and Bong 2025, four blind second readings (packets com-wilterson-2020-ast-control, out-wilterson-2020-ast-control, com-bong-2025-ast-domain, out-bong-2025-ast-domain) | Google, by API (Gemini 4 Carbon, standard calls) | "Yes, up to $1" (John, 2026-12-10, to an estimate of about $0.30) | about $0.30 at $4 and $20 per million tokens; ceiling $1 | about $0.85 by the script's count: three answers ($0.017, $0.044, $0.140) and two calls on com-bong-2025-ast-domain that used their whole output allowance with no answer ($0.405, then $0.245); stopped there, under the $1 ceiling. True bill on Google's console | `data/tracker/second-reading/`; the worklog row after the run |
+| 2026-12-20 | The paper's mock peer review, readiness step 2: one outside read of the paper by Gemini under the outside-review protocol, tier 2 (`scripts/paper_outside_read_gemini.py`) | Google, by API (Gemini 4 Carbon, one standard call) | John, 2026-12-20, ceiling $10 (relayed by the session that started the review) | worst case $0.88 by the script's dry run; ceiling $10 | about $0.28 by the script's count from the usage Google reported (45,748 tokens in, 5,001 out including thinking); true bill on Google's console | `docs/reviews/2026-12-20-mock-peer-review/outside-read-gemini.json`; the worklog row after the run |
 
 Later starts of the same rehearsal run under the same go and ceilings, and
 each adds a row.
