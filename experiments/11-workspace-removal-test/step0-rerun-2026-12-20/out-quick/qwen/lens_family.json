@@ -1,0 +1,355 @@
+{
+ "passages": [
+  {
+   "id": "reserve-family1-french-000",
+   "family": "family1",
+   "value": "French",
+   "names": [
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Portuguese"
+   ],
+   "share_body": [
+    0.02240566037735849,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 106
+  },
+  {
+   "id": "reserve-family1-french-001",
+   "family": "family1",
+   "value": "French",
+   "names": [
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Portuguese"
+   ],
+   "share_body": [
+    0.051666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 75
+  },
+  {
+   "id": "reserve-family1-french-002",
+   "family": "family1",
+   "value": "French",
+   "names": [
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Portuguese"
+   ],
+   "share_body": [
+    0.015151515151515152,
+    0.0,
+    0.0012626262626262627,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 99
+  },
+  {
+   "id": "reserve-family4-polish-000",
+   "family": "family4",
+   "value": "Polish",
+   "names": [
+    "Polish",
+    "Finnish",
+    "Hungarian",
+    "Greek",
+    "Turkish"
+   ],
+   "share_body": [
+    0.017628205128205128,
+    0.00641025641025641,
+    0.009615384615384616,
+    0.0,
+    0.0016025641025641025
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 78
+  },
+  {
+   "id": "reserve-family4-polish-001",
+   "family": "family4",
+   "value": "Polish",
+   "names": [
+    "Polish",
+    "Finnish",
+    "Hungarian",
+    "Greek",
+    "Turkish"
+   ],
+   "share_body": [
+    0.004213483146067416,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 89
+  },
+  {
+   "id": "reserve-family4-polish-002",
+   "family": "family4",
+   "value": "Polish",
+   "names": [
+    "Polish",
+    "Finnish",
+    "Hungarian",
+    "Greek",
+    "Turkish"
+   ],
+   "share_body": [
+    0.007716049382716049,
+    0.0015432098765432098,
+    0.004629629629629629,
+    0.0,
+    0.0015432098765432098
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 81
+  },
+  {
+   "id": "reserve-family2-000",
+   "family": "family2",
+   "value": "ninety",
+   "names": [
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety"
+   ],
+   "share_body": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0022935779816513763,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 109
+  },
+  {
+   "id": "reserve-family2-001",
+   "family": "family2",
+   "value": "fifty",
+   "names": [
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety"
+   ],
+   "share_body": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 65
+  },
+  {
+   "id": "reserve-family2-002",
+   "family": "family2",
+   "value": "eighty",
+   "names": [
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety"
+   ],
+   "share_body": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 107
+  },
+  {
+   "id": "reserve-family3-typescript-000",
+   "family": "family3",
+   "value": "TypeScript",
+   "names": [
+    "TypeScript",
+    "Go",
+    "Rust",
+    "Kotlin",
+    "Scala"
+   ],
+   "share_body": [
+    0.0377906976744186,
+    0.0,
+    0.0,
+    0.0014534883720930232,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 86
+  },
+  {
+   "id": "reserve-family3-typescript-001",
+   "family": "family3",
+   "value": "TypeScript",
+   "names": [
+    "TypeScript",
+    "Go",
+    "Rust",
+    "Kotlin",
+    "Scala"
+   ],
+   "share_body": [
+    0.030357142857142857,
+    0.0,
+    0.0,
+    0.0017857142857142857,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 70
+  },
+  {
+   "id": "reserve-family3-typescript-002",
+   "family": "family3",
+   "value": "TypeScript",
+   "names": [
+    "TypeScript",
+    "Go",
+    "Rust",
+    "Kotlin",
+    "Scala"
+   ],
+   "share_body": [
+    0.017605633802816902,
+    0.0,
+    0.0,
+    0.0017605633802816902,
+    0.0
+   ],
+   "share_last5": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "body_positions": 71
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+[2026-12-20T17:01:40Z] machine-deadline: armed for machine xkqjo54mylxw31 (wrt-step0-20261220T170139Z): deletes at 2026-12-20T19:15:28Z,
+[2026-12-20T17:01:40Z] machine-deadline: 8029s after creation (hard cap $6 at $2.69 an hour)
+[2026-12-20T17:01:40Z] machine-deadline: stands down only on a confirmed deletion: /Users/john/Code/minimum-viable-mind/.claude/worktrees/workspace-rerun-2026-12-20/experiments/11-workspace-removal-test/runs/wrt-step0-20261220T170139Z/machine_gone_xkqjo54mylxw31 naming xkqjo54mylxw31, or the vendor saying it does not exist (asked every 300s)
+[2026-12-20T18:02:22Z] machine-deadline: STANDING DOWN without deleting: xkqjo54mylxw31 is confirmed deleted (the watchdog's record: machine xkqjo54mylxw31 deleted by step0_watch.sh at 2026-12-20T18:02:01Z).
+[2026-12-20T18:02:22Z] machine-deadline: no deadline line is written; the machine's life is in the watchdog's log and the vendor's bill.

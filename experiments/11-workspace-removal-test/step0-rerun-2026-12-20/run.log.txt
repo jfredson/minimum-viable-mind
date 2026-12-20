@@ -1,0 +1,71 @@
+---quick---
+17:02:32 device cuda torch 2.9.1+cu128
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:05<00:05,  5.32s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.57s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.84s/it]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights: 100%|██████████| 723/723 [00:00<00:00, 7375.13it/s]
+17:03:00 basics {"layers": 32, "width": 2560, "band": [17, 18, 19, 20, 21, 22, 23, 24], "identity_pass": true}
+17:03:07 lens quality {"plain": 0.11875, "chat": 0.1203125, "chat_item_length": 0.153125}
+17:03:15 prose {"removal_damage": 1.1253674180866695, "removal_keeps_top_word": 0.5808466342817488, "ceiling_pass": true, "one_at_a_time_damage": 1.3604654157269258, "one_at_a_time_keeps_top_word": 0.5572519083969466, "passages": 8}
+17:03:27 bank {"positions": 1000, "comp2_damage": 0.9395854137243288, "comp2_shortfall_share": 0.6365744055656251, "seconds": 12}
+17:04:08 comp1 {"m": 387, "cap": 640, "reach_pass": true, "target_damage": 1.1253674180866695, "damage_at_m": 1.1483079379503303}
+17:04:18 items 0/18 (11 s)
+17:06:21 lens family 12 passages
+17:06:23 activity shape {"17": 0.354, "18": 0.308, "19": 0.296, "20": 0.281, "21": 0.274, "22": 0.303, "23": 0.277, "24": 0.286}
+17:07:01 activity {"removal_all_layers": {"damage": 1.1253674180866695, "keeps_top_word": 0.5808466342817488}, "shared_kept_removal_all_layers": {"damage": 0.5509448187124556, "keeps_top_word": 0.6918806384455239}, "random_one_all_layers": {"damage": 0.0020315918262264615, "keeps_top_word": 0.9757113115891742}, "shared_kept_random_one_all_layers": {"damage": 0.002140123994295834, "keeps_top_word": 0.9805690492713394}} 40 s
+17:07:01 qwen done 267 s
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:06<00:06,  6.33s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  2.72s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.26s/it]
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 464/883 [00:00<00:00, 4618.25it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 7019.80it/s]
+17:07:22 basics {"layers": 34, "width": 2560, "band": [18, 19, 20, 21, 22, 23, 24, 25, 26], "identity_pass": true}
+17:07:25 lens quality {"plain": 0.2652777777777778, "chat": 0.2347222222222222, "chat_item_length": 0.2375}
+17:07:29 prose {"removal_damage": 5.855132353863181, "removal_keeps_top_word": 0.270062805303559, "ceiling_pass": false, "one_at_a_time_damage": 6.330800239472479, "one_at_a_time_keeps_top_word": 0.24912770411723656, "passages": 8}
+17:07:39 bank {"positions": 1000, "comp2_damage": 0.2677051560161668, "comp2_shortfall_share": 0.0, "seconds": 10}
+17:07:43 comp1 {"m": 13, "cap": 640, "reach_pass": true, "target_damage": 5.855132353863181, "damage_at_m": 5.926099459108404}
+17:07:52 items 0/18 (9 s)
+17:09:29 lens family 12 passages
+17:09:30 activity shape {"18": 0.992, "19": 0.991, "20": 0.987, "21": 0.985, "22": 0.981, "23": 0.976, "24": 0.971, "25": 0.965, "26": 0.964}
+17:09:44 activity {"removal_all_layers": {"damage": 5.855132353863181, "keeps_top_word": 0.270062805303559}, "shared_kept_removal_all_layers": {"damage": 3.8291125513836795, "keeps_top_word": 0.3628750872295883}, "random_one_all_layers": {"damage": 0.7438267603339803, "keeps_top_word": 0.7278436845778088}, "shared_kept_random_one_all_layers": {"damage": 0.416278615500323, "keeps_top_word": 0.8080949057920447}} 15 s
+17:09:44 gemma done 163 s
+budget check: projected scoring time for both models 48 minutes
+---full---
+17:09:47 device cuda torch 2.9.1+cu128
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:  80%|████████  | 582/723 [00:00<00:00, 5819.20it/s]Loading weights: 100%|██████████| 723/723 [00:00<00:00, 7008.86it/s]
+17:09:57 basics {"layers": 32, "width": 2560, "band": [17, 18, 19, 20, 21, 22, 23, 24], "identity_pass": true}
+17:12:31 lens quality {"plain": 0.06150352956603202, "chat": 0.08253518989371449, "chat_item_length": 0.11763345817298883}
+17:13:07 prose {"removal_damage": 1.112172385551989, "removal_keeps_top_word": 0.5908709045085411, "ceiling_pass": true, "one_at_a_time_damage": 1.327611582982243, "one_at_a_time_keeps_top_word": 0.5628675441052926, "passages": 40}
+17:14:25 bank {"positions": 10000, "comp2_damage": 1.976033104197113, "comp2_shortfall_share": 0.5071572464803467, "seconds": 78}
+17:17:38 comp1 {"m": 402, "cap": 640, "reach_pass": true, "target_damage": 1.112172385551989, "damage_at_m": 1.122928466625956}
+17:17:49 items 0/200 (11 s)
+17:20:56 items 20/200 (198 s)
+17:24:07 items 40/200 (389 s)
+17:26:20 items 60/200 (522 s)
+17:28:31 items 80/200 (653 s)
+17:31:25 items 100/200 (826 s)
+17:34:20 items 120/200 (1002 s)
+17:36:56 items 140/200 (1158 s)
+17:38:15 items 160/200 (1237 s)
+17:38:40 items 180/200 (1262 s)
+17:39:23 lens family 130 passages
+17:39:27 activity shape {"17": 0.334, "18": 0.296, "19": 0.276, "20": 0.26, "21": 0.256, "22": 0.276, "23": 0.254, "24": 0.257}
+17:40:21 activity {"removal_all_layers": {"damage": 1.0619162291772404, "keeps_top_word": 0.582830626450116}, "shared_kept_removal_all_layers": {"damage": 0.6555320403415477, "keeps_top_word": 0.6561484918793503}, "random_one_all_layers": {"damage": 0.0018671530028783528, "keeps_top_word": 0.9763341067285383}, "shared_kept_random_one_all_layers": {"damage": 0.0017954744554174473, "keeps_top_word": 0.9814385150812065}} 58 s
+17:40:21 qwen done 1834 s
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  60%|██████    | 530/883 [00:00<00:00, 5282.47it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 6769.30it/s]
+17:40:29 basics {"layers": 34, "width": 2560, "band": [18, 19, 20, 21, 22, 23, 24, 25, 26], "identity_pass": true}
+17:41:26 lens quality {"plain": 0.12288923876923563, "chat": 0.12674537948616624, "chat_item_length": 0.12021338909395535}
+17:41:44 prose {"removal_damage": 5.719073727710099, "removal_keeps_top_word": 0.27768361581920903, "ceiling_pass": false, "one_at_a_time_damage": 6.450997493765448, "one_at_a_time_keeps_top_word": 0.24661016949152542, "passages": 40}
+17:42:55 bank {"positions": 10000, "comp2_damage": 0.27842450411306263, "comp2_shortfall_share": 0.0, "seconds": 72}
+17:43:14 comp1 {"m": 13, "cap": 640, "reach_pass": true, "target_damage": 5.719073727710099, "damage_at_m": 6.407508462162341}
+17:43:23 items 0/200 (9 s)
+17:45:55 items 20/200 (161 s)
+17:48:32 items 40/200 (318 s)
+17:50:24 items 60/200 (430 s)
+17:52:10 items 80/200 (535 s)
+17:54:24 items 100/200 (670 s)
+17:56:42 items 120/200 (808 s)
+17:58:46 items 140/200 (932 s)
+17:59:44 items 160/200 (990 s)
+17:59:59 items 180/200 (1005 s)
+18:00:23 lens family 130 passages
+18:00:26 activity shape {"18": 0.993, "19": 0.991, "20": 0.987, "21": 0.985, "22": 0.981, "23": 0.976, "24": 0.97, "25": 0.965, "26": 0.964}
+18:00:46 activity {"removal_all_layers": {"damage": 5.59971681398766, "keeps_top_word": 0.2705607476635514}, "shared_kept_removal_all_layers": {"damage": 3.9902674024350175, "keeps_top_word": 0.35700934579439253}, "random_one_all_layers": {"damage": 0.691203625402718, "keeps_top_word": 0.7224299065420561}, "shared_kept_random_one_all_layers": {"damage": 0.3793883564316224, "keeps_top_word": 0.811214953271028}} 23 s
+18:00:46 gemma done 1225 s

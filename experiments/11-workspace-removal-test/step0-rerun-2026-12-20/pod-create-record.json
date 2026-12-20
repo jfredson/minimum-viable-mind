@@ -1,0 +1,22 @@
+{
+  "containerDiskInGb": 80,
+  "costPerHr": 2.69,
+  "desiredStatus": "RUNNING",
+  "env": [
+    "PUBLIC_KEY=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2yINiK0JT2JkXGROuDeb6m2n8b5AvL3ClxhYNm/xNO\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCpJhXXflP3kdBfaGw5ynodJhN1ARjNpy3fpONezqfoKlFgZfZaIcmDz1nGAFxxMeLLHsSJ7nwqAxGwABGz0foLmdrZML77ElHXpS0XufxatAu0+Ml4636rZTjJrXi18nYPIODm2rQGrXh4pSoP8UzmDG+EXmMh5l0l9kmaPHstjcUjQui7kz5SLLPrYg2BScu6F1DToQ60XWKLM6Vp6MDP+5A4ld1K9k/oo/GCALtRvJwrQp2KllcEnTx7b+G1WqJekDVgY9kzXhu5N4x8HObJ0qyDNAljSu3K52i28PIjUDK5ExASPnCCKKjRwe6O49lhctZSFgR+2/oTL9XTr1X1 runpodctl-ssh-key"
+  ],
+  "gpuCount": 1,
+  "id": "xkqjo54mylxw31",
+  "imageName": "runpod/pytorch:1.0.3-cu1281-torch291-ubuntu2404",
+  "lastStatusChange": "Rented by User: Sun Dec 20 2026 17:01:40 GMT+0000 (Coordinated Universal Time)",
+  "machine": {
+    "gpuDisplayName": "RTX PRO 6000",
+    "location": "IE"
+  },
+  "memoryInGb": 125,
+  "name": "wrt-step0-20261220T170139Z",
+  "ports": "22/tcp",
+  "vcpuCount": 32,
+  "volumeInGb": 0,
+  "volumeMountPath": "/workspace"
+}
