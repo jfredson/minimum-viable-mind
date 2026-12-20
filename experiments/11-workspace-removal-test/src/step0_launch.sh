@@ -68,7 +68,9 @@ mkdir -p "$STATE"
 echo "$BAL" > "$STATE/balance_before.txt"
 
 CREATED=$(date +%s)
-TERM_AT=$(date -u -r $((CREATED + 19800)) +%Y-%m-%dT%H:%M:%SZ)     # 5.5 hours
+# RunPod's own stop: the earlier of 5.5 hours and the ceiling at the priced rate (2026-12-20: a $6 ceiling needs it sooner)
+TERM_S=$(python3 -c "print(int(min(19800, $CEILING_USD / $EXPECTED_RATE * 3600)))")
+TERM_AT=$(date -u -r $((CREATED + TERM_S)) +%Y-%m-%dT%H:%M:%SZ)
 if [ "${DRYRUN:-0}" = "1" ]; then
   say "DRY RUN: would create one pod: $GPU_ID, secure cloud, image $IMAGE, 80 GB disk, terminate-after $TERM_AT"
   say "DRY RUN: would check its rate against \$$MAX_RATE, arm the machine deadline, copy, start the run and the watcher"
