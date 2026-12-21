@@ -35,6 +35,8 @@ const supWords = t.support === null ? null : t.support > tk.rules.even ? 'Leans 
       <p class="eyebrow">A theory of consciousness{t.own && <> · this site's own</>} · {groupLine}{t.tied.length > 0 && <> · too close to separate from {t.tied.map((x, i) => <>{i > 0 && ' and '}{x.with_name.charAt(0).toLowerCase() + x.with_name.slice(1)}</>)}</>}</p>
       <h1>{t.name}</h1>
       <R as="p" class="tplain" t={t.plain} />
+      <p class="tplain">What a theory says a thing needs in order to be conscious is also what it tells us to look for in an animal or a machine.</p>
+      {t.own && <p class="meta">The longer argument for this account is in <a href="https://sentient-horizons.com/essays/consciousness-as-assembled-time/"><em>Consciousness as Assembled Time</em></a>.</p>}
       {tk.links.theories[t.id] && <p class="meta">More about it: <a href={tk.links.theories[t.id]}>{tk.links.person_pages.includes(t.id) ? 'its proponent\'s encyclopaedia article' : 'its encyclopaedia article'}</a>.</p>}
       {t.proponents.length > 0 && <p class="meta">{t.own ? 'Its author:' : 'Among its proponents:'} {t.proponents.map((n, i) => <>{i > 0 && ', '}{tk.links.people[n] ? <a href={tk.links.people[n]}>{n}</a> : n}</>)}.</p>}
       <VerifyNote ids={t.verify_open} />
