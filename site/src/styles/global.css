@@ -793,3 +793,5 @@ a.dim:hover { color: var(--accent); }
 .eyebrow { font-size: 12px; }
 .dial { border-radius: 0; border-left: 3px solid var(--accent-3); }
 
+/* The line under each home page's first screen that says which larger question this site serves (2026-12-22). */
+.fits-line { margin: 20px 0 0; max-width: 62ch; font-size: 15px; line-height: 1.6; color: var(--muted); }
