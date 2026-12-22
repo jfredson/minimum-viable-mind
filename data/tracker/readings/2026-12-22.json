@@ -1,0 +1,75 @@
+{
+ "reading": {
+  "date": "2026-12-22",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
+  "commit_before": "98b9320",
+  "by": "scheduled",
+  "searches": 37,
+  "new_results": 10,
+  "waiting_added": 1,
+  "flagged": 0
+ },
+ "items": [
+  {
+   "id": "seth-ai-not-by-computation",
+   "verdict": "noted",
+   "found": "Two new results. A before-and-after study of how nursing students rate their own knowledge of artificial intelligence after classroom exercises with ChatGPT (Karaçay and Yaşar, 2026-12-01): it does not qualify, because it measures what students know about AI, not whether any AI system is conscious. A survey of how members of the public link consciousness to moral standing, across many kinds of beings including AI (Hirschhorn, Negro and Mudrik, 2026-12-16): it does not qualify, because it measures people's opinions, not an agreed test for consciousness applied to an AI system.",
+   "new_results": [
+    "MED:43194607",
+    "MED:43202211"
+   ]
+  },
+  {
+   "id": "seth-expectation-speeds-access",
+   "verdict": "noted",
+   "found": "Two new results, a study of plant-based gels for removing cadmium from water (Riaz and colleagues, 2026-12-17) and a study of a laser instrument for measuring wind (Colberg and Repasky, 2026-11-23). Neither qualifies: they have nothing to do with expectation or how fast something reaches awareness; both matched only on the word 'breakthrough'.",
+   "new_results": [
+    "MED:43208691",
+    "MED:43191583"
+   ]
+  },
+  {
+   "id": "seth-interoceptive-suppression",
+   "verdict": "waiting",
+   "found": "One new result, a brain-scanning study of 30 people whose breathing resistance changed without warning (Geisler and colleagues, 2026-12-18). It qualifies: it measures how the right anterior insula responds when a breathing signal breaks what was expected, and how that response falls with repetition. The publisher's page answered with a robot check, so it was not opened and has no first reading.",
+   "new_results": [
+    "MED:43211704"
+   ],
+   "waiting_rows": [
+    "w-2026-12-22-01"
+   ]
+  },
+  {
+   "id": "ast-control",
+   "verdict": "noted",
+   "found": "One new result, a letter about the choice of comparison group in a treatment trial for children with a restrictive eating disorder (McLennan, 2026-09-30). It does not qualify: it is a comment with no new data, and 'attentional control' there means a kind of placebo treatment, not control of attention.",
+   "new_results": [
+    "MED:42815849"
+   ]
+  },
+  {
+   "id": "orch-synaptic-cyto",
+   "verdict": "noted",
+   "found": "Three new results. Two are reviews with no new data: one on chemical marks on the proteins that package DNA in disorders of thinking (Liu and colleagues, 2026-12-17), one on the internal skeleton of the sending side of the synapse in learning and memory (Lamprecht, 2026-12-15). The third, a rat study of repeated magnetic brain stimulation after stroke (Chen and colleagues, 2026-12-17), reports new data on synapse proteins and on the general soundness of nerve cell branches, but it does not qualify: it does not track the internal skeleton on both sides of the synapse as synaptic strength changes, and what it blocks is a dopamine receptor pathway, not change in the internal skeleton.",
+   "new_results": [
+    "MED:43205519",
+    "MED:43192723",
+    "MED:43205630"
+   ]
+  },
+  {
+   "id": "dam-nonneural",
+   "verdict": "noted",
+   "found": "One new result, a map of which genes are active in single cells of a brainstem region that includes the area postrema, from human brains after death (Reiner and colleagues, 2026-12-15). It does not qualify: it reports new data, but it blocks no chemical exchange between body-sensing nerves and the blood and measures no feeling of the body's state.",
+   "new_results": [
+    "MED:43192852"
+   ]
+  },
+  {
+   "id": "contrast",
+   "verdict": "quiet",
+   "found": "No new paper marked designed to test one of the four theory families."
+  }
+ ]
+}
